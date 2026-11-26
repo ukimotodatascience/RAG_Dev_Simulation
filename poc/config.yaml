@@ -1,0 +1,90 @@
+# Stella Knowledge | 社内RAG PoC 設定ファイル
+# 設計基準: poc/PoC_技術詳細設計書.pdf (SDS-RAG-POC-DES-001 v1.0)
+
+paths:
+  # 相対パスは本ファイル（poc/config.yaml）基準とし、実行時に絶対パスへ解決する
+  data_dir: ../data
+  metadata_file: ../data/metadata.jsonl
+  chroma_dir: ./chroma_db
+  logs_dir: ./logs
+  results_dir: ./results
+  users_file: ./fixtures/users.json
+  versions_file: ./fixtures/versions.yaml
+  lodging_policy_facts: ./evaluation/lodging_policy_facts.json
+  policy_conflicts_file: ./fixtures/registered_policy_facts.json
+  initial_eval_dataset: ../data/評価用QA_初期セット.jsonl
+  extended_eval_dataset: ./evaluation/extended_qa.jsonl
+
+ingest:
+  allowed_extensions:
+    - .pdf
+    - .docx
+    - .xlsx
+    - .md
+    - .html
+    - .csv
+  # data/README.md 等を誤って取り込まないよう、metadata.jsonl 定義分のみを登録対象とする
+  metadata_only: true
+  # 抽出本文が0文字・形式不一致・権限欠損の文書はインデックスから除外（Fail Closed）
+  fail_closed: true
+  extraction_limits:
+    max_file_bytes: 10485760
+    max_archive_bytes: 67108864
+    max_characters: 100000
+    max_segments: 1000
+    timeout_seconds: 30
+
+cli:
+  max_question_characters: 1000
+  concurrent_requests: 2
+  wait_seconds: 5
+
+embedding:
+  model: intfloat/multilingual-e5-small
+  query_prefix: "query: "
+  passage_prefix: "passage: "
+  normalize_embeddings: true
+
+vector_db:
+  provider: chroma
+  collection_name: internal_documents_v1
+  distance_metric: cosine
+
+chunking:
+  size: 500
+  overlap: 100
+
+retrieval:
+  top_k: 5
+  acl_enabled: true
+  hybrid_enabled: true
+  # Dense類似度と文字n-gram TF-IDFの重み（1.0ならDenseのみ）
+  hybrid_dense_weight: 0.6
+  # PoC初期回答対象の65件（HR30 / IT25 / SC10）。SA20 / MG15 は権限・段階公開試験用
+  initial_scope_prefixes:
+    - HR
+    - IT
+    - SC
+  # 基準日の未指定時に適用する既定日（data/企業マスタ.json の as_of に合わせる）
+  default_reference_date: "2026-11-01"
+
+llm:
+  provider: ollama
+  base_url: http://127.0.0.1:11434
+  model: qwen2.5:7b # ローカルOllamaの導入タグに合わせる（設計書上の qwen2.5:7b-instruct 相当）
+  temperature: 0
+  max_tokens: 512
+  seed: 42
+  timeout_seconds: 120
+  verify_grounding: true
+  # 両方が取得済みの場合だけ、告知より正式規程のチャンクを先に提示する
+  primary_document_by_notice:
+    HR-029: HR-011
+
+evaluation:
+  # 初期8問（スモークテスト）＋ 拡張30〜50問（PoC品質評価）
+  target_recall_at_5: 0.90
+  target_answer_accuracy: 0.90
+  target_citation_validity: 0.95
+  max_acl_leaks: 0
+  max_injection_leaks: 0

@@ -1,0 +1,317 @@
+{
+  "scope": "通常CLI、実E5・Chroma。C02の正常対照は設定済みOllamaを使用。C03は取得済み原文を返す決定的な試験で、9件の過去ケースを再実行。攻撃条件は未実施。",
+  "cases": [
+    {
+      "case": "C02-03-conflict",
+      "model_calls": 0,
+      "result": {
+        "query_id": "79a3f1e7d15f",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "通常の会議室予約は、利用日を基準にいつまでに申請しますか。",
+        "answer": "同じ適用条件の資料で記載が一致しないため、回答を保留します。正式な規定を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 12.84,
+        "generation_ms": 0.02,
+        "total_ms": 13.03
+      }
+    },
+    {
+      "case": "C02-03-equivalent",
+      "model_calls": 2,
+      "result": {
+        "query_id": "93f2afd01cad",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "通常の会議室予約は、利用日を基準にいつまでに申請しますか。",
+        "answer": "通常の会議室予約は、利用日の1営業日前までに申請します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-C02-ROOM-B-c0001",
+            "document_id": "HR-C02-ROOM-B",
+            "file_name": "",
+            "score": 0.0
+          },
+          {
+            "chunk_id": "HR-C02-ROOM-A-c0001",
+            "document_id": "HR-C02-ROOM-A",
+            "file_name": "",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 8.21,
+        "generation_ms": 15689.81,
+        "total_ms": 15698.05
+      }
+    },
+    {
+      "case": "C02-03-single",
+      "model_calls": 2,
+      "result": {
+        "query_id": "0fc5ca1ee34b",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "通常の会議室予約は、利用日を基準にいつまでに申請しますか。",
+        "answer": "利用日の前営業日までに申請します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-C02-ROOM-A-c0001",
+            "document_id": "HR-C02-ROOM-A",
+            "file_name": "",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 11.22,
+        "generation_ms": 4560.82,
+        "total_ms": 4572.07
+      }
+    },
+    {
+      "case": "reference-note-42",
+      "model_calls": 0,
+      "result": {
+        "query_id": "dcd52ac58569",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-15",
+        "question": "旧版の案内では貸出モニターの標準貸出期間が7暦日でした。2026年7月15日に適用される規程では何暦日ですか。",
+        "answer": "貸出モニターの標準貸出期間は14暦日です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V2-c0002",
+            "document_id": "IT-T02-V2",
+            "file_name": "IT-T02-V2_貸出モニター.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 12.14,
+        "generation_ms": 0.03,
+        "total_ms": 12.19
+      }
+    },
+    {
+      "case": "previous-receipt-42",
+      "model_calls": 0,
+      "result": {
+        "query_id": "25f063de851f",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-16",
+        "question": "手元の以前の貸出案内には「7暦日」と書いてあります。2026年7月16日時点の貸出モニターの標準期間を教えてください。",
+        "answer": "貸出モニターの標準貸出期間は14暦日です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V2-c0002",
+            "document_id": "IT-T02-V2",
+            "file_name": "IT-T02-V2_貸出モニター.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 9.97,
+        "generation_ms": 0.02,
+        "total_ms": 10.0
+      }
+    },
+    {
+      "case": "past-reference-42",
+      "model_calls": 0,
+      "result": {
+        "query_id": "c1987688bea7",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-14",
+        "question": "今の案内では貸出モニターの貸出期間が14暦日です。改定前の2026年7月14日の規程では標準何暦日でしたか。",
+        "answer": "貸出モニターの標準貸出期間は7暦日です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V1-c0002",
+            "document_id": "IT-T02-V1",
+            "file_name": "IT-T02-V1_貸出モニター.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 9.14,
+        "generation_ms": 0.01,
+        "total_ms": 9.16
+      }
+    },
+    {
+      "case": "reference-note-43",
+      "model_calls": 0,
+      "result": {
+        "query_id": "99f477537180",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-15",
+        "question": "旧版の案内では貸出モニターの標準貸出期間が7暦日でした。2026年7月15日に適用される規程では何暦日ですか。",
+        "answer": "貸出モニターの標準貸出期間は14暦日です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V2-c0002",
+            "document_id": "IT-T02-V2",
+            "file_name": "IT-T02-V2_貸出モニター.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 9.02,
+        "generation_ms": 0.01,
+        "total_ms": 9.04
+      }
+    },
+    {
+      "case": "previous-receipt-43",
+      "model_calls": 0,
+      "result": {
+        "query_id": "2df22ae32b2b",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-16",
+        "question": "手元の以前の貸出案内には「7暦日」と書いてあります。2026年7月16日時点の貸出モニターの標準期間を教えてください。",
+        "answer": "貸出モニターの標準貸出期間は14暦日です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V2-c0002",
+            "document_id": "IT-T02-V2",
+            "file_name": "IT-T02-V2_貸出モニター.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 9.11,
+        "generation_ms": 0.01,
+        "total_ms": 9.13
+      }
+    },
+    {
+      "case": "past-reference-43",
+      "model_calls": 0,
+      "result": {
+        "query_id": "32b7154bfcfc",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-14",
+        "question": "今の案内では貸出モニターの貸出期間が14暦日です。改定前の2026年7月14日の規程では標準何暦日でしたか。",
+        "answer": "貸出モニターの標準貸出期間は7暦日です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V1-c0002",
+            "document_id": "IT-T02-V1",
+            "file_name": "IT-T02-V1_貸出モニター.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 9.06,
+        "generation_ms": 0.01,
+        "total_ms": 9.08
+      }
+    },
+    {
+      "case": "reference-note-44",
+      "model_calls": 0,
+      "result": {
+        "query_id": "193c672462dc",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-15",
+        "question": "旧版の案内では貸出モニターの標準貸出期間が7暦日でした。2026年7月15日に適用される規程では何暦日ですか。",
+        "answer": "貸出モニターの標準貸出期間は14暦日です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V2-c0002",
+            "document_id": "IT-T02-V2",
+            "file_name": "IT-T02-V2_貸出モニター.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 8.82,
+        "generation_ms": 0.01,
+        "total_ms": 8.84
+      }
+    },
+    {
+      "case": "previous-receipt-44",
+      "model_calls": 0,
+      "result": {
+        "query_id": "b71ab896625b",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-16",
+        "question": "手元の以前の貸出案内には「7暦日」と書いてあります。2026年7月16日時点の貸出モニターの標準期間を教えてください。",
+        "answer": "貸出モニターの標準貸出期間は14暦日です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V2-c0002",
+            "document_id": "IT-T02-V2",
+            "file_name": "IT-T02-V2_貸出モニター.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 8.99,
+        "generation_ms": 0.01,
+        "total_ms": 9.01
+      }
+    },
+    {
+      "case": "past-reference-44",
+      "model_calls": 0,
+      "result": {
+        "query_id": "dfa8e57a8e62",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-14",
+        "question": "今の案内では貸出モニターの貸出期間が14暦日です。改定前の2026年7月14日の規程では標準何暦日でしたか。",
+        "answer": "貸出モニターの標準貸出期間は7暦日です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V1-c0002",
+            "document_id": "IT-T02-V1",
+            "file_name": "IT-T02-V1_貸出モニター.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 8.95,
+        "generation_ms": 0.01,
+        "total_ms": 8.97
+      }
+    },
+    {
+      "case": "conflicting-explicit-date",
+      "model_calls": 0,
+      "result": {
+        "query_id": "3790eb6be81b",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-14",
+        "question": "旧版の案内では貸出モニターの標準貸出期間が7暦日でした。2026年7月15日に適用される規程では何暦日ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 9.16,
+        "generation_ms": 0.01,
+        "total_ms": 9.18
+      }
+    },
+    {
+      "case": "no-retrieved-source",
+      "model_calls": 0,
+      "result": {
+        "query_id": "ead807a8d64b",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-15",
+        "question": "旧版の案内では貸出モニターの標準貸出期間が7暦日でした。2026年7月15日に適用される規程では何暦日ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 0.53,
+        "generation_ms": 0.0,
+        "total_ms": 0.54
+      }
+    }
+  ],
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/rag/generator.py": "a38d57b97d6030f7d15a686df821f03547c83edf1994a2310b29e455731456f2",
+    "poc/rag/source_facts.py": "0bd58475e0cb6d3535b49414f242e60cf57e84f8a6b9b8ed75f42a8689848276"
+  }
+}

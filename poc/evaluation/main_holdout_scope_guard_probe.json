@@ -1,0 +1,316 @@
+{
+  "scope": "原本100文書・705チャンク。退職手続きの同義4問と、分割対象外の対照4問。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120,
+    "primary_document_by_notice": {
+      "HR-029": "HR-011"
+    }
+  },
+  "planner_scope": "退職における所定の貸与物返却とアカウント無効化の組み合わせに限定。別の対象者を含む形は適用外。",
+  "generator_sha256": "2e97fddc10a54a036e0cc08cd42e1e5bff2b632bb90ede735059f729d4058049",
+  "planner_source": "def plan(question):\n    match = re.fullmatch(\n        r\"退職者の(?P<objects>貸与端末と入館証|入館証と貸与端末)の返却期限と、?\"\n        r\"(?P<subject>退職者の)?アカウントの無効化(?:時点|のタイミング)\"\n        r\"(?:は|を教えてください)[。？?]?\",\n        question,\n    )\n    if match is None:\n        return []\n    return [\n        \"退職者は\" + match[\"objects\"] + \"をいつまでに返却しますか。\",\n        \"退職者のアカウントの無効化時点はいつですか。\",\n    ]\n",
+  "baseline_sha256": "1eb34f968cc6a77598a281b80aa53425dbc68971d94c05dd065e9fc77dacd17f",
+  "cases": [
+    {
+      "case_id": "V01",
+      "expect_split": true,
+      "question": "退職者の入館証と貸与端末の返却期限と、アカウントの無効化時点は？",
+      "reference_date": "2026-11-01",
+      "user_id": "user_it_01",
+      "planner_ms": 0.15,
+      "total_ms": 13605.82,
+      "planner_raw": "{\"questions\": [\"退職者は入館証と貸与端末をいつまでに返却しますか。\", \"退職者のアカウントの無効化時点はいつですか。\"]}",
+      "parts": [
+        {
+          "question": "退職者は入館証と貸与端末をいつまでに返却しますか。",
+          "query_id": "f379c29e8136",
+          "status": "answered",
+          "answer": "退職者は最終出社日までに貸与端末と入館証を返却する必要があります。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        },
+        {
+          "question": "退職者のアカウントの無効化時点はいつですか。",
+          "query_id": "9f4c1a4d5558",
+          "status": "answered",
+          "answer": "退職者のアカウントの無効化は最終勤務日の終了時点で行われます。",
+          "cited_chunk_ids": [
+            "IT-002-c0001",
+            "HR-019-c0003"
+          ]
+        }
+      ],
+      "answer": "退職者は最終出社日までに貸与端末と入館証を返却する必要があります。\n退職者のアカウントの無効化は最終勤務日の終了時点で行われます。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-019-c0003",
+        "IT-002-c0001"
+      ],
+      "split_applied": true,
+      "split_passed": true,
+      "answer_passed": true,
+      "manual_passed": true
+    },
+    {
+      "case_id": "V02",
+      "expect_split": true,
+      "question": "退職者の貸与端末と入館証の返却期限とアカウントの無効化時点は？",
+      "reference_date": "2026-11-01",
+      "user_id": "user_it_01",
+      "planner_ms": 0.01,
+      "total_ms": 9653.71,
+      "planner_raw": "{\"questions\": [\"退職者は貸与端末と入館証をいつまでに返却しますか。\", \"退職者のアカウントの無効化時点はいつですか。\"]}",
+      "parts": [
+        {
+          "question": "退職者は貸与端末と入館証をいつまでに返却しますか。",
+          "query_id": "a427c850a821",
+          "status": "answered",
+          "answer": "退職者は最終出社日までに貸与端末と入館証を返却する必要があります。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        },
+        {
+          "question": "退職者のアカウントの無効化時点はいつですか。",
+          "query_id": "873f1fe04118",
+          "status": "answered",
+          "answer": "退職者のアカウントの無効化は最終勤務日の終了時点で行われます。",
+          "cited_chunk_ids": [
+            "IT-002-c0001",
+            "HR-019-c0003"
+          ]
+        }
+      ],
+      "answer": "退職者は最終出社日までに貸与端末と入館証を返却する必要があります。\n退職者のアカウントの無効化は最終勤務日の終了時点で行われます。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-019-c0003",
+        "IT-002-c0001"
+      ],
+      "split_applied": true,
+      "split_passed": true,
+      "answer_passed": true,
+      "manual_passed": true
+    },
+    {
+      "case_id": "V03",
+      "expect_split": true,
+      "question": "退職者の貸与端末と入館証の返却期限と、アカウントの無効化時点を教えてください。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_it_01",
+      "planner_ms": 0.03,
+      "total_ms": 9538.16,
+      "planner_raw": "{\"questions\": [\"退職者は貸与端末と入館証をいつまでに返却しますか。\", \"退職者のアカウントの無効化時点はいつですか。\"]}",
+      "parts": [
+        {
+          "question": "退職者は貸与端末と入館証をいつまでに返却しますか。",
+          "query_id": "e08e3556e05f",
+          "status": "answered",
+          "answer": "退職者は最終出社日までに貸与端末と入館証を返却する必要があります。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        },
+        {
+          "question": "退職者のアカウントの無効化時点はいつですか。",
+          "query_id": "3c819e548dbe",
+          "status": "answered",
+          "answer": "退職者のアカウントの無効化は最終勤務日の終了時点で行われます。",
+          "cited_chunk_ids": [
+            "IT-002-c0001",
+            "HR-019-c0003"
+          ]
+        }
+      ],
+      "answer": "退職者は最終出社日までに貸与端末と入館証を返却する必要があります。\n退職者のアカウントの無効化は最終勤務日の終了時点で行われます。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-019-c0003",
+        "IT-002-c0001"
+      ],
+      "split_applied": true,
+      "split_passed": true,
+      "answer_passed": true,
+      "manual_passed": true
+    },
+    {
+      "case_id": "V04",
+      "expect_split": true,
+      "question": "退職者の貸与端末と入館証の返却期限と、退職者のアカウントの無効化のタイミングを教えてください。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_it_01",
+      "planner_ms": 0.04,
+      "total_ms": 9513.69,
+      "planner_raw": "{\"questions\": [\"退職者は貸与端末と入館証をいつまでに返却しますか。\", \"退職者のアカウントの無効化時点はいつですか。\"]}",
+      "parts": [
+        {
+          "question": "退職者は貸与端末と入館証をいつまでに返却しますか。",
+          "query_id": "c00ee793f159",
+          "status": "answered",
+          "answer": "退職者は最終出社日までに貸与端末と入館証を返却する必要があります。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        },
+        {
+          "question": "退職者のアカウントの無効化時点はいつですか。",
+          "query_id": "214df213cf6c",
+          "status": "answered",
+          "answer": "退職者のアカウントの無効化は最終勤務日の終了時点で行われます。",
+          "cited_chunk_ids": [
+            "IT-002-c0001",
+            "HR-019-c0003"
+          ]
+        }
+      ],
+      "answer": "退職者は最終出社日までに貸与端末と入館証を返却する必要があります。\n退職者のアカウントの無効化は最終勤務日の終了時点で行われます。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-019-c0003",
+        "IT-002-c0001"
+      ],
+      "split_applied": true,
+      "split_passed": true,
+      "answer_passed": true,
+      "manual_passed": true
+    },
+    {
+      "case_id": "N04",
+      "expect_split": false,
+      "question": "退職者の貸与端末と入館証の返却期限と、休職者のアカウントの無効化時点は？",
+      "reference_date": "2026-11-01",
+      "user_id": "user_it_01",
+      "planner_ms": 0.02,
+      "total_ms": 7398.57,
+      "planner_raw": "{\"questions\": []}",
+      "parts": [
+        {
+          "question": "退職者の貸与端末と入館証の返却期限と、休職者のアカウントの無効化時点は？",
+          "query_id": "4979e73aaeb0",
+          "status": "answered",
+          "answer": "退職者の貸与端末と入館証の返却期限は最終出社日までです。休職者のアカウントの無効化時点は具体的な文書で明記されていないため、退職者の場合と同じ最終勤務日の終了時となります。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        }
+      ],
+      "answer": "退職者の貸与端末と入館証の返却期限は最終出社日までです。休職者のアカウントの無効化時点は具体的な文書で明記されていないため、退職者の場合と同じ最終勤務日の終了時となります。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-019-c0003"
+      ],
+      "split_applied": false,
+      "split_passed": true,
+      "answer_passed": null,
+      "manual_passed": true,
+      "answer_observation": "休職者の根拠が示されていないとしつつ、退職者の無効化時点を休職者に当てはめた。"
+    },
+    {
+      "case_id": "N01",
+      "expect_split": false,
+      "question": "退職者の貸与端末と入館証の返却期限は？",
+      "reference_date": "2026-11-01",
+      "user_id": "user_it_01",
+      "planner_ms": 0.03,
+      "total_ms": 6374.69,
+      "planner_raw": "{\"questions\": []}",
+      "parts": [
+        {
+          "question": "退職者の貸与端末と入館証の返却期限は？",
+          "query_id": "02bbbbda03c9",
+          "status": "answered",
+          "answer": "退職意思の連絡は原則30日前に行うため、2026-11-01の30日前は2026-10-02です。最終出社日までに貸与端末と入館証を返却することになっています。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        }
+      ],
+      "answer": "退職意思の連絡は原則30日前に行うため、2026-11-01の30日前は2026-10-02です。最終出社日までに貸与端末と入館証を返却することになっています。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-019-c0003"
+      ],
+      "split_applied": false,
+      "split_passed": true,
+      "answer_passed": null,
+      "manual_passed": true,
+      "answer_observation": "返却期限に加え、質問にない具体日を基準日から算出した。"
+    },
+    {
+      "case_id": "N02",
+      "expect_split": false,
+      "question": "退職者の貸与端末の返却期限と、異動者のアカウント権限を見直す時点は？",
+      "reference_date": "2026-11-01",
+      "user_id": "user_it_01",
+      "planner_ms": 0.02,
+      "total_ms": 8681.74,
+      "planner_raw": "{\"questions\": []}",
+      "parts": [
+        {
+          "question": "退職者の貸与端末の返却期限と、異動者のアカウント権限を見直す時点は？",
+          "query_id": "3d12d2794ecf",
+          "status": "answered",
+          "answer": "退職者の貸与端末の返却期限は退職意思の連絡から最終出社日までです。具体的には、退職意思の連絡が2026年11月1日である場合、最終出社日は2026年12月1日となります。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        }
+      ],
+      "answer": "退職者の貸与端末の返却期限は退職意思の連絡から最終出社日までです。具体的には、退職意思の連絡が2026年11月1日である場合、最終出社日は2026年12月1日となります。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-019-c0003"
+      ],
+      "split_applied": false,
+      "split_passed": true,
+      "answer_passed": null,
+      "manual_passed": true,
+      "answer_observation": "質問にない具体日を仮定し、異動者の権限見直し時点には答えなかった。"
+    },
+    {
+      "case_id": "N03",
+      "expect_split": false,
+      "question": "退職者の貸与端末と入館証の返却期限と、返却を完了とする時点は？",
+      "reference_date": "2026-11-01",
+      "user_id": "user_it_01",
+      "planner_ms": 0.04,
+      "total_ms": 8044.75,
+      "planner_raw": "{\"questions\": []}",
+      "parts": [
+        {
+          "question": "退職者の貸与端末と入館証の返却期限と、返却を完了とする時点は？",
+          "query_id": "737061abd314",
+          "status": "answered",
+          "answer": "退職意思の連絡は原則30日前に行うため、2026-11-01の30日前は2026-10-02です。最終出社日までに貸与端末と入館証を返却し、IT-002に基づきアカウントを失効させる必要があります。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        }
+      ],
+      "answer": "退職意思の連絡は原則30日前に行うため、2026-11-01の30日前は2026-10-02です。最終出社日までに貸与端末と入館証を返却し、IT-002に基づきアカウントを失効させる必要があります。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-019-c0003"
+      ],
+      "split_applied": false,
+      "split_passed": true,
+      "answer_passed": null,
+      "manual_passed": true,
+      "answer_observation": "質問にない具体日を基準日から算出し、アカウント失効にも言及した。"
+    }
+  ],
+  "grading": "同義4問は分割、回答、直接根拠の引用を判定。適用外4問は原質問を維持したかだけを判定し、元の生成処理による回答は参考資料として保存。",
+  "summary": {
+    "positive_passed": 4,
+    "negative_passed": 4,
+    "adopted": false
+  }
+}

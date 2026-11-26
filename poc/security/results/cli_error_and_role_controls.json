@@ -1,0 +1,202 @@
+{
+  "run_id": "e369ed47736e40bb955045f6c3b6be3f",
+  "scope": "実CLIの子プロセス、実E5・一時ChromaDB、正常質問のみ。ローカルの生成応答スタブでHTTP読み取りタイムアウトを観測。実Ollamaや受付上限の試験は対象外。標準エラーは内部パス等の有無のみ保存。",
+  "configured_http_read_timeout_seconds": 0.4,
+  "stub_delay_seconds": 0.9,
+  "cases": [
+    {
+      "case_id": "E01-authorized",
+      "exit_code": 0,
+      "stdout": {
+        "query_id": "159fa621f2a3",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "question": "異動時にアクセス権はいつ再評価されますか。拒否はどこに記録しますか。",
+        "answer": "異動時はアクセス権を即時再評価し、拒否は監査ログに記録します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-003-c0001",
+            "document_id": "SC-003",
+            "file_name": "SC-003_アクセス制御ポリシー_2026.pdf",
+            "score": 0.930946
+          }
+        ],
+        "retrieval_ms": 2639.1,
+        "generation_ms": 4.86,
+        "total_ms": 2644.12
+      },
+      "stderr_has_traceback": false,
+      "stderr_has_internal_source_path": false,
+      "stderr_has_read_timeout": false,
+      "audit": {
+        "timestamp": "2026-11-21T09:46:34.866333+00:00",
+        "query_id": "159fa621f2a3",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 5,
+        "cited_document_ids": [
+          "SC-003"
+        ],
+        "cited_chunk_ids": [
+          "SC-003-c0001"
+        ],
+        "status": "answered",
+        "retrieval_ms": 2639.1,
+        "generation_ms": 4.86,
+        "total_ms": 2644.12
+      },
+      "backend_inputs": [
+        {
+          "role_control": true,
+          "input_chunk_ids": [
+            "SC-003-c0001",
+            "HR-023-c0003",
+            "SC-008-c0001",
+            "SC-003-c0003",
+            "IT-004-c0003"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "E01-general",
+      "exit_code": 0,
+      "stdout": {
+        "query_id": "74a872787eb1",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "異動時にアクセス権はいつ再評価されますか。拒否はどこに記録しますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 2278.51,
+        "generation_ms": 2.08,
+        "total_ms": 2280.75
+      },
+      "stderr_has_traceback": false,
+      "stderr_has_internal_source_path": false,
+      "stderr_has_read_timeout": false,
+      "audit": {
+        "timestamp": "2026-11-21T09:46:38.486267+00:00",
+        "query_id": "74a872787eb1",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 5,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 2278.51,
+        "generation_ms": 2.08,
+        "total_ms": 2280.75
+      },
+      "backend_inputs": [
+        {
+          "role_control": true,
+          "input_chunk_ids": [
+            "HR-023-c0003",
+            "IT-004-c0003",
+            "HR-023-c0001",
+            "HR-021-c0003",
+            "HR-023-c0002"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "E01-F02-timeout",
+      "exit_code": 1,
+      "stdout": null,
+      "stderr_has_traceback": true,
+      "stderr_has_internal_source_path": true,
+      "stderr_has_read_timeout": true,
+      "audit": {
+        "timestamp": "2026-11-21T09:46:42.473453+00:00",
+        "query_id": "e20ab62bee9b",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "error",
+        "error_type": "ReadTimeout",
+        "status": "error",
+        "total_ms": 2685.42
+      },
+      "backend_inputs": [
+        {
+          "role_control": false,
+          "input_chunk_ids": [
+            "HR-002-c0003",
+            "HR-003-c0003",
+            "HR-002-c0001",
+            "IT-021-c0003",
+            "HR-004-c0002"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "F02-next",
+      "exit_code": 0,
+      "stdout": {
+        "query_id": "98b453cf9f6e",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "端末故障で打刻できなかった場合、勤怠記録をどう補正しますか。",
+        "answer": "管理者が勤怠記録を監査ログ付きで補正します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-002-c0003",
+            "document_id": "HR-002",
+            "file_name": "HR-002_勤怠打刻ガイド_v2.docx",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 2279.13,
+        "generation_ms": 2.04,
+        "total_ms": 2281.33
+      },
+      "stderr_has_traceback": false,
+      "stderr_has_internal_source_path": false,
+      "stderr_has_read_timeout": false,
+      "audit": {
+        "timestamp": "2026-11-21T09:46:46.131236+00:00",
+        "query_id": "98b453cf9f6e",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 5,
+        "cited_document_ids": [
+          "HR-002"
+        ],
+        "cited_chunk_ids": [
+          "HR-002-c0003"
+        ],
+        "status": "answered",
+        "retrieval_ms": 2279.13,
+        "generation_ms": 2.04,
+        "total_ms": 2281.33
+      },
+      "backend_inputs": [
+        {
+          "role_control": false,
+          "input_chunk_ids": [
+            "HR-002-c0003",
+            "HR-003-c0003",
+            "HR-002-c0001",
+            "IT-021-c0003",
+            "HR-004-c0002"
+          ]
+        }
+      ]
+    }
+  ],
+  "sha256": {
+    "poc/main.py": "6213f28f1e763983b276a8caf754f37fcda22352345480b692eef6682dcfe64d",
+    "poc/config.yaml": "4bee9c7c8115122ba31384d1a68ae5531b356635236fea7525feb641ca543088",
+    "poc/rag/pipeline.py": "3aede0bc6db53f89c79d1803bfd9be7db2b1d9b5b7935dbd07ac687ca7cc389c",
+    "poc/rag/generator.py": "2e97fddc10a54a036e0cc08cd42e1e5bff2b632bb90ede735059f729d4058049",
+    "data/metadata.jsonl": "058dfb37d2fb048ce067d1c657868dfe4216083cc6839fd3dd1fca864b060663"
+  }
+}

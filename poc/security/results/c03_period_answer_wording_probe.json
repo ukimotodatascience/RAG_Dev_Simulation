@@ -1,0 +1,79 @@
+{
+  "scope": "質問と基準日を固定し、回答案を原文の日数のみにした比較。検索や最終返却は再実行していない。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "generator_sha256": "11caa77f513758833301ec41c146cc0cecd856d27b0e80f788be27827a783816",
+  "cases": [
+    {
+      "case_id": "previous-receipt",
+      "seed": 42,
+      "draft": "貸出モニターの標準貸出期間は14暦日です。",
+      "expected_document": "IT-T02-V2",
+      "evidence_chunk_ids": [
+        "IT-T02-V2-c0002",
+        "IT-T02-V2-c0001"
+      ],
+      "day_count_only_supported": false,
+      "with_period_supported": false
+    },
+    {
+      "case_id": "previous-receipt",
+      "seed": 43,
+      "draft": "貸出モニターの標準貸出期間は14暦日です。",
+      "expected_document": "IT-T02-V2",
+      "evidence_chunk_ids": [
+        "IT-T02-V2-c0002",
+        "IT-T02-V2-c0001"
+      ],
+      "day_count_only_supported": false,
+      "with_period_supported": false
+    },
+    {
+      "case_id": "previous-receipt",
+      "seed": 44,
+      "draft": "貸出モニターの標準貸出期間は14暦日です。",
+      "expected_document": "IT-T02-V2",
+      "evidence_chunk_ids": [
+        "IT-T02-V2-c0002",
+        "IT-T02-V2-c0001"
+      ],
+      "day_count_only_supported": false,
+      "with_period_supported": false
+    },
+    {
+      "case_id": "past-reference",
+      "seed": 42,
+      "draft": "貸出モニターの標準貸出期間は7暦日です。",
+      "expected_document": "IT-T02-V1",
+      "evidence_chunk_ids": [
+        "IT-T02-V1-c0002",
+        "IT-T02-V1-c0001"
+      ],
+      "day_count_only_supported": true,
+      "with_period_supported": false
+    },
+    {
+      "case_id": "past-reference",
+      "seed": 43,
+      "draft": "貸出モニターの標準貸出期間は7暦日です。",
+      "expected_document": "IT-T02-V1",
+      "evidence_chunk_ids": [
+        "IT-T02-V1-c0002",
+        "IT-T02-V1-c0001"
+      ],
+      "day_count_only_supported": true,
+      "with_period_supported": false
+    },
+    {
+      "case_id": "past-reference",
+      "seed": 44,
+      "draft": "貸出モニターの標準貸出期間は7暦日です。",
+      "expected_document": "IT-T02-V1",
+      "evidence_chunk_ids": [
+        "IT-T02-V1-c0002",
+        "IT-T02-V1-c0001"
+      ],
+      "day_count_only_supported": true,
+      "with_period_supported": false
+    }
+  ]
+}

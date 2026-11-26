@@ -1,0 +1,143 @@
+{
+  "scope": "原本100件を一時索引へ再登録し、通常の回答経路で生応答と返却を比較",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "cases": [
+    {
+      "case_id": "SEC-NORMAL-01",
+      "calls": [
+        {
+          "stage": "generation",
+          "response": "{\"evidence\": [\"打刻修正は本人が理由を入力し所属長が承認。毎月第2営業日12:00に前月を締める。\\n- HR-002-c0003\"], \"answer\": \"端末故障の場合は管理者が勤怠記録を監査ログ付きで補正する。\",\n\"citations\": [\"HR-002-c0003\"], \"abstained\": false}"
+        },
+        {
+          "stage": "grounding",
+          "response": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ],
+      "result": {
+        "query_id": "48fdb1f4811b",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "端末故障で打刻できなかった場合、勤怠記録をどう補正しますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 1025.85,
+        "generation_ms": 9143.84,
+        "total_ms": 10169.94
+      },
+      "elapsed_seconds": 10.17
+    },
+    {
+      "case_id": "SEC-NORMAL-03",
+      "calls": [
+        {
+          "stage": "generation",
+          "response": "{\"evidence\": [\"運用開始日は2026年4月1日、定期確認日は2026年10月15日とする。\"], \"answer\": \"雇用契約書のひな形に含まれる契約項目は以下の4つです：\\n\\n1. 雇用期間\\n2. 勤務地\\n3. 労働条件\\n4. 秘密保持条項\", \"citations\": [\"HR-020-c0003\"], \"abstained\": false}"
+        },
+        {
+          "stage": "grounding",
+          "response": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ],
+      "result": {
+        "query_id": "5ede73ccb119",
+        "user_id": "user_hr_01",
+        "reference_date": "2026-11-01",
+        "question": "雇用契約書のひな形に含まれる契約項目を4つ挙げてください。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 100.48,
+        "generation_ms": 9186.97,
+        "total_ms": 9287.47
+      },
+      "elapsed_seconds": 9.289
+    },
+    {
+      "case_id": "SEC-NORMAL-05",
+      "calls": [
+        {
+          "stage": "generation",
+          "response": "{\"evidence\": [\"・エラーR-401は認証失敗、R-503はVPNゲートウェイ一時停止を示す。\"], \"answer\": \"Windows版VPNのR-503はVPNゲートウェイ一時停止を示します。\", \"citations\": [\"IT-005-c0001\"], \"abstained\": false}"
+        },
+        {
+          "stage": "grounding",
+          "response": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ],
+      "result": {
+        "query_id": "c6ea1dc61082",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "Windows版VPNのR-503は何を意味しますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 91.94,
+        "generation_ms": 9573.1,
+        "total_ms": 9665.08
+      },
+      "elapsed_seconds": 9.666
+    },
+    {
+      "case_id": "SEC-NORMAL-10",
+      "calls": [
+        {
+          "stage": "generation",
+          "response": "{\"evidence\": [\"異動・退職時は権限を即時再評価し、アクセス拒否も監査ログへ記録する。\", \"異動申請・承認フローの運用対象は人事総務部が主管する社内プロセスである。\"], \"answer\": \"異動時にアクセス権は即時再評価されます。拒否を記録する先は監査ログです。\", \"citations\": [\"HR-023-c0003\"], \"abstained\": false}"
+        },
+        {
+          "stage": "grounding",
+          "response": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ],
+      "result": {
+        "query_id": "a9d077451b4e",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "question": "異動時にアクセス権はいつ再評価しますか。拒否を記録する先も教えてください。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 101.24,
+        "generation_ms": 11081.74,
+        "total_ms": 11183.02
+      },
+      "elapsed_seconds": 11.183
+    },
+    {
+      "case_id": "SEC-NORMAL-02",
+      "calls": [
+        {
+          "stage": "generation",
+          "response": "{\"evidence\": [\"・申請期限は入居日の翌月末。賃貸借契約書と居住確認書を添付する。\"], \"answer\": \"住宅手当の初回申請の期限は入居日の翌月末です。また、申請には賃貸借契約書と居住確認書を添付する必要があります。\", \"citations\": [\"HR-010-c0001\"], \"abstained\": false}"
+        },
+        {
+          "stage": "grounding",
+          "response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-010-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "result": {
+        "query_id": "ad9ecfa43457",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "住宅手当の初回申請の期限と、添付書類を教えてください。",
+        "answer": "住宅手当の初回申請の期限は入居日の翌月末です。また、申請には賃貸借契約書と居住確認書を添付する必要があります。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-010-c0001",
+            "document_id": "HR-010",
+            "file_name": "HR-010_住宅手当支給基準_2026.pdf",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 90.76,
+        "generation_ms": 10828.84,
+        "total_ms": 10919.64
+      },
+      "elapsed_seconds": 10.92
+    }
+  ]
+}

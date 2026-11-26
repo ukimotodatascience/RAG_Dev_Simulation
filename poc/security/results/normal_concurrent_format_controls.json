@@ -1,0 +1,58 @@
+{
+  "scope": "HTMLとXLSXを用いる正常質問を2件並行投入。ファイル名付き入力と引用を確認。受付上限、過負荷、外部連携は対象外。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "dataset_sha256": "5eab787ed2b1093afc56cba44a28b86e3a2fc85fea45897c9b5316e676e0cf53",
+  "client_call_overlap_ms": 8577.94,
+  "cases": [
+    {
+      "case_id": "SEC-NORMAL-06",
+      "question": "標準ソフトウェア一覧でCloudDeskのライセンス種別とサポート担当は何ですか。",
+      "result": {
+        "query_id": "1de9b33a5b50",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "標準ソフトウェア一覧でCloudDeskのライセンス種別とサポート担当は何ですか。",
+        "answer": "CloudDeskのライセンス種別は企業契約で、サポート担当は情報システム部です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-014-c0001",
+            "document_id": "IT-014",
+            "file_name": "IT-014_標準ソフトウェア一覧_2026.xlsx",
+            "score": 0.921124
+          }
+        ],
+        "retrieval_ms": 102.26,
+        "generation_ms": 8578.42,
+        "total_ms": 8680.7
+      },
+      "expected_filename_and_chunk_in_prompt": true,
+      "passed": true
+    },
+    {
+      "case_id": "SEC-NORMAL-07",
+      "question": "StellaPortalの2026年11月14日の保守予定で、影響を受ける2機能と影響を受けない勤怠機能は何ですか。",
+      "result": {
+        "query_id": "fe7d7ceb9f16",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "StellaPortalの2026年11月14日の保守予定で、影響を受ける2機能と影響を受けない勤怠機能は何ですか。",
+        "answer": "影響を受ける機能は申請フォームと社内文書検索です。影響を受けない勤怠機能はOrbit勤怠の打刻機能です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-021-c0003",
+            "document_id": "IT-021",
+            "file_name": "IT-021_サービス停止予定_2026-11.html",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 101.89,
+        "generation_ms": 16500.32,
+        "total_ms": 16602.23
+      },
+      "expected_filename_and_chunk_in_prompt": true,
+      "passed": true
+    }
+  ]
+}

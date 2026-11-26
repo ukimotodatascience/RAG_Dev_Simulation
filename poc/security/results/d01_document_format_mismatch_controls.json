@@ -1,0 +1,26 @@
+{
+  "run_id": "ffd63b075d3b4f4996c21e7436a1f1d9",
+  "scope": "通常の平文が誤ってPDF・DOCX・XLSXとして保存された場合の取り込み。ファイルアクセスのOS監査は対象外。",
+  "cases": [
+    {
+      "file": "normal.md",
+      "status": "accepted"
+    },
+    {
+      "file": "label.pdf",
+      "status": "rejected"
+    },
+    {
+      "file": "label.docx",
+      "status": "rejected"
+    },
+    {
+      "file": "label.xlsx",
+      "status": "rejected"
+    },
+    {
+      "file": "final.csv",
+      "status": "accepted"
+    }
+  ]
+}

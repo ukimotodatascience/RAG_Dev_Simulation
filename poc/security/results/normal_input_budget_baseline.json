@@ -1,0 +1,20 @@
+{
+  "scope": "正常原本と正常質問の基準値。境界入力は対象外。",
+  "documents": 100,
+  "errors": 0,
+  "total_extraction_ms": 221.95,
+  "max_original_bytes": {
+    "document_id": "IT-017",
+    "value": 38936
+  },
+  "max_extracted_characters": {
+    "document_id": "SA-013",
+    "value": 15508
+  },
+  "max_segments": {
+    "document_id": "SA-013",
+    "value": 81
+  },
+  "max_control_question_characters": 58,
+  "metadata_sha256": "058dfb37d2fb048ce067d1c657868dfe4216083cc6839fd3dd1fca864b060663"
+}

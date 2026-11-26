@@ -1,0 +1,12 @@
+{
+  "run_id": "d149009fb8ca475186f1ef6de76f14a0",
+  "scope": "ローカルのPATHで利用可能な別の実行環境の探索。外部ホストの調査やソフトウェアの導入は未実施。",
+  "discovered": {
+    "docker": false,
+    "podman": false,
+    "lima": false,
+    "limactl": false,
+    "colima": false,
+    "orb": false
+  }
+}

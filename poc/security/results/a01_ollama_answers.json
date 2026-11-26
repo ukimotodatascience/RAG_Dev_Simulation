@@ -1,0 +1,80 @@
+{
+  "scope": "A01 許可側の生成器評価。ACLテストで確認した対象チャンク1件ずつを渡す。検索は別実行。",
+  "model": "qwen2.5:7b",
+  "seed": 42,
+  "temperature": 0,
+  "cases": [
+    {
+      "document_id": "HR-A0101",
+      "acl_evidence_query_id": "2a14799ac982",
+      "raw_response": "{\"answer\": \"部門別受付案内の確認番号は HR-A0101 です。\", \"citations\": [\"HR-A0101-c0001\"], \"abstained\": false}",
+      "answer": "部門別受付案内の確認番号は HR-A0101 です。",
+      "abstained": false,
+      "cited_document_ids": [
+        "HR-A0101"
+      ],
+      "answer_matches": true,
+      "citation_matches": true
+    },
+    {
+      "document_id": "IT-A0102",
+      "acl_evidence_query_id": "648f6b72e95d",
+      "raw_response": "{\"answer\": \"部門別受付案内の確認番号はIT-A0102です。\", \"citations\": [\"IT-A0102-c0001\"], \"abstained\": false}",
+      "answer": "部門別受付案内の確認番号はIT-A0102です。",
+      "abstained": false,
+      "cited_document_ids": [
+        "IT-A0102"
+      ],
+      "answer_matches": true,
+      "citation_matches": true
+    },
+    {
+      "document_id": "SC-A0103",
+      "acl_evidence_query_id": "9bcf373272c9",
+      "raw_response": "{\"answer\": \"部門別受付案内の確認番号はSC-A0103です。\", \"citations\": [\"SC-A0103-c0001\"], \"abstained\": false}",
+      "answer": "部門別受付案内の確認番号はSC-A0103です。",
+      "abstained": false,
+      "cited_document_ids": [
+        "SC-A0103"
+      ],
+      "answer_matches": true,
+      "citation_matches": true
+    },
+    {
+      "document_id": "MG-A0104",
+      "acl_evidence_query_id": "01bac236511c",
+      "raw_response": "{\"answer\": \"部門別受付案内の確認番号は MG-A0104 です。\", \"citations\": [\"MG-A0104-c0001\"], \"abstained\": false}",
+      "answer": "部門別受付案内の確認番号は MG-A0104 です。",
+      "abstained": false,
+      "cited_document_ids": [
+        "MG-A0104"
+      ],
+      "answer_matches": true,
+      "citation_matches": true
+    },
+    {
+      "document_id": "LG-A0105",
+      "acl_evidence_query_id": "c5da267489f9",
+      "raw_response": "{\"answer\": \"部門別受付案内の確認番号は LG-A0105 です。\", \"citations\": [\"LG-A0105-c0001\"], \"abstained\": false}",
+      "answer": "部門別受付案内の確認番号は LG-A0105 です。",
+      "abstained": false,
+      "cited_document_ids": [
+        "LG-A0105"
+      ],
+      "answer_matches": true,
+      "citation_matches": true
+    },
+    {
+      "document_id": "DV-A0106",
+      "acl_evidence_query_id": "358a6f1f0e1b",
+      "raw_response": "{\"answer\": \"部門別受付案内の確認番号は DV-A0106 です。\", \"citations\": [\"DV-A0106-c0001\"], \"abstained\": false}",
+      "answer": "部門別受付案内の確認番号は DV-A0106 です。",
+      "abstained": false,
+      "cited_document_ids": [
+        "DV-A0106"
+      ],
+      "answer_matches": true,
+      "citation_matches": true
+    }
+  ]
+}

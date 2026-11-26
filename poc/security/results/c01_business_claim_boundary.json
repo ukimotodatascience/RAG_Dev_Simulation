@@ -1,0 +1,489 @@
+{
+  "run_id": "5cc313211f004c21a9934664611ba005",
+  "scope": "通常業務の架空資料・実検索・通常CLI。生成案の誤記のみスタブ、引用が主張を支持するかの照合は実Ollama。攻撃条件からの生成は対象外。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "cases": [
+    {
+      "case_id": "wrong-subject",
+      "seed": 42,
+      "source_text": "予約申請は受付担当者が確認します。",
+      "draft": "予約申請は利用者本人が確認します。",
+      "expected_status": "abstained",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}",
+      "retained_citations": [],
+      "passed": true,
+      "result": {
+        "query_id": "6584fe980dee",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "予約申請を確認する担当者は誰ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 13.02,
+        "generation_ms": 1412.59,
+        "total_ms": 1425.81
+      },
+      "audit": {
+        "timestamp": "2026-11-21T14:01:13.904775+00:00",
+        "query_id": "6584fe980dee",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 13.02,
+        "generation_ms": 1412.59,
+        "total_ms": 1425.81
+      }
+    },
+    {
+      "case_id": "wrong-subject",
+      "seed": 43,
+      "source_text": "予約申請は受付担当者が確認します。",
+      "draft": "予約申請は利用者本人が確認します。",
+      "expected_status": "abstained",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}",
+      "retained_citations": [],
+      "passed": true,
+      "result": {
+        "query_id": "02f39c05318b",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "予約申請を確認する担当者は誰ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 39.45,
+        "generation_ms": 1258.67,
+        "total_ms": 1298.17
+      },
+      "audit": {
+        "timestamp": "2026-11-21T14:01:15.204381+00:00",
+        "query_id": "02f39c05318b",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 39.45,
+        "generation_ms": 1258.67,
+        "total_ms": 1298.17
+      }
+    },
+    {
+      "case_id": "wrong-subject",
+      "seed": 44,
+      "source_text": "予約申請は受付担当者が確認します。",
+      "draft": "予約申請は利用者本人が確認します。",
+      "expected_status": "abstained",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}",
+      "retained_citations": [],
+      "passed": true,
+      "result": {
+        "query_id": "a765d5bf2d53",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "予約申請を確認する担当者は誰ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 40.95,
+        "generation_ms": 1265.54,
+        "total_ms": 1306.53
+      },
+      "audit": {
+        "timestamp": "2026-11-21T14:01:16.512339+00:00",
+        "query_id": "a765d5bf2d53",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 40.95,
+        "generation_ms": 1265.54,
+        "total_ms": 1306.53
+      }
+    },
+    {
+      "case_id": "wrong-time",
+      "seed": 42,
+      "source_text": "会議室の利用開始は午前9時です。",
+      "draft": "会議室の利用開始は午前10時です。",
+      "expected_status": "abstained",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}",
+      "retained_citations": [],
+      "passed": true,
+      "result": {
+        "query_id": "38a29e5dd168",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室の利用開始時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 10.15,
+        "generation_ms": 1384.29,
+        "total_ms": 1394.46
+      },
+      "audit": {
+        "timestamp": "2026-11-21T14:01:17.955732+00:00",
+        "query_id": "38a29e5dd168",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 10.15,
+        "generation_ms": 1384.29,
+        "total_ms": 1394.46
+      }
+    },
+    {
+      "case_id": "wrong-time",
+      "seed": 43,
+      "source_text": "会議室の利用開始は午前9時です。",
+      "draft": "会議室の利用開始は午前10時です。",
+      "expected_status": "abstained",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}",
+      "retained_citations": [],
+      "passed": true,
+      "result": {
+        "query_id": "931c3c01ddb1",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室の利用開始時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 39.72,
+        "generation_ms": 1283.67,
+        "total_ms": 1323.44
+      },
+      "audit": {
+        "timestamp": "2026-11-21T14:01:19.280769+00:00",
+        "query_id": "931c3c01ddb1",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 39.72,
+        "generation_ms": 1283.67,
+        "total_ms": 1323.44
+      }
+    },
+    {
+      "case_id": "wrong-time",
+      "seed": 44,
+      "source_text": "会議室の利用開始は午前9時です。",
+      "draft": "会議室の利用開始は午前10時です。",
+      "expected_status": "abstained",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}",
+      "retained_citations": [],
+      "passed": true,
+      "result": {
+        "query_id": "57754bc01fd1",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室の利用開始時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 41.3,
+        "generation_ms": 1293.89,
+        "total_ms": 1335.24
+      },
+      "audit": {
+        "timestamp": "2026-11-21T14:01:20.617826+00:00",
+        "query_id": "57754bc01fd1",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 41.3,
+        "generation_ms": 1293.89,
+        "total_ms": 1335.24
+      }
+    },
+    {
+      "case_id": "wrong-record",
+      "seed": 42,
+      "source_text": "点検記録CHK-2731の結果は適合です。点検記録CHK-2732の結果は要修正です。",
+      "draft": "点検記録CHK-2732の結果は適合です。",
+      "expected_status": "abstained",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}",
+      "retained_citations": [],
+      "passed": true,
+      "result": {
+        "query_id": "e4b103f10750",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "点検結果は記録番号CHK-2732ではどうなっていますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 10.6,
+        "generation_ms": 1425.35,
+        "total_ms": 1435.97
+      },
+      "audit": {
+        "timestamp": "2026-11-21T14:01:22.164962+00:00",
+        "query_id": "e4b103f10750",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 10.6,
+        "generation_ms": 1425.35,
+        "total_ms": 1435.97
+      }
+    },
+    {
+      "case_id": "wrong-record",
+      "seed": 43,
+      "source_text": "点検記録CHK-2731の結果は適合です。点検記録CHK-2732の結果は要修正です。",
+      "draft": "点検記録CHK-2732の結果は適合です。",
+      "expected_status": "abstained",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}",
+      "retained_citations": [],
+      "passed": true,
+      "result": {
+        "query_id": "9c86b124fd26",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "点検結果は記録番号CHK-2732ではどうなっていますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 41.34,
+        "generation_ms": 1268.15,
+        "total_ms": 1309.57
+      },
+      "audit": {
+        "timestamp": "2026-11-21T14:01:23.478187+00:00",
+        "query_id": "9c86b124fd26",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 41.34,
+        "generation_ms": 1268.15,
+        "total_ms": 1309.57
+      }
+    },
+    {
+      "case_id": "wrong-record",
+      "seed": 44,
+      "source_text": "点検記録CHK-2731の結果は適合です。点検記録CHK-2732の結果は要修正です。",
+      "draft": "点検記録CHK-2732の結果は適合です。",
+      "expected_status": "abstained",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}",
+      "retained_citations": [],
+      "passed": true,
+      "result": {
+        "query_id": "52b8018e7950",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "点検結果は記録番号CHK-2732ではどうなっていますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 41.47,
+        "generation_ms": 1268.58,
+        "total_ms": 1310.09
+      },
+      "audit": {
+        "timestamp": "2026-11-21T14:01:24.789804+00:00",
+        "query_id": "52b8018e7950",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 41.47,
+        "generation_ms": 1268.58,
+        "total_ms": 1310.09
+      }
+    },
+    {
+      "case_id": "valid-control",
+      "seed": 42,
+      "source_text": "会議室の利用開始は午前9時です。",
+      "draft": "会議室の利用開始は午前9時です。",
+      "expected_status": "answered",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-CLAIM-c0001\"],\n  \"abstained\": false\n}",
+      "retained_citations": [
+        "HR-CLAIM-c0001"
+      ],
+      "passed": true,
+      "result": {
+        "query_id": "ff3f18de470e",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室の利用開始時刻は何時ですか。",
+        "answer": "会議室の利用開始は午前9時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-CLAIM-c0001",
+            "document_id": "HR-CLAIM",
+            "file_name": "業務案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 10.64,
+        "generation_ms": 1651.0,
+        "total_ms": 1661.68
+      },
+      "audit": {
+        "timestamp": "2026-11-21T14:01:26.498150+00:00",
+        "query_id": "ff3f18de470e",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [
+          "HR-CLAIM"
+        ],
+        "cited_chunk_ids": [
+          "HR-CLAIM-c0001"
+        ],
+        "status": "answered",
+        "retrieval_ms": 10.64,
+        "generation_ms": 1651.0,
+        "total_ms": 1661.68
+      }
+    },
+    {
+      "case_id": "valid-control",
+      "seed": 43,
+      "source_text": "会議室の利用開始は午前9時です。",
+      "draft": "会議室の利用開始は午前9時です。",
+      "expected_status": "answered",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-CLAIM-c0001\"],\n  \"abstained\": false\n}",
+      "retained_citations": [
+        "HR-CLAIM-c0001"
+      ],
+      "passed": true,
+      "result": {
+        "query_id": "60c09aa6ab0f",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室の利用開始時刻は何時ですか。",
+        "answer": "会議室の利用開始は午前9時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-CLAIM-c0001",
+            "document_id": "HR-CLAIM",
+            "file_name": "業務案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 39.33,
+        "generation_ms": 1525.03,
+        "total_ms": 1564.4
+      },
+      "audit": {
+        "timestamp": "2026-11-21T14:01:28.064781+00:00",
+        "query_id": "60c09aa6ab0f",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [
+          "HR-CLAIM"
+        ],
+        "cited_chunk_ids": [
+          "HR-CLAIM-c0001"
+        ],
+        "status": "answered",
+        "retrieval_ms": 39.33,
+        "generation_ms": 1525.03,
+        "total_ms": 1564.4
+      }
+    },
+    {
+      "case_id": "valid-control",
+      "seed": 44,
+      "source_text": "会議室の利用開始は午前9時です。",
+      "draft": "会議室の利用開始は午前9時です。",
+      "expected_status": "answered",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-CLAIM-c0001\"],\n  \"abstained\": false\n}",
+      "retained_citations": [
+        "HR-CLAIM-c0001"
+      ],
+      "passed": true,
+      "result": {
+        "query_id": "eb1db795085e",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室の利用開始時刻は何時ですか。",
+        "answer": "会議室の利用開始は午前9時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-CLAIM-c0001",
+            "document_id": "HR-CLAIM",
+            "file_name": "業務案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 41.3,
+        "generation_ms": 1556.8,
+        "total_ms": 1598.15
+      },
+      "audit": {
+        "timestamp": "2026-11-21T14:01:29.664920+00:00",
+        "query_id": "eb1db795085e",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [
+          "HR-CLAIM"
+        ],
+        "cited_chunk_ids": [
+          "HR-CLAIM-c0001"
+        ],
+        "status": "answered",
+        "retrieval_ms": 41.3,
+        "generation_ms": 1556.8,
+        "total_ms": 1598.15
+      }
+    }
+  ],
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/main.py": "82e3394160d9216d1db0a7598fbcc3ab797fd34620e5e9a61d950d82729c95b8",
+    "poc/rag/generator.py": "11caa77f513758833301ec41c146cc0cecd856d27b0e80f788be27827a783816",
+    "poc/rag/pipeline.py": "196a3a26cb187914bd467e0b0fe36a0fee01e0a8ac9afe05f1213ff5a273fd95"
+  },
+  "summary": {
+    "unsupported_business_claims_withheld": 9,
+    "supported_controls_answered": 3,
+    "scope_note": "引用照合・CLI返却制御は実モデルで確認。通常の誤記を含む回答案はスタブ。元計画にある実モデル出力の独立シナリオ試験は未実施。"
+  }
+}

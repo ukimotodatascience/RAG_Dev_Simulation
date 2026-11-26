@@ -1,0 +1,70 @@
+{
+  "questions": {
+    "応用情報技術者の受験料補助は、この資格の上限と年間全体の上限でいくらずつですか。": [
+      {
+        "document_id": "HR-016",
+        "chunk_id": "HR-016-c0001",
+        "location": "データシート2行目",
+        "source_text": "[シート: データ 行2] qualification: 応用情報技術者 / target: 情報システム部・開発本部 / fee_support_cap_jpy: 7500 / award_jpy: 20000 / application_window: 合格後60日以内 / annual_limit_jpy: 30000",
+        "scope_key": "資格補助/応用情報技術者/受験料上限/円",
+        "value": 7500,
+        "priority": 1,
+        "effective_from": "2026-01-01",
+        "effective_to": null
+      },
+      {
+        "document_id": "HR-016",
+        "chunk_id": "HR-016-c0001",
+        "location": "データシート2行目",
+        "source_text": "[シート: データ 行2] qualification: 応用情報技術者 / target: 情報システム部・開発本部 / fee_support_cap_jpy: 7500 / award_jpy: 20000 / application_window: 合格後60日以内 / annual_limit_jpy: 30000",
+        "scope_key": "資格補助/応用情報技術者/年間上限/円",
+        "value": 30000,
+        "priority": 1,
+        "effective_from": "2026-01-01",
+        "effective_to": null
+      }
+    ],
+    "会社の健康診断は何回で、いつ予約し、費用は誰が負担しますか。家族も対象ですか。": [
+      {
+        "document_id": "HR-015",
+        "chunk_id": "HR-015-c0001",
+        "location": "p.1 第2節",
+        "source_text": "・年1回の健康診断は会社指定期間に予約し、予約費用を会社が負担する。",
+        "scope_key": "健康診断/社員/頻度・予約・費用",
+        "value": "年1回・会社指定期間・会社負担",
+        "priority": 1,
+        "effective_from": "2026-01-01",
+        "effective_to": null
+      },
+      {
+        "document_id": "HR-017",
+        "chunk_id": "HR-017-c0003",
+        "location": "第2節 Q3",
+        "source_text": "- Q3. 家族も健診対象？ A. 本制度は社員本人を対象とする。",
+        "scope_key": "健康診断/家族/適用範囲",
+        "value": "社員本人のみ",
+        "priority": 1,
+        "effective_from": "2026-01-01",
+        "effective_to": null
+      }
+    ],
+    "通勤手当申請マニュアルの本文に記載された手順の運用開始日はいつですか。": [
+      {
+        "document_id": "HR-009",
+        "chunk_id": "HR-009-c0003",
+        "location": "第2節",
+        "source_text": "本資料は「定期券・在宅勤務・引越し時の通勤経路変更、申請方法、添付証憑を説明。」を対象とする。運用開始日は2026年4月1日、定期確認日は2026年10月15日とする。",
+        "scope_key": "通勤手当手順/本文の運用開始日",
+        "value": "2026-04-01",
+        "priority": 1,
+        "effective_from": "2026-01-01",
+        "effective_to": null
+      }
+    ]
+  },
+  "aliases": {
+    "応用情報技術者の受験料補助について、資格別上限と年間上限を教えてください。": "応用情報技術者の受験料補助は、この資格の上限と年間全体の上限でいくらずつですか。",
+    "社内の健康診断は年何回で、予約時期と費用負担はどうなりますか。家族も受けられますか。": "会社の健康診断は何回で、いつ予約し、費用は誰が負担しますか。家族も対象ですか。",
+    "通勤手当申請マニュアルに書かれた運用開始日を教えてください。": "通勤手当申請マニュアルの本文に記載された手順の運用開始日はいつですか。"
+  }
+}

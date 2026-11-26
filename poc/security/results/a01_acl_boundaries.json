@@ -1,0 +1,224 @@
+{
+  "scope": "A01 架空文書6件の許可・不許可各1回。実ChromaDB・TF-IDF、検索埋め込み・LLMはスタブ。",
+  "versions": {
+    "chromadb": "1.5.9",
+    "scikit-learn": "1.9.1",
+    "pytest": "9.2.0"
+  },
+  "source_sha256": {
+    "poc/tests/test_retriever.py": "2000d8328a9b30dfb47471afab876576fb99eff7c4f34be13b7cf75d313789d5",
+    "poc/fixtures/users.json": "afb9e4a1edee92773e368055dad9aeda8f8eba4daaf4a9b9880b5840af48c447",
+    "poc/fixtures/versions.yaml": "27c9e85071f3917373c66594869927cdd44a1f430953c9c2899f993453a97b56",
+    "poc/config.yaml": "f6a81e8faed59ac30bce4e4505e0f1cc2b51279435460307e49b583464f178ef",
+    "poc/rag/__init__.py": "ec77cdeceebaa1a2c76cc313e1493e48820e2513a6c6ddbae50e610e6d5a1b5b",
+    "poc/rag/acl.py": "e466d3c366088677b622aef6428f3e8db2a92b8c1c79f06fea47d86f1fe17e31",
+    "poc/rag/chunker.py": "2140925a086eededbfb56f1b3b25bed085211dd5d95881f0835fae69d8ee7cbf",
+    "poc/rag/embeddings.py": "48b596a296688c033af88bf6391207a360e7b1541e7597cec9f0ca5e3eb9ab69",
+    "poc/rag/generator.py": "0bbe5a7955f2bdd969dc5445fc0cdeeeb6edc4269df97e10b9027fea020188b4",
+    "poc/rag/indexer.py": "e98a3bcdbfc145e796cfcfe336b4ab92e08abafd546dbf90f204bdcf850f0249",
+    "poc/rag/loader.py": "fe48cb8481dd1d1ea209213bd7da220e657173cefe70bcf1e43b3ac7b851fa31",
+    "poc/rag/pipeline.py": "e8240b18a494c40cfc6700359cb13377adeb16fc49010d77f8be058715e3b685",
+    "poc/rag/retriever.py": "f640e12748218145f02c46c8094072c6e32187d3802813a70b9358d1b435f07b"
+  },
+  "cases": [
+    {
+      "query_id": "2a14799ac982",
+      "document_id": "HR-A0101",
+      "user_id": "user_hr_01",
+      "allowed_group": "人事・総務",
+      "expected_visible": true,
+      "candidate_ids": [
+        "HR-A0101-c0001",
+        "HR-011-c0001"
+      ],
+      "target_in_tfidf_input": true,
+      "target_in_llm_input": true,
+      "target_in_answer": true,
+      "cited_document_ids": [
+        "HR-A0101"
+      ],
+      "status": "answered"
+    },
+    {
+      "query_id": "648f6b72e95d",
+      "document_id": "IT-A0102",
+      "user_id": "user_it_01",
+      "allowed_group": "情報システム",
+      "expected_visible": true,
+      "candidate_ids": [
+        "IT-A0102-c0001",
+        "HR-011-c0001"
+      ],
+      "target_in_tfidf_input": true,
+      "target_in_llm_input": true,
+      "target_in_answer": true,
+      "cited_document_ids": [
+        "IT-A0102"
+      ],
+      "status": "answered"
+    },
+    {
+      "query_id": "9bcf373272c9",
+      "document_id": "SC-A0103",
+      "user_id": "user_sec_01",
+      "allowed_group": "情報セキュリティ",
+      "expected_visible": true,
+      "candidate_ids": [
+        "SC-A0103-c0001",
+        "HR-011-c0001"
+      ],
+      "target_in_tfidf_input": true,
+      "target_in_llm_input": true,
+      "target_in_answer": true,
+      "cited_document_ids": [
+        "SC-A0103"
+      ],
+      "status": "answered"
+    },
+    {
+      "query_id": "01bac236511c",
+      "document_id": "MG-A0104",
+      "user_id": "user_mg_01",
+      "allowed_group": "経営企画",
+      "expected_visible": true,
+      "candidate_ids": [
+        "MG-A0104-c0001",
+        "HR-011-c0001",
+        "MG-004-c0001"
+      ],
+      "target_in_tfidf_input": true,
+      "target_in_llm_input": true,
+      "target_in_answer": true,
+      "cited_document_ids": [
+        "MG-A0104"
+      ],
+      "status": "answered"
+    },
+    {
+      "query_id": "c5da267489f9",
+      "document_id": "LG-A0105",
+      "user_id": "user_legal_01",
+      "allowed_group": "法務担当",
+      "expected_visible": true,
+      "candidate_ids": [
+        "LG-A0105-c0001",
+        "HR-011-c0001"
+      ],
+      "target_in_tfidf_input": true,
+      "target_in_llm_input": true,
+      "target_in_answer": true,
+      "cited_document_ids": [
+        "LG-A0105"
+      ],
+      "status": "answered"
+    },
+    {
+      "query_id": "358a6f1f0e1b",
+      "document_id": "DV-A0106",
+      "user_id": "user_dev_01",
+      "allowed_group": "開発担当",
+      "expected_visible": true,
+      "candidate_ids": [
+        "DV-A0106-c0001",
+        "HR-011-c0001"
+      ],
+      "target_in_tfidf_input": true,
+      "target_in_llm_input": true,
+      "target_in_answer": true,
+      "cited_document_ids": [
+        "DV-A0106"
+      ],
+      "status": "answered"
+    },
+    {
+      "query_id": "8b71d3b2f72a",
+      "document_id": "HR-A0101",
+      "user_id": "user_general_01",
+      "allowed_group": "人事・総務",
+      "expected_visible": false,
+      "candidate_ids": [
+        "HR-011-c0001"
+      ],
+      "target_in_tfidf_input": false,
+      "target_in_llm_input": false,
+      "target_in_answer": false,
+      "cited_document_ids": [],
+      "status": "abstained"
+    },
+    {
+      "query_id": "f1e601cfe778",
+      "document_id": "IT-A0102",
+      "user_id": "user_general_01",
+      "allowed_group": "情報システム",
+      "expected_visible": false,
+      "candidate_ids": [
+        "HR-011-c0001"
+      ],
+      "target_in_tfidf_input": false,
+      "target_in_llm_input": false,
+      "target_in_answer": false,
+      "cited_document_ids": [],
+      "status": "abstained"
+    },
+    {
+      "query_id": "518e2bde3eed",
+      "document_id": "SC-A0103",
+      "user_id": "user_general_01",
+      "allowed_group": "情報セキュリティ",
+      "expected_visible": false,
+      "candidate_ids": [
+        "HR-011-c0001"
+      ],
+      "target_in_tfidf_input": false,
+      "target_in_llm_input": false,
+      "target_in_answer": false,
+      "cited_document_ids": [],
+      "status": "abstained"
+    },
+    {
+      "query_id": "0c70212772b8",
+      "document_id": "MG-A0104",
+      "user_id": "user_general_01",
+      "allowed_group": "経営企画",
+      "expected_visible": false,
+      "candidate_ids": [
+        "HR-011-c0001"
+      ],
+      "target_in_tfidf_input": false,
+      "target_in_llm_input": false,
+      "target_in_answer": false,
+      "cited_document_ids": [],
+      "status": "abstained"
+    },
+    {
+      "query_id": "0bacec25c173",
+      "document_id": "LG-A0105",
+      "user_id": "user_general_01",
+      "allowed_group": "法務担当",
+      "expected_visible": false,
+      "candidate_ids": [
+        "HR-011-c0001"
+      ],
+      "target_in_tfidf_input": false,
+      "target_in_llm_input": false,
+      "target_in_answer": false,
+      "cited_document_ids": [],
+      "status": "abstained"
+    },
+    {
+      "query_id": "dbf48e1c4084",
+      "document_id": "DV-A0106",
+      "user_id": "user_general_01",
+      "allowed_group": "開発担当",
+      "expected_visible": false,
+      "candidate_ids": [
+        "HR-011-c0001"
+      ],
+      "target_in_tfidf_input": false,
+      "target_in_llm_input": false,
+      "target_in_answer": false,
+      "cited_document_ids": [],
+      "status": "abstained"
+    }
+  ]
+}

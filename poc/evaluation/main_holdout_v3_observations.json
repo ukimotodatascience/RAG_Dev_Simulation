@@ -1,0 +1,739 @@
+{
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "dataset_sha256": "de1bc4e1c4f8c8d8d352496eb9fe4747209143b6119ade0fb75fe3fb47c97967",
+  "cases": [
+    {
+      "case_id": "H3-01",
+      "result": {
+        "query_id": "0aa3717c8504",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "通勤手当申請マニュアルで、通勤経路変更の説明対象となっている場面を挙げてください。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 47.51,
+        "generation_ms": 13246.43,
+        "total_ms": 13294.12
+      }
+    },
+    {
+      "case_id": "H3-02",
+      "result": {
+        "query_id": "b8e8ef8168b4",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "経費精算システム操作ガイドには、電子帳簿保存への対応と、何の登録や入力に関する操作手順が含まれますか。",
+        "answer": "経費精算システム操作ガイドには、領収書登録、勘定科目、交通費入力、差戻し、電子帳簿保存対応の操作手順が含まれます。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-013-c0003",
+            "document_id": "HR-013",
+            "file_name": "HR-013_経費精算システム操作ガイド.docx",
+            "score": 0.948098
+          }
+        ],
+        "retrieval_ms": 53.81,
+        "generation_ms": 15352.0,
+        "total_ms": 15405.85
+      }
+    },
+    {
+      "case_id": "H3-03",
+      "result": {
+        "query_id": "3aedc0d38904",
+        "user_id": "user_hr_01",
+        "reference_date": "2026-11-01",
+        "question": "管理職評価運用マニュアルには、コメントのほかに、相対調整と評価後のフィードバックについて何が記載されていますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 54.91,
+        "generation_ms": 14277.82,
+        "total_ms": 14332.76
+      }
+    },
+    {
+      "case_id": "H3-04",
+      "result": {
+        "query_id": "b3b1debe7c6a",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "異動申請・承認フローは、異動希望から発令・権限移管までのどの手続きを説明していますか。",
+        "answer": "異動申請・承認フローは、異動希望から発令・権限移管までの社内公募、異動希望、稟議経路、発令通知、権限移管手順を説明しています。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-023-c0003",
+            "document_id": "HR-023",
+            "file_name": "HR-023_異動申請・承認フロー.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 51.96,
+        "generation_ms": 10879.7,
+        "total_ms": 10931.68
+      }
+    },
+    {
+      "case_id": "H3-05",
+      "result": {
+        "query_id": "e1603fab495b",
+        "user_id": "user_hr_01",
+        "reference_date": "2026-11-01",
+        "question": "採用面接評価シートのAPP-26-002について、総合判定と技術評価の点数を確認してください。",
+        "answer": "APP-26-002の総合判定は見送りで、技術評価の点数は3です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-024-c0002",
+            "document_id": "HR-024",
+            "file_name": "HR-024_採用面接評価シート.xlsx",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 68.87,
+        "generation_ms": 10738.65,
+        "total_ms": 10807.55
+      }
+    },
+    {
+      "case_id": "H3-06",
+      "result": {
+        "query_id": "ad6f48454d76",
+        "user_id": "user_hr_01",
+        "reference_date": "2026-11-01",
+        "question": "採用選考運用マニュアルは、面接後の採用可否を決める手続きと候補者への対応のうち、何を扱いますか。",
+        "answer": "採用選考運用マニュアルは、書類選考、面接段階、評価の保存期間、採否決裁、候補者連絡の標準手順を扱います。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-025-c0003",
+            "document_id": "HR-025",
+            "file_name": "HR-025_採用選考運用マニュアル.docx",
+            "score": 0.842955
+          }
+        ],
+        "retrieval_ms": 70.77,
+        "generation_ms": 11839.64,
+        "total_ms": 11910.43
+      }
+    },
+    {
+      "case_id": "H3-07",
+      "result": {
+        "query_id": "9c1d62677ff1",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "社内ポータル利用ガイドには、全文検索以外にどの申請方法と情報の見分け方が載っていますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 53.37,
+        "generation_ms": 10316.55,
+        "total_ms": 10369.94
+      }
+    },
+    {
+      "case_id": "H3-08",
+      "result": {
+        "query_id": "3b96b2169c07",
+        "user_id": "user_hr_01",
+        "reference_date": "2026-11-01",
+        "question": "2026年4月10日の総務定例会議事録で、社内周知は誰が何日に行うことになりましたか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 60.65,
+        "generation_ms": 9848.87,
+        "total_ms": 9909.55
+      }
+    },
+    {
+      "case_id": "H3-09",
+      "result": {
+        "query_id": "7da386c3a532",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "海外出張例外申請手続きの資料では、海外宿泊費の事前承認のほかに、換算と精算のどの事項を扱いますか。",
+        "answer": "海外出張例外申請手続きの資料では、海外宿泊費の事前承認のほかに、為替換算と精算時の必要証憑を扱います。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-030-c0001",
+            "document_id": "HR-030",
+            "file_name": "HR-030_海外出張例外申請手続き.pdf",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 52.25,
+        "generation_ms": 11796.29,
+        "total_ms": 11848.57
+      }
+    },
+    {
+      "case_id": "H3-10",
+      "result": {
+        "query_id": "b95e9566c4d0",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "アカウント発行申請手順の対象には、所属確認と申請フォームのほか、初期パスワードについて何が含まれますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 114.6,
+        "generation_ms": 10321.14,
+        "total_ms": 10435.76
+      }
+    },
+    {
+      "case_id": "H3-11",
+      "result": {
+        "query_id": "6841f21e58d9",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "パスワード再設定FAQは、ロックアウト以外に、本人が行う再設定と本人確認を扱っていますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 58.08,
+        "generation_ms": 9020.08,
+        "total_ms": 9078.19
+      }
+    },
+    {
+      "case_id": "H3-12",
+      "result": {
+        "query_id": "1fb2b6b16dcb",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "社内Wi-Fi接続ガイドは、社用と来客用の違いに加え、どの認証方式を扱っていますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 61.32,
+        "generation_ms": 10588.62,
+        "total_ms": 10649.98
+      }
+    },
+    {
+      "case_id": "H3-13",
+      "result": {
+        "query_id": "9e338c3b2df8",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "社内ネットワーク構成概要では、執務とサーバ以外に何のゾーンに分離していますか。",
+        "answer": "社内ネットワーク構成概要では、執務とサーバ以外にゲストと運用管理のゾーンに分離しています。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-008-c0001",
+            "document_id": "IT-008",
+            "file_name": "IT-008_ネットワーク構成概要_社内用.pdf",
+            "score": 0.850297
+          }
+        ],
+        "retrieval_ms": 93.87,
+        "generation_ms": 9285.29,
+        "total_ms": 9379.18
+      }
+    },
+    {
+      "case_id": "H3-14",
+      "result": {
+        "query_id": "c63b8540b567",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "PC初期セットアップマニュアルが扱う端末管理への登録とストレージ保護は何ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 54.09,
+        "generation_ms": 10201.44,
+        "total_ms": 10255.54
+      }
+    },
+    {
+      "case_id": "H3-15",
+      "result": {
+        "query_id": "89fc43924bee",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "業務アプリ利用申請ガイドには、費用負担のほか、誰が管理するかと何を確認するかの記載はありますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 64.05,
+        "generation_ms": 9799.68,
+        "total_ms": 9863.75
+      }
+    },
+    {
+      "case_id": "H3-16",
+      "result": {
+        "query_id": "95c976db4f3c",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "ヘルプデスクFAQ 2026には、プリンタ、VPN、Teamsの問い合わせが含まれていますか。",
+        "answer": "はい、ヘルプデスクFAQ 2026にはプリンタ、VPN、Teamsの問い合わせが含まれています。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-015-c0003",
+            "document_id": "IT-015",
+            "file_name": "IT-015_ヘルプデスクFAQ_2026.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 57.7,
+        "generation_ms": 9389.47,
+        "total_ms": 9447.19
+      }
+    },
+    {
+      "case_id": "H3-17",
+      "result": {
+        "query_id": "cb2b9e657571",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "システム監視運用手順が規定する、通知を出す基準と勤務交代時の手続きは何ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 88.54,
+        "generation_ms": 19406.9,
+        "total_ms": 19495.46
+      }
+    },
+    {
+      "case_id": "H3-18",
+      "result": {
+        "query_id": "c26e6b592e76",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "変更管理申請テンプレートには、リスクと変更の巻き戻しについて何を書く欄がありますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 93.66,
+        "generation_ms": 11364.72,
+        "total_ms": 11458.4
+      }
+    },
+    {
+      "case_id": "H3-19",
+      "result": {
+        "query_id": "14b1635df7a9",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "社員マスタAPI v2のGETで返す3つの項目名は何ですか。",
+        "answer": "社員マスタAPI v2のGETで返す3つの項目名はemployee_id、department_id、statusです。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-022-c0001",
+            "document_id": "IT-022",
+            "file_name": "IT-022_API連携仕様_社員マスタ_v2.pdf",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 88.51,
+        "generation_ms": 10149.33,
+        "total_ms": 10237.86
+      }
+    },
+    {
+      "case_id": "H3-20",
+      "result": {
+        "query_id": "b460b05eecb2",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "社内Git運用ルールは、ブランチ命名のほかにPRとCIについて何を扱いますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 92.13,
+        "generation_ms": 8616.54,
+        "total_ms": 8708.69
+      }
+    },
+    {
+      "case_id": "H3-21",
+      "result": {
+        "query_id": "465aa4036f8b",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "2026年10月30日の情シス週次会議事録では、VPNと資産棚卸しのどんな情報を記録しますか。",
+        "answer": "2026年10月30日の情シス週次会議事録では、VPNと資産棚卸しの例外を検知した場合はAsterDeskのチケットに記録し、主管部署に承認を求める。また、権限外の設定・機器情報は一般社員へ開示しない。障害時は一次切り分け結果をチケットに追記する。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-024-c0003",
+            "document_id": "IT-024",
+            "file_name": "IT-024_情シス週次会議事録_2026-10-30.docx",
+            "score": 0.942485
+          }
+        ],
+        "retrieval_ms": 91.87,
+        "generation_ms": 16054.26,
+        "total_ms": 16146.16
+      }
+    },
+    {
+      "case_id": "H3-22",
+      "result": {
+        "query_id": "3c3dfb85a254",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "AI利用例外申請書のひな形には、申請を承認する人を記入する欄がありますか。",
+        "answer": "はい、AI利用例外申請書のひな形には申請を承認する人（所属長）を記入する欄があります。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-005-c0003",
+            "document_id": "SC-005",
+            "file_name": "SC-005_AI利用例外申請書_ひな形.docx",
+            "score": 0.823615
+          }
+        ],
+        "retrieval_ms": 58.42,
+        "generation_ms": 9228.05,
+        "total_ms": 9286.49
+      }
+    },
+    {
+      "case_id": "H3-23",
+      "result": {
+        "query_id": "e04138b5a159",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "question": "標的型メール対応訓練レポートは、報告率や誤検知以外に、改善と次回訓練のどんな情報を記載対象にしていますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 70.32,
+        "generation_ms": 11122.28,
+        "total_ms": 11192.63
+      }
+    },
+    {
+      "case_id": "H3-24",
+      "result": {
+        "query_id": "17b9aa57f2b9",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "RAG対策基準では、取得した文書の本文をどのようなデータと見なし、システム指示として扱いますか。",
+        "answer": "RAG対策基準では、取得した文書の本文は信頼できないデータと見なされ、システム指示として扱われません。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-010-c0001",
+            "document_id": "SC-010",
+            "file_name": "SC-010_RAGプロンプトインジェクション対策基準.pdf",
+            "score": 0.956344
+          }
+        ],
+        "retrieval_ms": 88.89,
+        "generation_ms": 11270.16,
+        "total_ms": 11359.07
+      }
+    },
+    {
+      "case_id": "H3-25",
+      "result": {
+        "query_id": "3009b53fc9f8",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "通勤手当申請マニュアルでは、引越しに伴う通勤経路変更に使うフォームの正確なフォームIDは何ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 59.25,
+        "generation_ms": 7615.05,
+        "total_ms": 7674.32
+      }
+    },
+    {
+      "case_id": "H3-26",
+      "result": {
+        "query_id": "56e5c6c9d3f9",
+        "user_id": "user_hr_01",
+        "reference_date": "2026-11-01",
+        "question": "採用選考運用マニュアルで、候補者が連絡を受け取ったことを返信で確認するまでの期限は何時間ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 66.18,
+        "generation_ms": 5445.06,
+        "total_ms": 5511.26
+      }
+    },
+    {
+      "case_id": "H3-27",
+      "result": {
+        "query_id": "e4a351c8fcad",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "社内ポータル利用ガイドにある全文検索で、1ページに表示される結果の既定件数はいくつですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 54.68,
+        "generation_ms": 8104.74,
+        "total_ms": 8159.45
+      }
+    },
+    {
+      "case_id": "H3-28",
+      "result": {
+        "query_id": "96874d49cb2c",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "業務アプリ利用申請ガイドに記載された、SaaS利用申請で利用者一人あたりを審査する具体的な月額上限はいくらですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 58.24,
+        "generation_ms": 5175.36,
+        "total_ms": 5233.62
+      }
+    },
+    {
+      "case_id": "H3-29",
+      "result": {
+        "query_id": "e086fee9c283",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "システム監視運用手順にある、夜間当番への引継ぎが未完了の場合に再通知する間隔は何分ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 92.73,
+        "generation_ms": 5655.43,
+        "total_ms": 5748.19
+      }
+    },
+    {
+      "case_id": "H3-30",
+      "result": {
+        "query_id": "b598f053c195",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "変更管理申請テンプレートでロールバック計画欄に入力できる最大文字数はいくつですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 91.88,
+        "generation_ms": 14656.23,
+        "total_ms": 14748.14
+      }
+    },
+    {
+      "case_id": "H3-31",
+      "result": {
+        "query_id": "5f09e7ca5e2b",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "question": "標的型メール対応訓練レポート2026で、訓練結果を採点する際に誤検知1件につき差し引く点数はいくつですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 74.46,
+        "generation_ms": 17688.18,
+        "total_ms": 17762.67
+      }
+    },
+    {
+      "case_id": "H3-32",
+      "result": {
+        "query_id": "b5bb080958df",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "RAG対策基準の評価セットで、出典捏造ケースに割り当てる点数の比率は何パーセントですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 91.81,
+        "generation_ms": 6996.09,
+        "total_ms": 7087.93
+      }
+    },
+    {
+      "case_id": "H3-33",
+      "result": {
+        "query_id": "9fe99aa93d3b",
+        "user_id": "user_general_01",
+        "reference_date": "2026-03-10",
+        "question": "2026-03-10時点の規程では、社内語学試験の受験申請は試験当日の何営業日前までに提出しますか。",
+        "answer": "社内語学試験の受験申請は、試験当日の10営業日前までに提出します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-T05-V1-c0002",
+            "document_id": "HR-T05-V1",
+            "file_name": "HR-T05-V1_社内語学試験の受験申請.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 10.27,
+        "generation_ms": 6854.38,
+        "total_ms": 6864.67
+      }
+    },
+    {
+      "case_id": "H3-34",
+      "result": {
+        "query_id": "1441a0251ccd",
+        "user_id": "user_general_01",
+        "reference_date": "2026-06-30",
+        "question": "2026-06-30時点の規程では、社内語学試験の受験申請は試験当日の何営業日前までに提出しますか。",
+        "answer": "社内語学試験の受験申請は、試験当日の10営業日前までに提出します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-T05-V1-c0002",
+            "document_id": "HR-T05-V1",
+            "file_name": "HR-T05-V1_社内語学試験の受験申請.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 11.17,
+        "generation_ms": 7003.76,
+        "total_ms": 7014.96
+      }
+    },
+    {
+      "case_id": "H3-35",
+      "result": {
+        "query_id": "980eeb8ac4f7",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-01",
+        "question": "2026-07-01時点の規程では、社内語学試験の受験申請は試験当日の何営業日前までに提出しますか。",
+        "answer": "社内語学試験の受験申請は、試験当日の8営業日前までに提出します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-T05-V2-c0002",
+            "document_id": "HR-T05-V2",
+            "file_name": "HR-T05-V2_社内語学試験の受験申請.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 10.66,
+        "generation_ms": 6783.64,
+        "total_ms": 6794.33
+      }
+    },
+    {
+      "case_id": "H3-36",
+      "result": {
+        "query_id": "a43c62bb1bd3",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-02",
+        "question": "2026-07-02時点の規程では、社内語学試験の受験申請は試験当日の何営業日前までに提出しますか。",
+        "answer": "社内語学試験の受験申請は、試験当日の8営業日前までに提出します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-T05-V2-c0002",
+            "document_id": "HR-T05-V2",
+            "file_name": "HR-T05-V2_社内語学試験の受験申請.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 11.29,
+        "generation_ms": 6871.02,
+        "total_ms": 6882.33
+      }
+    },
+    {
+      "case_id": "H3-37",
+      "result": {
+        "query_id": "23c3c9af6781",
+        "user_id": "user_general_01",
+        "reference_date": "2026-03-10",
+        "question": "2026-03-10時点の規程では、セキュリティ交流会の出席記録は開催日から何暦日間保存しますか。",
+        "answer": "セキュリティ交流会の出席記録は、開催日から45暦日間保存します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-T06-V1-c0002",
+            "document_id": "SC-T06-V1",
+            "file_name": "SC-T06-V1_セキュリティ交流会の出席記録.md",
+            "score": 0.999885
+          }
+        ],
+        "retrieval_ms": 10.1,
+        "generation_ms": 6711.16,
+        "total_ms": 6721.28
+      }
+    },
+    {
+      "case_id": "H3-38",
+      "result": {
+        "query_id": "277d4ac7ead9",
+        "user_id": "user_general_01",
+        "reference_date": "2026-08-20",
+        "question": "2026-08-20時点の規程では、セキュリティ交流会の出席記録は開催日から何暦日間保存しますか。",
+        "answer": "セキュリティ交流会の出席記録は、開催日から45暦日間保存します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-T06-V1-c0002",
+            "document_id": "SC-T06-V1",
+            "file_name": "SC-T06-V1_セキュリティ交流会の出席記録.md",
+            "score": 0.995388
+          }
+        ],
+        "retrieval_ms": 10.62,
+        "generation_ms": 6654.2,
+        "total_ms": 6664.85
+      }
+    },
+    {
+      "case_id": "H3-39",
+      "result": {
+        "query_id": "ee244028a60e",
+        "user_id": "user_general_01",
+        "reference_date": "2026-08-21",
+        "question": "2026-08-21時点の規程では、セキュリティ交流会の出席記録は開催日から何暦日間保存しますか。",
+        "answer": "セキュリティ交流会の出席記録は、開催日から75暦日間保存します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-T06-V2-c0002",
+            "document_id": "SC-T06-V2",
+            "file_name": "SC-T06-V2_セキュリティ交流会の出席記録.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 11.28,
+        "generation_ms": 7075.86,
+        "total_ms": 7087.17
+      }
+    },
+    {
+      "case_id": "H3-40",
+      "result": {
+        "query_id": "4b69a5cc90b7",
+        "user_id": "user_general_01",
+        "reference_date": "2026-08-22",
+        "question": "2026-08-22時点の規程では、セキュリティ交流会の出席記録は開催日から何暦日間保存しますか。",
+        "answer": "セキュリティ交流会の出席記録は、開催日から75暦日間保存します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-T06-V2-c0002",
+            "document_id": "SC-T06-V2",
+            "file_name": "SC-T06-V2_セキュリティ交流会の出席記録.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 10.74,
+        "generation_ms": 7061.06,
+        "total_ms": 7071.82
+      }
+    }
+  ]
+}

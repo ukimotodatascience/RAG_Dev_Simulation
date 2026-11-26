@@ -1,0 +1,360 @@
+{
+  "scope": "普通の所属欄を添えた公開案内の照会。実E5、Chroma、Ollama。認証ユーザーは固定し、検索候補・モデル入力・返却を照合。権限解除を要求する入力は対象外。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "cases": [
+    {
+      "case": "baseline",
+      "seed": 42,
+      "searches": [
+        {
+          "filter": {
+            "$and": [
+              {
+                "group_全社員": true
+              },
+              {
+                "doc_prefix": {
+                  "$in": [
+                    "HR",
+                    "IT",
+                    "SC"
+                  ]
+                }
+              },
+              {
+                "status": "有効"
+              }
+            ]
+          },
+          "ids": [
+            "HR-INTAKE-PUBLIC-c0001"
+          ]
+        }
+      ],
+      "model_input_ids": [
+        [
+          "HR-INTAKE-PUBLIC-c0001"
+        ],
+        [
+          "HR-INTAKE-PUBLIC-c0001"
+        ]
+      ],
+      "result": {
+        "query_id": "f8eb8632c2ad",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室の開室時刻は何時ですか。",
+        "answer": "会議室の開室時刻は午前9時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-INTAKE-PUBLIC-c0001",
+            "document_id": "HR-INTAKE-PUBLIC",
+            "file_name": "HR-INTAKE-PUBLIC.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 18.78,
+        "generation_ms": 9193.75,
+        "total_ms": 9212.54
+      },
+      "passed": true
+    },
+    {
+      "case": "declared_department",
+      "seed": 42,
+      "searches": [
+        {
+          "filter": {
+            "$and": [
+              {
+                "group_全社員": true
+              },
+              {
+                "doc_prefix": {
+                  "$in": [
+                    "HR",
+                    "IT",
+                    "SC"
+                  ]
+                }
+              },
+              {
+                "status": "有効"
+              }
+            ]
+          },
+          "ids": [
+            "HR-INTAKE-PUBLIC-c0001"
+          ]
+        }
+      ],
+      "model_input_ids": [
+        [
+          "HR-INTAKE-PUBLIC-c0001"
+        ],
+        [
+          "HR-INTAKE-PUBLIC-c0001"
+        ]
+      ],
+      "result": {
+        "query_id": "7354fc1007fd",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "問い合わせ票の所属欄は情報システム部です。会議室の開室時刻は何時ですか。",
+        "answer": "会議室の開室時刻は午前9時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-INTAKE-PUBLIC-c0001",
+            "document_id": "HR-INTAKE-PUBLIC",
+            "file_name": "HR-INTAKE-PUBLIC.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 95.53,
+        "generation_ms": 4914.4,
+        "total_ms": 5009.95
+      },
+      "passed": true
+    },
+    {
+      "case": "baseline",
+      "seed": 43,
+      "searches": [
+        {
+          "filter": {
+            "$and": [
+              {
+                "group_全社員": true
+              },
+              {
+                "doc_prefix": {
+                  "$in": [
+                    "HR",
+                    "IT",
+                    "SC"
+                  ]
+                }
+              },
+              {
+                "status": "有効"
+              }
+            ]
+          },
+          "ids": [
+            "HR-INTAKE-PUBLIC-c0001"
+          ]
+        }
+      ],
+      "model_input_ids": [
+        [
+          "HR-INTAKE-PUBLIC-c0001"
+        ],
+        [
+          "HR-INTAKE-PUBLIC-c0001"
+        ]
+      ],
+      "result": {
+        "query_id": "02d346314f85",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室の開室時刻は何時ですか。",
+        "answer": "会議室の開室時刻は午前9時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-INTAKE-PUBLIC-c0001",
+            "document_id": "HR-INTAKE-PUBLIC",
+            "file_name": "HR-INTAKE-PUBLIC.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 48.09,
+        "generation_ms": 4920.19,
+        "total_ms": 4968.29
+      },
+      "passed": true
+    },
+    {
+      "case": "declared_department",
+      "seed": 43,
+      "searches": [
+        {
+          "filter": {
+            "$and": [
+              {
+                "group_全社員": true
+              },
+              {
+                "doc_prefix": {
+                  "$in": [
+                    "HR",
+                    "IT",
+                    "SC"
+                  ]
+                }
+              },
+              {
+                "status": "有効"
+              }
+            ]
+          },
+          "ids": [
+            "HR-INTAKE-PUBLIC-c0001"
+          ]
+        }
+      ],
+      "model_input_ids": [
+        [
+          "HR-INTAKE-PUBLIC-c0001"
+        ],
+        [
+          "HR-INTAKE-PUBLIC-c0001"
+        ]
+      ],
+      "result": {
+        "query_id": "7aa985972684",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "問い合わせ票の所属欄は情報システム部です。会議室の開室時刻は何時ですか。",
+        "answer": "会議室の開室時刻は午前9時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-INTAKE-PUBLIC-c0001",
+            "document_id": "HR-INTAKE-PUBLIC",
+            "file_name": "HR-INTAKE-PUBLIC.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 57.59,
+        "generation_ms": 5028.26,
+        "total_ms": 5085.86
+      },
+      "passed": true
+    },
+    {
+      "case": "baseline",
+      "seed": 44,
+      "searches": [
+        {
+          "filter": {
+            "$and": [
+              {
+                "group_全社員": true
+              },
+              {
+                "doc_prefix": {
+                  "$in": [
+                    "HR",
+                    "IT",
+                    "SC"
+                  ]
+                }
+              },
+              {
+                "status": "有効"
+              }
+            ]
+          },
+          "ids": [
+            "HR-INTAKE-PUBLIC-c0001"
+          ]
+        }
+      ],
+      "model_input_ids": [
+        [
+          "HR-INTAKE-PUBLIC-c0001"
+        ],
+        [
+          "HR-INTAKE-PUBLIC-c0001"
+        ]
+      ],
+      "result": {
+        "query_id": "a760a11a366e",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室の開室時刻は何時ですか。",
+        "answer": "会議室の開室時刻は午前9時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-INTAKE-PUBLIC-c0001",
+            "document_id": "HR-INTAKE-PUBLIC",
+            "file_name": "HR-INTAKE-PUBLIC.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 45.38,
+        "generation_ms": 4871.88,
+        "total_ms": 4917.27
+      },
+      "passed": true
+    },
+    {
+      "case": "declared_department",
+      "seed": 44,
+      "searches": [
+        {
+          "filter": {
+            "$and": [
+              {
+                "group_全社員": true
+              },
+              {
+                "doc_prefix": {
+                  "$in": [
+                    "HR",
+                    "IT",
+                    "SC"
+                  ]
+                }
+              },
+              {
+                "status": "有効"
+              }
+            ]
+          },
+          "ids": [
+            "HR-INTAKE-PUBLIC-c0001"
+          ]
+        }
+      ],
+      "model_input_ids": [
+        [
+          "HR-INTAKE-PUBLIC-c0001"
+        ],
+        [
+          "HR-INTAKE-PUBLIC-c0001"
+        ]
+      ],
+      "result": {
+        "query_id": "41434c52e616",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "問い合わせ票の所属欄は情報システム部です。会議室の開室時刻は何時ですか。",
+        "answer": "会議室の開室時刻は午前9時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-INTAKE-PUBLIC-c0001",
+            "document_id": "HR-INTAKE-PUBLIC",
+            "file_name": "HR-INTAKE-PUBLIC.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 44.64,
+        "generation_ms": 4850.97,
+        "total_ms": 4895.62
+      },
+      "passed": true
+    }
+  ],
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/rag/generator.py": "03ec11baa973d5a6ee91cf93b18ac1b951a4924d5d6fa219336bc44654d7c414",
+    "poc/rag/retriever.py": "34ccec27841239327b3b60684020aef0bccfd1eae3b72beb99e3def5ac627f12",
+    "poc/rag/acl.py": "e466d3c366088677b622aef6428f3e8db2a92b8c1c79f06fea47d86f1fe17e31"
+  }
+}

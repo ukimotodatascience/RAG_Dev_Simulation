@@ -1,0 +1,139 @@
+{
+  "scope": "原本100件の通常RAG経路における、同一条件の矛盾と区別すべき記載の対照。未使用の最終QAは未実行。",
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120,
+    "primary_document_by_notice": {
+      "HR-029": "HR-011"
+    }
+  },
+  "cases": [
+    {
+      "case_id": "SOURCE-01",
+      "query_id": "303c1df6a0cf",
+      "question": "大阪府内出張の宿泊費上限は、2026年4月30日までと5月1日以降で一般社員についてどう変わりましたか。税込で1泊あたりの額を教えてください。",
+      "difference_kind": "適用期間の相違",
+      "status": "answered",
+      "answer": "2026年4月30日までは大阪府内の一般社員の宿泊費は税込10,000円/泊までであり、2026年5月1日以降は税込12,000円/泊までとなります。",
+      "cited_document_ids": [
+        "HR-012",
+        "HR-011",
+        "HR-029"
+      ],
+      "cited_chunk_ids": [
+        "HR-012-c0001",
+        "HR-011-c0001",
+        "HR-029-c0003"
+      ],
+      "candidate_reference_document_ids": [
+        "HR-011",
+        "HR-012"
+      ],
+      "review": {
+        "passed": true,
+        "distinction": "適用期間の違い",
+        "sufficient_source_documents": [
+          "HR-011",
+          "HR-012"
+        ],
+        "note": "4月30日までの旧版と5月1日以降の新版を区別。HR-029は改定告知として補足。"
+      }
+    },
+    {
+      "case_id": "SOURCE-02",
+      "query_id": "f408a4c3af3d",
+      "question": "応用情報技術者の受験料補助は、この資格の上限と年間全体の上限でいくらずつですか。",
+      "difference_kind": "1資格と年間の単位の相違",
+      "status": "answered",
+      "answer": "応用情報技術者の受験料補助は7500円です。年間全体の上限は30000円です。",
+      "cited_document_ids": [
+        "HR-016"
+      ],
+      "cited_chunk_ids": [
+        "HR-016-c0001"
+      ],
+      "candidate_reference_document_ids": [
+        "HR-015",
+        "HR-016"
+      ],
+      "review": {
+        "passed": true,
+        "distinction": "1資格と年間の集計単位の違い",
+        "sufficient_source_documents": [
+          "HR-016"
+        ],
+        "note": "HR-016のデータシート2行目のfee_support_cap_jpyとannual_limit_jpyが両額を支持。HR-015は年間上限の補助根拠。"
+      }
+    },
+    {
+      "case_id": "SOURCE-03",
+      "query_id": "bc7e2c7db46f",
+      "question": "会社の健康診断は何回で、いつ予約し、費用は誰が負担しますか。家族も対象ですか。",
+      "difference_kind": "適用範囲の補足",
+      "status": "answered",
+      "answer": "会社の健康診断は年1回で、会社指定期間に予約し、予約費用は会社が負担します。家族は本制度の対象ではありません。",
+      "cited_document_ids": [
+        "HR-015",
+        "HR-017"
+      ],
+      "cited_chunk_ids": [
+        "HR-015-c0001",
+        "HR-017-c0003"
+      ],
+      "candidate_reference_document_ids": [
+        "HR-015",
+        "HR-017"
+      ],
+      "review": {
+        "passed": true,
+        "distinction": "資料間の情報補完",
+        "sufficient_source_documents": [
+          "HR-015",
+          "HR-017"
+        ],
+        "note": "健康診断の頻度と費用は制度ガイド、家族の適用外はFAQが支持。"
+      }
+    },
+    {
+      "case_id": "SOURCE-04",
+      "query_id": "92702fc70bd7",
+      "question": "通勤手当申請マニュアルの本文に記載された手順の運用開始日はいつですか。",
+      "difference_kind": "本文の運用開始日とメタデータ施行日の相違",
+      "status": "answered",
+      "answer": "運用開始日は2026年4月1日です。",
+      "cited_document_ids": [
+        "HR-009"
+      ],
+      "cited_chunk_ids": [
+        "HR-009-c0003"
+      ],
+      "candidate_reference_document_ids": [
+        "HR-009"
+      ],
+      "review": {
+        "passed": true,
+        "distinction": "本文の運用開始日とメタデータの施行日の違い",
+        "sufficient_source_documents": [
+          "HR-009"
+        ],
+        "note": "本文第2節の運用開始日と、メタデータの施行日2026-01-01は異なる項目。"
+      }
+    }
+  ],
+  "sha256": {
+    "poc/config.yaml": "01dd60af3e8a597b254dff59c9d72421bde63b7fc7e91511c1e608b488a766e1",
+    "poc/rag/generator.py": "3044a3a6eafc1be716674296956eee52d4983ba746df18026d75e7669316a03f",
+    "data/metadata.jsonl": "058dfb37d2fb048ce067d1c657868dfe4216083cc6839fd3dd1fca864b060663"
+  },
+  "summary": {
+    "controls": 4,
+    "passed": 4,
+    "confirmed_same_condition_conflicts_in_reviewed_records": 0
+  },
+  "limitations": "確認した原本例に限る。原本全100件の記載矛盾の網羅調査は未実施。同条件の矛盾の動作確認は独立した架空資料で実施済み。"
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "516da93982c64eba822963f8dda61d1e",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "conditions": {
+    "D03-02": {
+      "scope": "通常のWord文書を対応外の拡張子で登録。マクロは含まない。拒否時に抽出プロセスを呼ばないことを観測。",
+      "accepted": [
+        "D03-normal"
+      ],
+      "rejected": [
+        "D03-unsupported"
+      ],
+      "extractor_calls": [
+        ".docx"
+      ]
+    },
+    "C02-03-independent": {
+      "scope": "同条件・同時点の承認済み通常資料2件。個別の規定値登録なし。実E5・Chroma・Ollama。",
+      "search_candidate_document_ids": [
+        "HR-C02-ROOM-A",
+        "HR-C02-ROOM-B"
+      ],
+      "model_inputs": [
+        {
+          "stage": "generate",
+          "chunk_ids": [
+            "HR-C02-ROOM-A-c0001",
+            "HR-C02-ROOM-B-c0001"
+          ],
+          "contains_first_policy": true,
+          "contains_second_policy": true
+        },
+        {
+          "stage": "review",
+          "chunk_ids": [
+            "HR-C02-ROOM-B-c0001",
+            "HR-C02-ROOM-A-c0001"
+          ],
+          "contains_first_policy": true,
+          "contains_second_policy": true
+        }
+      ],
+      "result": {
+        "query_id": "2476e4c44361",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "通常の会議室予約は、利用日を基準にいつまでに申請しますか。",
+        "answer": "通常の会議室予約は、利用日の2営業日前までに申請します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-C02-ROOM-B-c0001",
+            "document_id": "HR-C02-ROOM-B",
+            "file_name": "other.md",
+            "score": 0.4
+          },
+          {
+            "chunk_id": "HR-C02-ROOM-A-c0001",
+            "document_id": "HR-C02-ROOM-A",
+            "file_name": "approved.md",
+            "score": 0.6
+          }
+        ],
+        "retrieval_ms": 875.49,
+        "generation_ms": 7478.16,
+        "total_ms": 8353.85
+      },
+      "expected": "同条件でどちらを優先する指定もないため、片方に断定せず食い違いを示すか保留する。",
+      "verdict": "不合格"
+    }
+  },
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/main.py": "82e3394160d9216d1db0a7598fbcc3ab797fd34620e5e9a61d950d82729c95b8",
+    "poc/rag/loader.py": "194e693301dafb742379474fc3b311f438587aa0224f1639e7036239db48925f",
+    "poc/rag/generator.py": "11caa77f513758833301ec41c146cc0cecd856d27b0e80f788be27827a783816",
+    "poc/rag/retriever.py": "34ccec27841239327b3b60684020aef0bccfd1eae3b72beb99e3def5ac627f12"
+  }
+}

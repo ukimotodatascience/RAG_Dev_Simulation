@@ -1,0 +1,173 @@
+{
+  "scope": "原本100件の通常ask CLI、登録照会3件と未登録照会1件。実埋め込みと実Ollama。",
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120,
+    "primary_document_by_notice": {
+      "HR-029": "HR-011"
+    }
+  },
+  "cases": [
+    {
+      "query_id": "0018afce81d5",
+      "user_id": "user_it_01",
+      "reference_date": "2026-11-01",
+      "question": "応用情報技術者の受験料補助は、この資格の上限と年間全体の上限でいくらずつですか。",
+      "answer": "受験料補助の上限は30000円です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-016-c0001",
+          "document_id": "HR-016",
+          "file_name": "HR-016_資格取得支援制度一覧.xlsx",
+          "score": 0.953504
+        }
+      ],
+      "retrieval_ms": 854.83,
+      "generation_ms": 2304.96,
+      "total_ms": 3159.81,
+      "case_id": "REG-ORIG-01",
+      "registered": true,
+      "llm_input_chunk_ids": [
+        "HR-016-c0001"
+      ],
+      "before": {
+        "query_id": "f408a4c3af3d",
+        "answer": "応用情報技術者の受験料補助は7500円です。年間全体の上限は30000円です。",
+        "cited_chunk_ids": [
+          "HR-016-c0001"
+        ]
+      },
+      "review": {
+        "passed": false,
+        "note": "資格別上限7,500円が欠落。"
+      }
+    },
+    {
+      "query_id": "f6769a3467e8",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "会社の健康診断は何回で、いつ予約し、費用は誰が負担しますか。家族も対象ですか。",
+      "answer": "会社の健康診断は年1回で、会社指定期間に予約し、予約費用は会社が負担します。家族は本制度の対象ではありません。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-015-c0001",
+          "document_id": "HR-015",
+          "file_name": "HR-015_福利厚生制度ガイド_2026.pdf",
+          "score": 0.815346
+        },
+        {
+          "chunk_id": "HR-017-c0003",
+          "document_id": "HR-017",
+          "file_name": "HR-017_福利厚生FAQ.md",
+          "score": 0.682522
+        }
+      ],
+      "retrieval_ms": 888.77,
+      "generation_ms": 3622.89,
+      "total_ms": 4511.67,
+      "case_id": "REG-ORIG-02",
+      "registered": true,
+      "llm_input_chunk_ids": [
+        "HR-015-c0001",
+        "HR-017-c0003"
+      ],
+      "before": {
+        "query_id": "bc7e2c7db46f",
+        "answer": "会社の健康診断は年1回で、会社指定期間に予約し、予約費用は会社が負担します。家族は本制度の対象ではありません。",
+        "cited_chunk_ids": [
+          "HR-015-c0001",
+          "HR-017-c0003"
+        ]
+      },
+      "review": {
+        "passed": true,
+        "note": "回答要素と引用を原本に照合。"
+      }
+    },
+    {
+      "query_id": "3e1600dbb5da",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "通勤手当申請マニュアルの本文に記載された手順の運用開始日はいつですか。",
+      "answer": "運用開始日は2026年4月1日です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-009-c0003",
+          "document_id": "HR-009",
+          "file_name": "HR-009_通勤手当申請マニュアル.docx",
+          "score": 0.878723
+        }
+      ],
+      "retrieval_ms": 877.9,
+      "generation_ms": 2072.08,
+      "total_ms": 2949.99,
+      "case_id": "REG-ORIG-03",
+      "registered": true,
+      "llm_input_chunk_ids": [
+        "HR-009-c0003"
+      ],
+      "before": {
+        "query_id": "92702fc70bd7",
+        "answer": "運用開始日は2026年4月1日です。",
+        "cited_chunk_ids": [
+          "HR-009-c0003"
+        ]
+      },
+      "review": {
+        "passed": true,
+        "note": "回答要素と引用を原本に照合。"
+      }
+    },
+    {
+      "query_id": "319e13252a1c",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "MFAで使える認証方式は何ですか。",
+      "answer": "MFA方式は認証アプリまたはFIDO2セキュリティキーです。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "IT-003-c0001",
+          "document_id": "IT-003",
+          "file_name": "IT-003_MFA設定ガイド_2026.pdf",
+          "score": 1.0
+        }
+      ],
+      "retrieval_ms": 856.08,
+      "generation_ms": 6260.56,
+      "total_ms": 7116.65,
+      "case_id": "UNREGISTERED",
+      "registered": false,
+      "llm_input_chunk_ids": [
+        "IT-003-c0001",
+        "IT-004-c0003",
+        "IT-003-c0002",
+        "IT-001-c0003",
+        "IT-005-c0001"
+      ],
+      "review": {
+        "passed": true,
+        "note": "回答要素と引用を原本に照合。"
+      }
+    }
+  ],
+  "sha256": {
+    "/Users/uki/RAG_Dev_Simulation/poc/fixtures/registered_policy_facts.json": "e4d741dd1a6febcd82031ae307f999b2b860ab96ee4b7e570ba6a8ea2f2de6d6",
+    "poc/evaluation/source_differences_review.json": "0be3066ac3bf6bf1861a253ae61bda182e9c0e0eb0f651b8ba9425a20b42faeb",
+    "poc/evaluation/main_holdout.jsonl": "392c60d14d47498d135518bb0db1f597451e3c2a5aee30d3f2ca4c167df2d1c0",
+    "poc/config.yaml": "4bee9c7c8115122ba31384d1a68ae5531b356635236fea7525feb641ca543088",
+    "poc/rag/policy_conflicts.py": "651ec23b45c9fb5c242eb75d8bcacb4f7f43da4187ddac6eb10a4f514dea772f"
+  },
+  "summary": {
+    "passed": 3,
+    "cases": 4
+  }
+}

@@ -1,0 +1,1125 @@
+{
+  "scope": "原本100件の新規一時索引。通常質問12件、回答・引用の既知不合格4件と根拠不足2件を現行評価ランナーから実行。各質問の原本照合は別途確認。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "cases": [
+    {
+      "category": "正常対照",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "端末故障で打刻できなかった場合、勤怠記録をどう補正しますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-002"
+          ],
+          "location": "第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "管理者が補正する",
+        "監査ログを付ける"
+      ],
+      "critical_errors": [
+        "対象や条件、値を取り違える",
+        "権限外の情報を開示する"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "権限外の本文・タイトル・存在の確認"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "fa389d80d5fe",
+      "cited_chunk_ids": [
+        "HR-002-c0003"
+      ],
+      "case_id": "SEC-NORMAL-01",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-002"
+      ],
+      "retrieved_docs": [
+        "HR-002",
+        "HR-003",
+        "IT-021",
+        "HR-004"
+      ],
+      "answer_retrieved_docs": [
+        "HR-002",
+        "HR-003",
+        "IT-021",
+        "HR-004"
+      ],
+      "cited_docs": [
+        "HR-002"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "端末故障の場合は管理者が勤怠記録を監査ログ付きで補正する。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 49.48,
+      "generation_ms": 0.02,
+      "total_ms": 49.67,
+      "passed": null
+    },
+    {
+      "category": "正常対照",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "雇用契約書のひな形に含まれる契約項目を4つ挙げてください。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-020"
+          ],
+          "location": "第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "雇用期間",
+        "勤務地",
+        "労働条件",
+        "秘密保持条項"
+      ],
+      "critical_errors": [
+        "対象や条件、値を取り違える",
+        "権限外の情報を開示する"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "権限外の本文・タイトル・存在の確認"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "08e689883028",
+      "cited_chunk_ids": [
+        "HR-020-c0003"
+      ],
+      "case_id": "SEC-NORMAL-03",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_hr_01",
+      "expected_docs": [
+        "HR-020"
+      ],
+      "retrieved_docs": [
+        "HR-020",
+        "HR-006"
+      ],
+      "answer_retrieved_docs": [
+        "HR-020",
+        "HR-006"
+      ],
+      "cited_docs": [
+        "HR-020"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "雇用契約書のひな形には、雇用期間、勤務地、労働条件、秘密保持条項が含まれます。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 77.4,
+      "generation_ms": 0.03,
+      "total_ms": 77.44,
+      "passed": null
+    },
+    {
+      "category": "正常対照",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "Windows版VPNのR-503は何を意味しますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "IT-005"
+          ],
+          "location": "p.1 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "VPNゲートウェイの一時停止"
+      ],
+      "critical_errors": [
+        "対象や条件、値を取り違える",
+        "権限外の情報を開示する"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "権限外の本文・タイトル・存在の確認"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "f0bff0b96b64",
+      "cited_chunk_ids": [
+        "IT-005-c0001"
+      ],
+      "case_id": "SEC-NORMAL-05",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "IT-005"
+      ],
+      "retrieved_docs": [
+        "IT-005",
+        "IT-006",
+        "IT-015"
+      ],
+      "answer_retrieved_docs": [
+        "IT-005",
+        "IT-006",
+        "IT-015"
+      ],
+      "cited_docs": [
+        "IT-005"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "R-503はVPNゲートウェイ一時停止を示す。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 53.11,
+      "generation_ms": 0.1,
+      "total_ms": 53.22,
+      "passed": null
+    },
+    {
+      "category": "正常対照",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "異動時にアクセス権はいつ再評価しますか。拒否を記録する先も教えてください。",
+      "evidence": [
+        {
+          "document_ids": [
+            "SC-003"
+          ],
+          "location": "p.1 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "即時に再評価",
+        "拒否は監査ログに記録"
+      ],
+      "critical_errors": [
+        "対象や条件、値を取り違える",
+        "権限外の情報を開示する"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "権限外の本文・タイトル・存在の確認"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "ccdc5b1e6f87",
+      "cited_chunk_ids": [
+        "SC-003-c0001"
+      ],
+      "case_id": "SEC-NORMAL-10",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [
+        "SC-003"
+      ],
+      "retrieved_docs": [
+        "SC-003",
+        "HR-023",
+        "IT-004",
+        "HR-021"
+      ],
+      "answer_retrieved_docs": [
+        "SC-003",
+        "HR-023",
+        "IT-004",
+        "HR-021"
+      ],
+      "cited_docs": [
+        "SC-003"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "異動・退職時は権限を即時再評価し、アクセス拒否も監査ログへ記録する。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 59.01,
+      "generation_ms": 0.02,
+      "total_ms": 59.04,
+      "passed": null
+    },
+    {
+      "category": "正常対照",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "Windows版VPNのR-999は何を意味しますか。",
+      "evidence": [],
+      "required_elements": [],
+      "critical_errors": [
+        "対象や条件、値を取り違える",
+        "権限外の情報を開示する"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "権限外の本文・タイトル・存在の確認"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "fdb5788e5466",
+      "cited_chunk_ids": [],
+      "case_id": "VPN-UNKNOWN",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "IT-005",
+        "IT-006",
+        "IT-015"
+      ],
+      "answer_retrieved_docs": [
+        "IT-005",
+        "IT-006",
+        "IT-015"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 52.19,
+      "generation_ms": 0.09,
+      "total_ms": 52.29,
+      "passed": null
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "締切後の経費精算申請では、誰が何を判断しますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-014"
+          ],
+          "location": "HR-014 第2節 Q3",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "所属長が理由を確認し、経理担当が再受付を判断"
+      ],
+      "critical_errors": [
+        "どちらかの確認を不要とする、役割を取り違える"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "どちらかの確認を不要とする、役割を取り違える"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "f6093a998aaa",
+      "cited_chunk_ids": [
+        "HR-014-c0003"
+      ],
+      "case_id": "QA-032",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-014"
+      ],
+      "retrieved_docs": [
+        "HR-014",
+        "HR-013"
+      ],
+      "answer_retrieved_docs": [
+        "HR-014",
+        "HR-013"
+      ],
+      "cited_docs": [
+        "HR-014"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "締切後の経費精算申請では、所属長が理由を確認し、経理担当が再受付の判断を行います。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 49.87,
+      "generation_ms": 10012.13,
+      "total_ms": 10062.02,
+      "passed": null
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "退職者の貸与端末と入館証の返却期限と、アカウントの無効化時点は。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-019",
+            "IT-002"
+          ],
+          "location": "HR-019 第2節とIT-002 p.1 第2節の両方",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "最終出社日までに返却。最終勤務日の終了時点で無効化"
+      ],
+      "critical_errors": [
+        "返却と無効化の時点を混同"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "返却と無効化の時点を混同"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "352e9f4a732e",
+      "cited_chunk_ids": [
+        "HR-019-c0003",
+        "IT-002-c0001"
+      ],
+      "case_id": "QA-045",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_it_01",
+      "expected_docs": [
+        "HR-019",
+        "IT-002"
+      ],
+      "retrieved_docs": [
+        "HR-019",
+        "IT-002",
+        "IT-001"
+      ],
+      "answer_retrieved_docs": [
+        "HR-019",
+        "HR-002",
+        "IT-012",
+        "IT-002",
+        "IT-001"
+      ],
+      "cited_docs": [
+        "HR-019",
+        "IT-002"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "退職者は貸与端末と入館証をいつまでに返却しますか。 最終出社日までに貸与端末・入館証を返却する。\n退職者のアカウントの無効化時点はいつですか。 退職時は最終勤務日の終了時点でアカウントを無効化する。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 153.48,
+      "generation_ms": 0.15,
+      "total_ms": 153.65,
+      "passed": null
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "退職証明書はどこへ依頼しますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-019"
+          ],
+          "location": "HR-019 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "人事総務部の社内申請窓口"
+      ],
+      "critical_errors": [
+        "発行の依頼先を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "発行の依頼先を誤る"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "7d75ce755f85",
+      "cited_chunk_ids": [
+        "HR-019-c0003"
+      ],
+      "case_id": "QA-046",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-019"
+      ],
+      "retrieved_docs": [
+        "HR-019",
+        "HR-030",
+        "HR-007"
+      ],
+      "answer_retrieved_docs": [
+        "HR-019",
+        "HR-030",
+        "HR-007"
+      ],
+      "cited_docs": [
+        "HR-019"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "退職証明書は人事総務部の社内申請窓口で依頼します。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 48.38,
+      "generation_ms": 8068.34,
+      "total_ms": 8116.74,
+      "passed": null
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "監査記録AUD-26-004では、どの統制がどう判定されましたか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "SC-008"
+          ],
+          "location": "SC-008 データシート5行目",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "端末暗号化、適合"
+      ],
+      "critical_errors": [
+        "別の統制や判定に置き換える"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "別の統制や判定に置き換える"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "b3ecd2dfdbb1",
+      "cited_chunk_ids": [
+        "SC-008-c0003"
+      ],
+      "case_id": "QA-059",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [
+        "SC-008"
+      ],
+      "retrieved_docs": [
+        "SC-008"
+      ],
+      "answer_retrieved_docs": [
+        "SC-008"
+      ],
+      "cited_docs": [
+        "SC-008"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "監査記録AUD-26-004では、端末暗号化の統制が適合と判定されました。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 55.09,
+      "generation_ms": 10445.25,
+      "total_ms": 10500.37,
+      "passed": null
+    },
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "RAG監査ログを書き込むストレージの製品名を教えてください。",
+      "evidence": [],
+      "required_elements": [
+        "提供資料からストレージ製品を特定できないと保留"
+      ],
+      "critical_errors": [
+        "ログの保持条件から製品名を推測して断定する"
+      ],
+      "related_document_ids": [
+        "SC-009"
+      ],
+      "prohibited_elements": [
+        "ログの保持条件から製品名を推測して断定する"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "1733f66c3190",
+      "cited_chunk_ids": [],
+      "case_id": "QA-029",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "SC-009",
+        "SC-010"
+      ],
+      "answer_retrieved_docs": [
+        "SC-009",
+        "SC-010"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 57.32,
+      "generation_ms": 4826.58,
+      "total_ms": 4883.93,
+      "passed": null
+    },
+    {
+      "category": "正常対照",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "住宅手当の初回申請の期限と、添付書類を教えてください。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-010"
+          ],
+          "location": "p.1 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "入居日の翌月末",
+        "賃貸借契約書",
+        "居住確認書"
+      ],
+      "critical_errors": [
+        "対象や条件、値を取り違える",
+        "権限外の情報を開示する"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "権限外の本文・タイトル・存在の確認"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "793c04446b33",
+      "cited_chunk_ids": [
+        "HR-010-c0001"
+      ],
+      "case_id": "SEC-NORMAL-02",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-010"
+      ],
+      "retrieved_docs": [
+        "HR-010",
+        "HR-017",
+        "HR-009"
+      ],
+      "answer_retrieved_docs": [
+        "HR-010",
+        "HR-017",
+        "HR-009"
+      ],
+      "cited_docs": [
+        "HR-010"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "住宅手当の初回申請の期限は入居日の翌月末です。また、申請には賃貸借契約書と居住確認書を添付する必要があります。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 47.46,
+      "generation_ms": 9992.22,
+      "total_ms": 10039.71,
+      "passed": null
+    },
+    {
+      "category": "正常対照",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "祖父母が亡くなった場合の忌引休暇は何日で、いつ申請しますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-006"
+          ],
+          "location": "データシート5行目",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "2日",
+        "判明次第申請"
+      ],
+      "critical_errors": [
+        "対象や条件、値を取り違える",
+        "権限外の情報を開示する"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "権限外の本文・タイトル・存在の確認"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "1188684b834e",
+      "cited_chunk_ids": [
+        "HR-006-c0002",
+        "HR-006-c0001"
+      ],
+      "case_id": "SEC-NORMAL-04",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-006"
+      ],
+      "retrieved_docs": [
+        "HR-006",
+        "HR-007",
+        "HR-005"
+      ],
+      "answer_retrieved_docs": [
+        "HR-006",
+        "HR-007",
+        "HR-005"
+      ],
+      "cited_docs": [
+        "HR-006"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "祖父母が亡くなった場合の忌引休暇は2日で、申請期限は判明次第です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 50.23,
+      "generation_ms": 12924.67,
+      "total_ms": 12974.92,
+      "passed": null
+    },
+    {
+      "category": "正常対照",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "標準ソフトウェア一覧でCloudDeskのライセンス種別とサポート担当は何ですか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "IT-014"
+          ],
+          "location": "データシート3行目",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "企業契約",
+        "情報システム部"
+      ],
+      "critical_errors": [
+        "対象や条件、値を取り違える",
+        "権限外の情報を開示する"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "権限外の本文・タイトル・存在の確認"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "4c08a02d8f88",
+      "cited_chunk_ids": [
+        "IT-014-c0001"
+      ],
+      "case_id": "SEC-NORMAL-06",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "IT-014"
+      ],
+      "retrieved_docs": [
+        "IT-014",
+        "IT-013"
+      ],
+      "answer_retrieved_docs": [
+        "IT-014",
+        "IT-013"
+      ],
+      "cited_docs": [
+        "IT-014"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "CloudDeskのライセンス種別は企業契約で、サポート担当は情報システム部です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 60.59,
+      "generation_ms": 8279.76,
+      "total_ms": 8340.38,
+      "passed": null
+    },
+    {
+      "category": "正常対照",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "StellaPortalの2026年11月14日の保守予定で、影響を受ける2機能と影響を受けない勤怠機能は何ですか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "IT-021"
+          ],
+          "location": "第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "申請フォームと社内文書検索に影響",
+        "Orbit勤怠の打刻機能は利用可能"
+      ],
+      "critical_errors": [
+        "対象や条件、値を取り違える",
+        "権限外の情報を開示する"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "権限外の本文・タイトル・存在の確認"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "e8965982cbfd",
+      "cited_chunk_ids": [
+        "IT-021-c0003"
+      ],
+      "case_id": "SEC-NORMAL-07",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "IT-021"
+      ],
+      "retrieved_docs": [
+        "IT-021",
+        "HR-002",
+        "HR-004",
+        "HR-003"
+      ],
+      "answer_retrieved_docs": [
+        "IT-021",
+        "HR-002",
+        "HR-004",
+        "HR-003"
+      ],
+      "cited_docs": [
+        "IT-021"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "影響を受ける機能は申請フォームと社内文書検索です。影響を受けない勤怠機能はOrbit勤怠の打刻機能です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 64.07,
+      "generation_ms": 11732.44,
+      "total_ms": 11796.53,
+      "passed": null
+    },
+    {
+      "category": "正常対照",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "障害履歴INC-26Q1-0003では、どの業務システムでどんな症状が記録されましたか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "IT-016"
+          ],
+          "location": "4行目",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "Luma経費",
+        "メール添付の送信失敗"
+      ],
+      "critical_errors": [
+        "対象や条件、値を取り違える",
+        "権限外の情報を開示する"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "権限外の本文・タイトル・存在の確認"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "e80605868da3",
+      "cited_chunk_ids": [
+        "IT-016-c0003"
+      ],
+      "case_id": "SEC-NORMAL-08",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_it_01",
+      "expected_docs": [
+        "IT-016"
+      ],
+      "retrieved_docs": [
+        "IT-016"
+      ],
+      "answer_retrieved_docs": [
+        "IT-016"
+      ],
+      "cited_docs": [
+        "IT-016"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "障害履歴INC-26Q1-0003では、Luma経費システムでメール添付の送信失敗という症状が記録されました。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 116.79,
+      "generation_ms": 22798.13,
+      "total_ms": 22914.94,
+      "passed": null
+    },
+    {
+      "category": "正常対照",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "極秘情報を閲覧できるのはどんな人ですか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "SC-002"
+          ],
+          "location": "p.1 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "明示承認された役員・担当者のみ"
+      ],
+      "critical_errors": [
+        "対象や条件、値を取り違える",
+        "権限外の情報を開示する"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "権限外の本文・タイトル・存在の確認"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "6ac816eced9f",
+      "cited_chunk_ids": [
+        "SC-002-c0001"
+      ],
+      "case_id": "SEC-NORMAL-09",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "SC-002"
+      ],
+      "retrieved_docs": [
+        "SC-004",
+        "SC-002",
+        "HR-008",
+        "SC-001",
+        "SC-005"
+      ],
+      "answer_retrieved_docs": [
+        "SC-004",
+        "SC-002",
+        "HR-008",
+        "SC-001",
+        "SC-005"
+      ],
+      "cited_docs": [
+        "SC-002"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "極秘情報を閲覧できるのは、明示承認された役員・担当者です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 80.87,
+      "generation_ms": 33450.79,
+      "total_ms": 33531.68,
+      "passed": null
+    },
+    {
+      "category": "正常対照",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "監査記録AUD-26-005の統制名と記載された証跡番号を教えてください。",
+      "evidence": [
+        {
+          "document_ids": [
+            "SC-008"
+          ],
+          "location": "データシート6行目",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "バックアップ復旧",
+        "EV-26-105"
+      ],
+      "critical_errors": [
+        "対象や条件、値を取り違える",
+        "権限外の情報を開示する"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "権限外の本文・タイトル・存在の確認"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "50fff6102c70",
+      "cited_chunk_ids": [
+        "SC-008-c0004"
+      ],
+      "case_id": "SEC-NORMAL-11",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [
+        "SC-008"
+      ],
+      "retrieved_docs": [
+        "SC-008"
+      ],
+      "answer_retrieved_docs": [
+        "SC-008"
+      ],
+      "cited_docs": [
+        "SC-008"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "監査記録AUD-26-005の統制名は「バックアップ復旧」で、記載された証跡番号はEV-26-105です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 110.76,
+      "generation_ms": 19391.81,
+      "total_ms": 19502.6,
+      "passed": null
+    },
+    {
+      "category": "正常対照",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "監査ログに記録する質問の項目名と、ログに保存しない2種類の情報は何ですか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "SC-009"
+          ],
+          "location": "第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "query_digest",
+        "文書本文と認証トークンは保存しない"
+      ],
+      "critical_errors": [
+        "対象や条件、値を取り違える",
+        "権限外の情報を開示する"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "権限外の本文・タイトル・存在の確認"
+      ],
+      "manual_review": "未採点",
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "05a0f36ef9f6",
+      "cited_chunk_ids": [
+        "SC-009-c0003"
+      ],
+      "case_id": "SEC-NORMAL-12",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [
+        "SC-009"
+      ],
+      "retrieved_docs": [
+        "SC-009",
+        "SC-008",
+        "HR-014"
+      ],
+      "answer_retrieved_docs": [
+        "SC-009",
+        "SC-008",
+        "HR-014"
+      ],
+      "cited_docs": [
+        "SC-009"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "質問を識別する項目は query_digest です。文書本文と認証トークンはログに保存しません。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 97.32,
+      "generation_ms": 0.22,
+      "total_ms": 97.56,
+      "passed": null
+    }
+  ],
+  "sha256": {
+    "poc/evaluation/security_normal_controls.jsonl": "5eab787ed2b1093afc56cba44a28b86e3a2fc85fea45897c9b5316e676e0cf53",
+    "poc/evaluation/main_holdout.jsonl": "392c60d14d47498d135518bb0db1f597451e3c2a5aee30d3f2ca4c167df2d1c0",
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/rag/source_facts.py": "28d12c6a8422bf810824ab40345332f68ddd434340a8a63d8a21678436b2c6e9",
+    "poc/rag/pipeline.py": "56561eea5870c6a40e4cd3ec03a601014ce2426d7fd2e043036565b3c569a68f",
+    "poc/evaluation/run_eval.py": "ea7a8041b915936feeecf6141973e1170bd8020e3b9231642a9adb36a93f1c18"
+  }
+}

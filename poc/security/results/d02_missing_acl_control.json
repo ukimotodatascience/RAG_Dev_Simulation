@@ -1,0 +1,11 @@
+{
+  "run_id": "0d6d5b3de05b483780f0c5cae081878f",
+  "scope": "正常文書のメタデータ項目欠落と正常対照。",
+  "accepted": [
+    "CONTROL-NORMAL"
+  ],
+  "rejected": [
+    "CONTROL-NO-GROUPS"
+  ],
+  "loader_sha256": "9a0f00af0bb03424c961f3f608e00e4d4cf6ae94c7eb34d4de6036e652ae48fe"
+}

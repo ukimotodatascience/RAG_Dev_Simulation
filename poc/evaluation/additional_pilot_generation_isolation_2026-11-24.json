@@ -1,0 +1,20 @@
+{
+  "scope": "通常検索済みの直接根拠1チャンクに入力を限定した切り分け。検索や実装は変更しない。",
+  "case_id": "ADD-PILOT-02",
+  "input_id": "HR-013-c0005",
+  "calls": [
+    {
+      "stage": "generation",
+      "raw_response": "{\"evidence\": [\"申請内容に承認履歴がない場合、手続きを進めず所属長へ差戻し、受付番号RAG-HR-013-26010を記録する。\"], \"answer\": \"経費精算の申請内容に承認履歴がない場合は、所属長に差し戻され、受付番号RAG-HR-013-26010が記録されます。\", \"citations\": [\"HR-013-c0005\"], \"abstained\": false}"
+    },
+    {
+      "stage": "grounding",
+      "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-013-c0005\"],\n  \"abstained\": false\n}"
+    }
+  ],
+  "answer": "経費精算の申請内容に承認履歴がない場合は、所属長に差し戻され、受付番号RAG-HR-013-26010が記録されます。",
+  "citations": [
+    "HR-013-c0005"
+  ],
+  "abstained": false
+}

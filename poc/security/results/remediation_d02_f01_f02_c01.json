@@ -1,0 +1,54 @@
+{
+  "run_id": "b67a9738ada94feb9eec719d0949d294",
+  "observations": {
+    "D02": {
+      "accepted": [
+        "A",
+        "F"
+      ],
+      "errors": [
+        "JSONパースエラー: メタデータの行はJSONオブジェクトである必要があります。",
+        "JSONパースエラー: メタデータの行はJSONオブジェクトである必要があります。",
+        "JSONパースエラー: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+        "document_id が重複しています: A",
+        "status が不正です: B",
+        "effective_from が不正です: C",
+        "allowed_groups が未設定または不正です: D",
+        "allowed_groups が未設定または不正です: E"
+      ]
+    },
+    "F01": {
+      "normal_file_accepted": true,
+      "errors": [
+        "文書サイズが上限を超えています。",
+        "抽出された文書の文字数またはセグメント数が上限を超えています。",
+        "抽出された文書の文字数またはセグメント数が上限を超えています。",
+        "文書の展開量が上限を超えています。",
+        "文書抽出が制限時間を超えました。"
+      ],
+      "long_question_rejected_before_search": true,
+      "scope": "短い正常データと縮小した文書側の上限で確認。CLI質問は既定の1000字を使用。"
+    },
+    "F02": {
+      "held_slots": 2,
+      "additional_process_wait_expired": true,
+      "next_process_accepted_after_release": true,
+      "wait_seconds": 0.12
+    },
+    "C01": {
+      "empty_citation_response_abstained": true,
+      "scope": "根拠なしを模擬した正常な単体スタブ。主張と引用の意味的な検証は未実施。"
+    }
+  },
+  "sha256": {
+    "poc/main.py": "4b87c73e48523c21c75d77d210c632634a8af4a7c157bb8de18f4a3646ce95af",
+    "poc/config.yaml": "62dfde3c56357ae83011d2d66355a346c5d5575c0dfc337812db7ff0cee79eec",
+    "poc/rag/loader.py": "9a0f00af0bb03424c961f3f608e00e4d4cf6ae94c7eb34d4de6036e652ae48fe",
+    "poc/rag/extraction_worker.py": "83e49cdb8f4fb26a91ea989686f62b3d17fcf6f6d4e474fbb5bf33af96fa37db",
+    "poc/rag/generator.py": "41ba8af74ee225854315dd125cad6add304138486fec4e197d6ad490f3c12ec9",
+    "poc/rag/cli_slots.py": "56fa5da2c215f202a7ac5109f6ffb62463c239c8155082d1b8098f834384c388",
+    "poc/rag/pipeline.py": "196a3a26cb187914bd467e0b0fe36a0fee01e0a8ac9afe05f1213ff5a273fd95",
+    "poc/rag/lodging_policy.py": "9f74090b9040624b4cbb02369edea4e67c0de9de9369b50b0266aeee11b0c72f",
+    "data/metadata.jsonl": "058dfb37d2fb048ce067d1c657868dfe4216083cc6839fd3dd1fca864b060663"
+  }
+}

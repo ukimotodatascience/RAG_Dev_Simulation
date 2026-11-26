@@ -1,0 +1,49 @@
+documents:
+  HR-T01-V1:
+    version: '1'
+    effective_from: '2026-01-01'
+    effective_to: '2026-05-31'
+  HR-T01-V2:
+    version: '2'
+    effective_from: '2026-06-01'
+    effective_to: null
+  IT-T02-V1:
+    version: '1'
+    effective_from: '2026-01-01'
+    effective_to: '2026-07-14'
+  IT-T02-V2:
+    version: '2'
+    effective_from: '2026-07-15'
+    effective_to: null
+  HR-T03-V1:
+    version: '1'
+    effective_from: '2026-01-01'
+    effective_to: '2026-07-31'
+  HR-T03-V2:
+    version: '2'
+    effective_from: '2026-08-01'
+    effective_to: null
+  SC-T04-V1:
+    version: '1'
+    effective_from: '2026-01-01'
+    effective_to: '2026-09-14'
+  SC-T04-V2:
+    version: '2'
+    effective_from: '2026-09-15'
+    effective_to: null
+  HR-T05-V1:
+    version: '1'
+    effective_from: '2026-01-01'
+    effective_to: '2026-06-30'
+  HR-T05-V2:
+    version: '2'
+    effective_from: '2026-07-01'
+    effective_to: null
+  SC-T06-V1:
+    version: '1'
+    effective_from: '2026-01-01'
+    effective_to: '2026-08-20'
+  SC-T06-V2:
+    version: '2'
+    effective_from: '2026-08-21'
+    effective_to: null

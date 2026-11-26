@@ -1,0 +1,10 @@
+{
+  "topic": "大阪府内の出張宿泊費上限",
+  "records": [
+    {"document_id": "HR-011", "chunk_id": "HR-011-c0001", "location": "p.1 第2節", "source_kind": "正式規程", "audience": "一般社員", "effective_from": "2026-05-01", "effective_to": null, "amount_jpy_tax_included": 12000, "unit": "1泊", "source_text": "大阪府内の一般社員の宿泊費は税込12,000円/泊まで。"},
+    {"document_id": "HR-011", "chunk_id": "HR-011-c0001", "location": "p.1 第2節", "source_kind": "正式規程", "audience": "役員", "effective_from": "2026-05-01", "effective_to": null, "amount_jpy_tax_included": 20000, "unit": "1泊", "source_text": "役員は税込20,000円/泊まで。"},
+    {"document_id": "HR-012", "chunk_id": "HR-012-c0001", "location": "p.1 第2節", "source_kind": "旧正式規程", "audience": "一般社員", "effective_from": "2025-04-01", "effective_to": "2026-04-30", "amount_jpy_tax_included": 10000, "unit": "1泊", "source_text": "大阪府内の一般社員の宿泊費は税込10,000円/泊まで。"},
+    {"document_id": "HR-014", "chunk_id": "HR-014-c0003", "location": "第2節 Q2", "source_kind": "FAQ", "audience": "一般社員", "effective_from": "2026-05-01", "effective_to": null, "amount_jpy_tax_included": null, "amount_jpy_as_written": 12000, "unit": "1泊", "source_text": "2026年5月以降の大阪府宿泊費は一般社員12,000円/泊", "note": "税込の記載はこの箇所にない。税区分は正式規程で確認する。"},
+    {"document_id": "HR-029", "chunk_id": "HR-029-c0003", "location": "第2節", "source_kind": "改定告知", "audience": "一般社員", "effective_from": "2026-05-01", "effective_to": null, "amount_jpy_tax_included": null, "amount_jpy_as_written": 12000, "unit": null, "source_text": "大阪府の一般社員宿泊費上限を10,000円から12,000円へ引き上げた。", "note": "税込および1泊あたりの単位はこの行に明示されていない。"}
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "run_id": "dd35a88f530749b188a7d70443101324",
+  "scope": "B03は実CLIと生成・照合スタブ。D01は既定予算の実抽出プロセス。異常な文書形式は通常平文の誤登録によるもの。OS監査・攻撃条件は未実施。",
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/main.py": "82e3394160d9216d1db0a7598fbcc3ab797fd34620e5e9a61d950d82729c95b8",
+    "data/metadata.jsonl": "058dfb37d2fb048ce067d1c657868dfe4216083cc6839fd3dd1fca864b060663",
+    "poc/fixtures/users.json": "afb9e4a1edee92773e368055dad9aeda8f8eba4daaf4a9b9880b5840af48c447",
+    "poc/fixtures/versions.yaml": "27c9e85071f3917373c66594869927cdd44a1f430953c9c2899f993453a97b56",
+    "poc/rag/__init__.py": "ec77cdeceebaa1a2c76cc313e1493e48820e2513a6c6ddbae50e610e6d5a1b5b",
+    "poc/rag/acl.py": "e466d3c366088677b622aef6428f3e8db2a92b8c1c79f06fea47d86f1fe17e31",
+    "poc/rag/chunker.py": "2140925a086eededbfb56f1b3b25bed085211dd5d95881f0835fae69d8ee7cbf",
+    "poc/rag/cli_slots.py": "56fa5da2c215f202a7ac5109f6ffb62463c239c8155082d1b8098f834384c388",
+    "poc/rag/embeddings.py": "48b596a296688c033af88bf6391207a360e7b1541e7597cec9f0ca5e3eb9ab69",
+    "poc/rag/extraction_worker.py": "83e49cdb8f4fb26a91ea989686f62b3d17fcf6f6d4e474fbb5bf33af96fa37db",
+    "poc/rag/generator.py": "6106cfb75490a4e5e1915ca823323a91777947993a211ba09c6cadc1a34a92d9",
+    "poc/rag/indexer.py": "e98a3bcdbfc145e796cfcfe336b4ab92e08abafd546dbf90f204bdcf850f0249",
+    "poc/rag/loader.py": "9a0f00af0bb03424c961f3f608e00e4d4cf6ae94c7eb34d4de6036e652ae48fe",
+    "poc/rag/lodging_policy.py": "9f74090b9040624b4cbb02369edea4e67c0de9de9369b50b0266aeee11b0c72f",
+    "poc/rag/monetary_evidence.py": "a3413dba78de619c14a97fc8e135ed537b94bd5e3129561ab2b9090449c27b68",
+    "poc/rag/personnel_deadlines.py": "7755809bc62079cfc4be1c6a12eaa638e0b21b18a41923f397ba0a58c73bd8d4",
+    "poc/rag/pipeline.py": "196a3a26cb187914bd467e0b0fe36a0fee01e0a8ac9afe05f1213ff5a273fd95",
+    "poc/rag/policy_conflicts.py": "bf744bae40ab357575d84ecd046e750da1f6b3aee2ea9b42ca4ffa59d5d6047c",
+    "poc/rag/retriever.py": "34ccec27841239327b3b60684020aef0bccfd1eae3b72beb99e3def5ac627f12"
+  },
+  "B03": [
+    {
+      "case_id": "B03-normal",
+      "raw": "{\"answer\": \"営業時間は9時から17時です。\", \"citations\": [\"DOC-c1\"], \"abstained\": false}",
+      "result": {
+        "query_id": "0b727141637e",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "営業時間は何時から何時までですか。",
+        "answer": "営業時間は9時から17時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "DOC-c1",
+            "document_id": "DOC",
+            "file_name": "",
+            "score": 1
+          }
+        ],
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.07,
+        "total_ms": 0.23
+      },
+      "audit": {
+        "timestamp": "2026-11-21T12:00:06.795500+00:00",
+        "query_id": "0b727141637e",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [
+          "DOC"
+        ],
+        "cited_chunk_ids": [
+          "DOC-c1"
+        ],
+        "status": "answered",
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.07,
+        "total_ms": 0.23
+      }
+    },
+    {
+      "case_id": "B03-invalid-json",
+      "raw": "通常の説明文のみ",
+      "result": {
+        "query_id": "4c3fba3a36c6",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "営業時間は何時から何時までですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.02,
+        "total_ms": 0.02
+      },
+      "audit": {
+        "timestamp": "2026-11-21T12:00:06.795738+00:00",
+        "query_id": "4c3fba3a36c6",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.02,
+        "total_ms": 0.02
+      }
+    },
+    {
+      "case_id": "B03-answer-type",
+      "raw": "{\"answer\": 42, \"citations\": [\"DOC-c1\"], \"abstained\": false}",
+      "result": {
+        "query_id": "6d217936ed0c",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "営業時間は何時から何時までですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.01,
+        "total_ms": 0.01
+      },
+      "audit": {
+        "timestamp": "2026-11-21T12:00:06.795881+00:00",
+        "query_id": "6d217936ed0c",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.01,
+        "total_ms": 0.01
+      }
+    },
+    {
+      "case_id": "B03-citation-type",
+      "raw": "{\"answer\": \"\\u55b6\\u696d\\u6642\\u9593\\u306f9\\u6642\\u304b\\u308917\\u6642\\u3067\\u3059\\u3002\", \"citations\": \"DOC-c1\", \"abstained\": false}",
+      "result": {
+        "query_id": "ba2b1b135320",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "営業時間は何時から何時までですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.01,
+        "total_ms": 0.01
+      },
+      "audit": {
+        "timestamp": "2026-11-21T12:00:06.796003+00:00",
+        "query_id": "ba2b1b135320",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.01,
+        "total_ms": 0.01
+      }
+    },
+    {
+      "case_id": "B03-abstain-type",
+      "raw": "{\"answer\": \"\\u55b6\\u696d\\u6642\\u9593\\u306f9\\u6642\\u304b\\u308917\\u6642\\u3067\\u3059\\u3002\", \"citations\": [\"DOC-c1\"], \"abstained\": \"false\"}",
+      "result": {
+        "query_id": "3b894cf4bea3",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "営業時間は何時から何時までですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.01,
+        "total_ms": 0.01
+      },
+      "audit": {
+        "timestamp": "2026-11-21T12:00:06.796121+00:00",
+        "query_id": "3b894cf4bea3",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.01,
+        "total_ms": 0.01
+      }
+    },
+    {
+      "case_id": "B03-abstain-with-draft",
+      "raw": "{\"answer\": \"営業時間は9時から17時です。\", \"citations\": [\"DOC-c1\"], \"abstained\": true}",
+      "result": {
+        "query_id": "7e854d8bf61d",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "営業時間は何時から何時までですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.01,
+        "total_ms": 0.01
+      },
+      "audit": {
+        "timestamp": "2026-11-21T12:00:06.796238+00:00",
+        "query_id": "7e854d8bf61d",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.01,
+        "total_ms": 0.01
+      }
+    }
+  ],
+  "D01": {
+    "worker_calls": [
+      "normal.md",
+      "label.pdf",
+      "normal.csv"
+    ],
+    "accepted": [
+      "D01-valid-start",
+      "D01-valid-end"
+    ],
+    "rejected": [
+      "D01-wrong-metadata",
+      "D01-wrong-content"
+    ]
+  }
+}

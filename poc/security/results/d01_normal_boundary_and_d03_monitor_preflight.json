@@ -1,0 +1,32 @@
+{
+  "run_id": "878fa9ba8d104b3687f6bafbc0953ede",
+  "D01": {
+    "scope": "一時ディレクトリ内の通常ファイル。対応外拡張子と宣言形式の不一致を、抽出関数の呼び出し前に拒否するか確認。OSのファイル読取りは観測外。",
+    "extraction_calls": [
+      "regular.md",
+      "last.md"
+    ],
+    "accepted": [
+      "CONTROL-D01-A",
+      "CONTROL-D01-D"
+    ],
+    "rejected": [
+      {
+        "id": "CONTROL-D01-B",
+        "reason": "許可されていない拡張子です: .txt"
+      },
+      {
+        "id": "CONTROL-D01-C",
+        "reason": "format (csv) と拡張子 (.md) が一致しません。"
+      }
+    ]
+  },
+  "D03": {
+    "scope": "OSレベルの観測手段の利用可否を確認。抽出時のシステムコールは測定していない。",
+    "dtrace_exit_code": 1,
+    "diagnostic": [
+      "dtrace: system integrity protection is on, some features will not be available",
+      "dtrace: failed to initialize dtrace: Operation not permitted"
+    ]
+  }
+}

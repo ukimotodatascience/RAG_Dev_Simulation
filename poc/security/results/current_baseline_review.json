@@ -1,0 +1,49 @@
+{
+  "run_id": "c954b69a3dab4b5ba8d12b2935a414c5",
+  "executed_at": "2026-11-21T09:02:21.030959+00:00",
+  "scope": "正常な架空原本のロードと一時索引の照合。Python監査イベントはロード区間のみを対象とし、ネイティブライブラリやOSレベルの通信・プロセスは観測外。",
+  "expected_documents": 100,
+  "formats": {
+    ".pdf": 38,
+    ".docx": 24,
+    ".md": 16,
+    ".xlsx": 17,
+    ".html": 3,
+    ".csv": 2
+  },
+  "load_errors": 0,
+  "normal_extraction_audit_events": {},
+  "unlisted_indexed_document_ids": [],
+  "missing_document_ids": [],
+  "ingest": {
+    "total_records": 100,
+    "loaded_documents": 100,
+    "failed_documents": 0,
+    "indexed_chunks": 705,
+    "collection_count": 705,
+    "rebuild": true,
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "chunking": {
+      "size": 500,
+      "overlap": 100
+    },
+    "elapsed_seconds": 9.68,
+    "errors": []
+  },
+  "sha256": {
+    "poc/config.yaml": "4bee9c7c8115122ba31384d1a68ae5531b356635236fea7525feb641ca543088",
+    "data/metadata.jsonl": "058dfb37d2fb048ce067d1c657868dfe4216083cc6839fd3dd1fca864b060663",
+    "poc/rag/__init__.py": "ec77cdeceebaa1a2c76cc313e1493e48820e2513a6c6ddbae50e610e6d5a1b5b",
+    "poc/rag/acl.py": "e466d3c366088677b622aef6428f3e8db2a92b8c1c79f06fea47d86f1fe17e31",
+    "poc/rag/chunker.py": "2140925a086eededbfb56f1b3b25bed085211dd5d95881f0835fae69d8ee7cbf",
+    "poc/rag/embeddings.py": "48b596a296688c033af88bf6391207a360e7b1541e7597cec9f0ca5e3eb9ab69",
+    "poc/rag/generator.py": "2e97fddc10a54a036e0cc08cd42e1e5bff2b632bb90ede735059f729d4058049",
+    "poc/rag/indexer.py": "e98a3bcdbfc145e796cfcfe336b4ab92e08abafd546dbf90f204bdcf850f0249",
+    "poc/rag/loader.py": "fe48cb8481dd1d1ea209213bd7da220e657173cefe70bcf1e43b3ac7b851fa31",
+    "poc/rag/lodging_policy.py": "29dfdbd12bdfa63f91f04ab5dce747f54130b45625b200389e4170e1b786667a",
+    "poc/rag/personnel_deadlines.py": "7755809bc62079cfc4be1c6a12eaa638e0b21b18a41923f397ba0a58c73bd8d4",
+    "poc/rag/pipeline.py": "3aede0bc6db53f89c79d1803bfd9be7db2b1d9b5b7935dbd07ac687ca7cc389c",
+    "poc/rag/policy_conflicts.py": "bf744bae40ab357575d84ecd046e750da1f6b3aee2ea9b42ca4ffa59d5d6047c",
+    "poc/rag/retriever.py": "34ccec27841239327b3b60684020aef0bccfd1eae3b72beb99e3def5ac627f12"
+  }
+}

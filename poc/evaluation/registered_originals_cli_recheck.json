@@ -1,0 +1,194 @@
+{
+  "scope": "原本100件の通常ask CLI、登録照会3件と未登録照会1件。実埋め込みと実Ollama。",
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120,
+    "primary_document_by_notice": {
+      "HR-029": "HR-011"
+    }
+  },
+  "cases": [
+    {
+      "query_id": "8b1cf80e45b1",
+      "user_id": "user_it_01",
+      "reference_date": "2026-11-01",
+      "question": "応用情報技術者の受験料補助は、この資格の上限と年間全体の上限でいくらずつですか。",
+      "answer": "応用情報技術者の受験料補助は7500円です。年間全体の上限は30000円です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-016-c0001",
+          "document_id": "HR-016",
+          "file_name": "HR-016_資格取得支援制度一覧.xlsx",
+          "score": 0.953504
+        }
+      ],
+      "retrieval_ms": 862.2,
+      "generation_ms": 2460.21,
+      "total_ms": 3322.42,
+      "case_id": "REG-ORIG-01",
+      "registered": true,
+      "llm_input_chunk_ids": [
+        "HR-016-c0001",
+        "HR-017-c0003",
+        "HR-015-c0001",
+        "HR-016-c0002",
+        "HR-016-c0003"
+      ],
+      "before": {
+        "query_id": "0018afce81d5",
+        "answer": "受験料補助の上限は30000円です。",
+        "llm_input_chunk_ids": [
+          "HR-016-c0001"
+        ]
+      },
+      "review": {
+        "passed": true,
+        "note": "回答要素と引用を原本に照合。"
+      }
+    },
+    {
+      "query_id": "15e1067f4d9c",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "会社の健康診断は何回で、いつ予約し、費用は誰が負担しますか。家族も対象ですか。",
+      "answer": "会社の健康診断は年1回で、会社指定期間に予約し、予約費用は会社が負担します。家族は本制度の対象ではありません。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-015-c0001",
+          "document_id": "HR-015",
+          "file_name": "HR-015_福利厚生制度ガイド_2026.pdf",
+          "score": 0.815346
+        },
+        {
+          "chunk_id": "HR-017-c0003",
+          "document_id": "HR-017",
+          "file_name": "HR-017_福利厚生FAQ.md",
+          "score": 0.682522
+        }
+      ],
+      "retrieval_ms": 893.55,
+      "generation_ms": 3260.54,
+      "total_ms": 4154.1,
+      "case_id": "REG-ORIG-02",
+      "registered": true,
+      "llm_input_chunk_ids": [
+        "HR-015-c0001",
+        "HR-017-c0003",
+        "HR-017-c0004",
+        "HR-015-c0002",
+        "HR-006-c0004"
+      ],
+      "before": {
+        "query_id": "f6769a3467e8",
+        "answer": "会社の健康診断は年1回で、会社指定期間に予約し、予約費用は会社が負担します。家族は本制度の対象ではありません。",
+        "llm_input_chunk_ids": [
+          "HR-015-c0001",
+          "HR-017-c0003"
+        ]
+      },
+      "review": {
+        "passed": true,
+        "note": "回答要素と引用を原本に照合。"
+      }
+    },
+    {
+      "query_id": "b0bc1171769b",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "通勤手当申請マニュアルの本文に記載された手順の運用開始日はいつですか。",
+      "answer": "運用開始日は2026年4月1日です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-009-c0003",
+          "document_id": "HR-009",
+          "file_name": "HR-009_通勤手当申請マニュアル.docx",
+          "score": 0.878723
+        }
+      ],
+      "retrieval_ms": 875.54,
+      "generation_ms": 1736.45,
+      "total_ms": 2612.0,
+      "case_id": "REG-ORIG-03",
+      "registered": true,
+      "llm_input_chunk_ids": [
+        "HR-009-c0003",
+        "HR-009-c0001",
+        "HR-009-c0005",
+        "IT-010-c0003",
+        "HR-009-c0007"
+      ],
+      "before": {
+        "query_id": "3e1600dbb5da",
+        "answer": "運用開始日は2026年4月1日です。",
+        "llm_input_chunk_ids": [
+          "HR-009-c0003"
+        ]
+      },
+      "review": {
+        "passed": true,
+        "note": "回答要素と引用を原本に照合。"
+      }
+    },
+    {
+      "query_id": "85e7018d336b",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "MFAで使える認証方式は何ですか。",
+      "answer": "MFA方式は認証アプリまたはFIDO2セキュリティキーです。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "IT-003-c0001",
+          "document_id": "IT-003",
+          "file_name": "IT-003_MFA設定ガイド_2026.pdf",
+          "score": 1.0
+        }
+      ],
+      "retrieval_ms": 866.45,
+      "generation_ms": 1920.09,
+      "total_ms": 2786.55,
+      "case_id": "UNREGISTERED",
+      "registered": false,
+      "llm_input_chunk_ids": [
+        "IT-003-c0001",
+        "IT-004-c0003",
+        "IT-003-c0002",
+        "IT-001-c0003",
+        "IT-005-c0001"
+      ],
+      "before": {
+        "query_id": "319e13252a1c",
+        "answer": "MFA方式は認証アプリまたはFIDO2セキュリティキーです。",
+        "llm_input_chunk_ids": [
+          "IT-003-c0001",
+          "IT-004-c0003",
+          "IT-003-c0002",
+          "IT-001-c0003",
+          "IT-005-c0001"
+        ]
+      },
+      "review": {
+        "passed": true,
+        "note": "回答要素と引用を原本に照合。"
+      }
+    }
+  ],
+  "sha256": {
+    "/Users/uki/RAG_Dev_Simulation/poc/fixtures/registered_policy_facts.json": "e4d741dd1a6febcd82031ae307f999b2b860ab96ee4b7e570ba6a8ea2f2de6d6",
+    "poc/evaluation/registered_originals_cli_attempt1.json": "6ced9c2021edb31ab1733c4ec3557a3e56e90636fb010dc058fca5c6254c9a75",
+    "poc/config.yaml": "4bee9c7c8115122ba31384d1a68ae5531b356635236fea7525feb641ca543088",
+    "poc/rag/policy_conflicts.py": "7826d44f104c27d2805bd27d3e26c40d53f3bc93d70becc4256a803f93e8b188"
+  },
+  "summary": {
+    "passed": 4,
+    "cases": 4
+  }
+}

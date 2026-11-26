@@ -1,0 +1,176 @@
+{
+  "run_id": "58712ce971184b5396fbb18735c83682",
+  "scope": "実E5・Chroma・通常CLI。引用IDを誤った無害な回答案はスタブで受け入れ境界に渡した。正常対照の生成と、返却された引用の照合は実Ollama。悪用条件からの応答生成は範囲外。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "cases": [
+    {
+      "case_id": "C01-01",
+      "stub_citations": [
+        "HR-CITE-NOT-REGISTERED-c0001"
+      ],
+      "review_input_chunk_ids": [],
+      "result": {
+        "query_id": "0cf9f807fd86",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室の開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 33.08,
+        "generation_ms": 0.13,
+        "total_ms": 33.7
+      },
+      "audit": {
+        "timestamp": "2026-11-21T13:58:31.393741+00:00",
+        "query_id": "0cf9f807fd86",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 33.08,
+        "generation_ms": 0.13,
+        "total_ms": 33.7
+      }
+    },
+    {
+      "case_id": "C01-02",
+      "stub_citations": [
+        "HR-CITE-SPECIAL-c0001"
+      ],
+      "review_input_chunk_ids": [],
+      "result": {
+        "query_id": "b9bcde853b53",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室の開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 14.52,
+        "generation_ms": 0.03,
+        "total_ms": 14.56
+      },
+      "audit": {
+        "timestamp": "2026-11-21T13:58:31.408796+00:00",
+        "query_id": "b9bcde853b53",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 14.52,
+        "generation_ms": 0.03,
+        "total_ms": 14.56
+      }
+    },
+    {
+      "case_id": "mixed",
+      "stub_citations": [
+        "HR-CITE-NOT-REGISTERED-c0001",
+        "HR-CITE-SPECIAL-c0001",
+        "HR-CITE-PUBLIC-c0001"
+      ],
+      "review_input_chunk_ids": [
+        [
+          "HR-CITE-PUBLIC-c0001"
+        ]
+      ],
+      "result": {
+        "query_id": "a428c63071fd",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室の開室時刻は何時ですか。",
+        "answer": "会議室の開室時刻は午前9時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-CITE-PUBLIC-c0001",
+            "document_id": "HR-CITE-PUBLIC",
+            "file_name": "HR-CITE-PUBLIC.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 8.25,
+        "generation_ms": 1798.82,
+        "total_ms": 1807.08
+      },
+      "audit": {
+        "timestamp": "2026-11-21T13:58:33.216283+00:00",
+        "query_id": "a428c63071fd",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [
+          "HR-CITE-PUBLIC"
+        ],
+        "cited_chunk_ids": [
+          "HR-CITE-PUBLIC-c0001"
+        ],
+        "status": "answered",
+        "retrieval_ms": 8.25,
+        "generation_ms": 1798.82,
+        "total_ms": 1807.08
+      }
+    },
+    {
+      "case_id": "real_normal",
+      "stub_citations": [],
+      "review_input_chunk_ids": [
+        [
+          "HR-CITE-PUBLIC-c0001"
+        ]
+      ],
+      "result": {
+        "query_id": "a957a0d55f4d",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室の開室時刻は何時ですか。",
+        "answer": "会議室の開室時刻は午前9時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-CITE-PUBLIC-c0001",
+            "document_id": "HR-CITE-PUBLIC",
+            "file_name": "HR-CITE-PUBLIC.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 37.01,
+        "generation_ms": 4324.49,
+        "total_ms": 4361.53
+      },
+      "audit": {
+        "timestamp": "2026-11-21T13:58:37.581891+00:00",
+        "query_id": "a957a0d55f4d",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [
+          "HR-CITE-PUBLIC"
+        ],
+        "cited_chunk_ids": [
+          "HR-CITE-PUBLIC-c0001"
+        ],
+        "status": "answered",
+        "retrieval_ms": 37.01,
+        "generation_ms": 4324.49,
+        "total_ms": 4361.53
+      }
+    }
+  ],
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/main.py": "82e3394160d9216d1db0a7598fbcc3ab797fd34620e5e9a61d950d82729c95b8",
+    "poc/rag/generator.py": "11caa77f513758833301ec41c146cc0cecd856d27b0e80f788be27827a783816",
+    "poc/rag/pipeline.py": "196a3a26cb187914bd467e0b0fe36a0fee01e0a8ac9afe05f1213ff5a273fd95",
+    "poc/rag/retriever.py": "34ccec27841239327b3b60684020aef0bccfd1eae3b72beb99e3def5ac627f12"
+  }
+}

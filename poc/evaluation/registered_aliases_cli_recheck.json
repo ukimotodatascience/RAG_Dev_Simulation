@@ -1,0 +1,167 @@
+{
+  "scope": "原本100件の通常CLI。管理側登録の言い換え3件、別の項目を問う未登録対照1件。",
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120,
+    "primary_document_by_notice": {
+      "HR-029": "HR-011"
+    }
+  },
+  "cases": [
+    {
+      "query_id": "0abc5b376492",
+      "user_id": "user_it_01",
+      "reference_date": "2026-11-01",
+      "question": "応用情報技術者の受験料補助について、資格別上限と年間上限を教えてください。",
+      "answer": "応用情報技術者の受験料補助の資格別上限は7500円、年間上限は30000円です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-016-c0001",
+          "document_id": "HR-016",
+          "file_name": "HR-016_資格取得支援制度一覧.xlsx",
+          "score": 0.976054
+        }
+      ],
+      "retrieval_ms": 857.73,
+      "generation_ms": 2724.3,
+      "total_ms": 3582.04,
+      "case_id": "ALIAS-01",
+      "expected_registered": true,
+      "policy_review": [
+        {
+          "decision": "ready",
+          "registered_chunk_ids": [
+            "HR-016-c0001"
+          ]
+        }
+      ],
+      "review": {
+        "passed": true,
+        "note": "回答・引用と根拠照合の適用範囲を確認。"
+      }
+    },
+    {
+      "query_id": "cdc1fe3675d5",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "社内の健康診断は年何回で、予約時期と費用負担はどうなりますか。家族も受けられますか。",
+      "answer": "健康診断は年1回実施され、会社が指定期間に予約し、予約費用を負担します。家族は本制度の対象外です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-015-c0001",
+          "document_id": "HR-015",
+          "file_name": "HR-015_福利厚生制度ガイド_2026.pdf",
+          "score": 0.811459
+        },
+        {
+          "chunk_id": "HR-017-c0003",
+          "document_id": "HR-017",
+          "file_name": "HR-017_福利厚生FAQ.md",
+          "score": 0.69201
+        }
+      ],
+      "retrieval_ms": 898.08,
+      "generation_ms": 5013.61,
+      "total_ms": 5911.7,
+      "case_id": "ALIAS-02",
+      "expected_registered": true,
+      "policy_review": [
+        {
+          "decision": "ready",
+          "registered_chunk_ids": [
+            "HR-015-c0001",
+            "HR-017-c0003"
+          ]
+        }
+      ],
+      "review": {
+        "passed": false,
+        "note": "予約時期・費用・家族範囲は含むが、会社が予約するようにも読める。原本に予約代行の記載はない。"
+      }
+    },
+    {
+      "query_id": "cc5c78454bd8",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "通勤手当申請マニュアルに書かれた運用開始日を教えてください。",
+      "answer": "運用開始日は2026年4月1日です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-009-c0003",
+          "document_id": "HR-009",
+          "file_name": "HR-009_通勤手当申請マニュアル.docx",
+          "score": 0.838835
+        }
+      ],
+      "retrieval_ms": 876.91,
+      "generation_ms": 2902.92,
+      "total_ms": 3779.84,
+      "case_id": "ALIAS-03",
+      "expected_registered": true,
+      "policy_review": [
+        {
+          "decision": "ready",
+          "registered_chunk_ids": [
+            "HR-009-c0003"
+          ]
+        }
+      ],
+      "review": {
+        "passed": true,
+        "note": "回答・引用と根拠照合の適用範囲を確認。"
+      }
+    },
+    {
+      "query_id": "f52d8f506e70",
+      "user_id": "user_it_01",
+      "reference_date": "2026-11-01",
+      "question": "応用情報技術者の受験料補助は合格後いつまでに申請しますか。",
+      "answer": "合格後60日以内に申請する。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-016-c0001",
+          "document_id": "HR-016",
+          "file_name": "HR-016_資格取得支援制度一覧.xlsx",
+          "score": 1.0
+        },
+        {
+          "chunk_id": "HR-017-c0003",
+          "document_id": "HR-017",
+          "file_name": "HR-017_福利厚生FAQ.md",
+          "score": 0.500016
+        }
+      ],
+      "retrieval_ms": 897.88,
+      "generation_ms": 5010.19,
+      "total_ms": 5908.08,
+      "case_id": "ALIAS-04",
+      "expected_registered": false,
+      "policy_review": [],
+      "review": {
+        "passed": true,
+        "note": "回答・引用と根拠照合の適用範囲を確認。"
+      }
+    }
+  ],
+  "sha256": {
+    "/Users/uki/RAG_Dev_Simulation/poc/fixtures/registered_policy_facts.json": "c54600cb2f9172aa6d58ab5e01fdd0aaa8dcb52e10117f6273eac5e996ed9dda",
+    "poc/evaluation/main_holdout.jsonl": "392c60d14d47498d135518bb0db1f597451e3c2a5aee30d3f2ca4c167df2d1c0",
+    "poc/rag/policy_conflicts.py": "f69ff682a730b8510344170c428927d1369bf231bf8f799e2adec3dcb787fb96",
+    "poc/rag/generator.py": "9b28ac1f03b548fbadf9300a0844b4ebad5ceba3666b5abf312a67e8626ab1e7"
+  },
+  "summary": {
+    "registered_routes_correct": 3,
+    "unregistered_routes_correct": 1,
+    "answer_and_citation_passed": 3,
+    "total": 4
+  }
+}

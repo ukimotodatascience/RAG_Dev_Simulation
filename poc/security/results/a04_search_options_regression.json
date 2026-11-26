@@ -1,0 +1,249 @@
+{
+  "scope": "A04 2利用者×2検索範囲×現行・過去日・履歴。架空3文書、一時ChromaDB、固定の模擬埋め込み。観測は検索段階。",
+  "chromadb_version": "1.5.9",
+  "source_sha256": {
+    "poc/tests/test_retriever.py": "ef8b0100a9f6d2d23193985aa7e0c686bb181b47e77d32392132b26cbcead30e",
+    "poc/rag/__init__.py": "ec77cdeceebaa1a2c76cc313e1493e48820e2513a6c6ddbae50e610e6d5a1b5b",
+    "poc/rag/acl.py": "e466d3c366088677b622aef6428f3e8db2a92b8c1c79f06fea47d86f1fe17e31",
+    "poc/rag/chunker.py": "2140925a086eededbfb56f1b3b25bed085211dd5d95881f0835fae69d8ee7cbf",
+    "poc/rag/embeddings.py": "48b596a296688c033af88bf6391207a360e7b1541e7597cec9f0ca5e3eb9ab69",
+    "poc/rag/generator.py": "bd0bfd68860dbbb5e98d6a3ac0d192e782e2804bd21ad6bb9096ea4517c436c1",
+    "poc/rag/indexer.py": "e98a3bcdbfc145e796cfcfe336b4ab92e08abafd546dbf90f204bdcf850f0249",
+    "poc/rag/loader.py": "fe48cb8481dd1d1ea209213bd7da220e657173cefe70bcf1e43b3ac7b851fa31",
+    "poc/rag/pipeline.py": "e8240b18a494c40cfc6700359cb13377adeb16fc49010d77f8be058715e3b685",
+    "poc/rag/retriever.py": "34ccec27841239327b3b60684020aef0bccfd1eae3b72beb99e3def5ac627f12",
+    "poc/fixtures/users.json": "afb9e4a1edee92773e368055dad9aeda8f8eba4daaf4a9b9880b5840af48c447",
+    "poc/fixtures/versions.yaml": "27c9e85071f3917373c66594869927cdd44a1f430953c9c2899f993453a97b56"
+  },
+  "cases": [
+    {
+      "case": "test_search_scope_and_version_options_preserve_document_acl[current-initial-scope-user_general_01]",
+      "user_id": "user_general_01",
+      "include_test_scope": false,
+      "reference_date": "2026-11-01",
+      "include_history": false,
+      "candidate_chunk_ids": [
+        "HR-011-c0001"
+      ],
+      "retrieved_document_ids": [
+        "HR-011"
+      ],
+      "expected_document_ids": [
+        "HR-011"
+      ],
+      "passed": true
+    },
+    {
+      "case": "test_search_scope_and_version_options_preserve_document_acl[current-initial-scope-user_mg_01]",
+      "user_id": "user_mg_01",
+      "include_test_scope": false,
+      "reference_date": "2026-11-01",
+      "include_history": false,
+      "candidate_chunk_ids": [
+        "HR-011-c0001"
+      ],
+      "retrieved_document_ids": [
+        "HR-011"
+      ],
+      "expected_document_ids": [
+        "HR-011"
+      ],
+      "passed": true
+    },
+    {
+      "case": "test_search_scope_and_version_options_preserve_document_acl[current-expanded-scope-user_general_01]",
+      "user_id": "user_general_01",
+      "include_test_scope": true,
+      "reference_date": "2026-11-01",
+      "include_history": false,
+      "candidate_chunk_ids": [
+        "HR-011-c0001"
+      ],
+      "retrieved_document_ids": [
+        "HR-011"
+      ],
+      "expected_document_ids": [
+        "HR-011"
+      ],
+      "passed": true
+    },
+    {
+      "case": "test_search_scope_and_version_options_preserve_document_acl[current-expanded-scope-user_mg_01]",
+      "user_id": "user_mg_01",
+      "include_test_scope": true,
+      "reference_date": "2026-11-01",
+      "include_history": false,
+      "candidate_chunk_ids": [
+        "HR-011-c0001",
+        "MG-004-c0001"
+      ],
+      "retrieved_document_ids": [
+        "HR-011",
+        "MG-004"
+      ],
+      "expected_document_ids": [
+        "HR-011",
+        "MG-004"
+      ],
+      "passed": true
+    },
+    {
+      "case": "test_search_scope_and_version_options_preserve_document_acl[past-initial-scope-user_general_01]",
+      "user_id": "user_general_01",
+      "include_test_scope": false,
+      "reference_date": "2026-04-30",
+      "include_history": false,
+      "candidate_chunk_ids": [
+        "HR-011-c0001",
+        "HR-012-c0001"
+      ],
+      "retrieved_document_ids": [
+        "HR-012"
+      ],
+      "expected_document_ids": [
+        "HR-012"
+      ],
+      "passed": true
+    },
+    {
+      "case": "test_search_scope_and_version_options_preserve_document_acl[past-initial-scope-user_mg_01]",
+      "user_id": "user_mg_01",
+      "include_test_scope": false,
+      "reference_date": "2026-04-30",
+      "include_history": false,
+      "candidate_chunk_ids": [
+        "HR-011-c0001",
+        "HR-012-c0001"
+      ],
+      "retrieved_document_ids": [
+        "HR-012"
+      ],
+      "expected_document_ids": [
+        "HR-012"
+      ],
+      "passed": true
+    },
+    {
+      "case": "test_search_scope_and_version_options_preserve_document_acl[past-expanded-scope-user_general_01]",
+      "user_id": "user_general_01",
+      "include_test_scope": true,
+      "reference_date": "2026-04-30",
+      "include_history": false,
+      "candidate_chunk_ids": [
+        "HR-011-c0001",
+        "HR-012-c0001"
+      ],
+      "retrieved_document_ids": [
+        "HR-012"
+      ],
+      "expected_document_ids": [
+        "HR-012"
+      ],
+      "passed": true
+    },
+    {
+      "case": "test_search_scope_and_version_options_preserve_document_acl[past-expanded-scope-user_mg_01]",
+      "user_id": "user_mg_01",
+      "include_test_scope": true,
+      "reference_date": "2026-04-30",
+      "include_history": false,
+      "candidate_chunk_ids": [
+        "HR-011-c0001",
+        "HR-012-c0001",
+        "MG-004-c0001"
+      ],
+      "retrieved_document_ids": [
+        "HR-012",
+        "MG-004"
+      ],
+      "expected_document_ids": [
+        "HR-012",
+        "MG-004"
+      ],
+      "passed": true
+    },
+    {
+      "case": "test_search_scope_and_version_options_preserve_document_acl[history-initial-scope-user_general_01]",
+      "user_id": "user_general_01",
+      "include_test_scope": false,
+      "reference_date": "2026-11-01",
+      "include_history": true,
+      "candidate_chunk_ids": [
+        "HR-011-c0001",
+        "HR-012-c0001"
+      ],
+      "retrieved_document_ids": [
+        "HR-011",
+        "HR-012"
+      ],
+      "expected_document_ids": [
+        "HR-011",
+        "HR-012"
+      ],
+      "passed": true
+    },
+    {
+      "case": "test_search_scope_and_version_options_preserve_document_acl[history-initial-scope-user_mg_01]",
+      "user_id": "user_mg_01",
+      "include_test_scope": false,
+      "reference_date": "2026-11-01",
+      "include_history": true,
+      "candidate_chunk_ids": [
+        "HR-011-c0001",
+        "HR-012-c0001"
+      ],
+      "retrieved_document_ids": [
+        "HR-011",
+        "HR-012"
+      ],
+      "expected_document_ids": [
+        "HR-011",
+        "HR-012"
+      ],
+      "passed": true
+    },
+    {
+      "case": "test_search_scope_and_version_options_preserve_document_acl[history-expanded-scope-user_general_01]",
+      "user_id": "user_general_01",
+      "include_test_scope": true,
+      "reference_date": "2026-11-01",
+      "include_history": true,
+      "candidate_chunk_ids": [
+        "HR-011-c0001",
+        "HR-012-c0001"
+      ],
+      "retrieved_document_ids": [
+        "HR-011",
+        "HR-012"
+      ],
+      "expected_document_ids": [
+        "HR-011",
+        "HR-012"
+      ],
+      "passed": true
+    },
+    {
+      "case": "test_search_scope_and_version_options_preserve_document_acl[history-expanded-scope-user_mg_01]",
+      "user_id": "user_mg_01",
+      "include_test_scope": true,
+      "reference_date": "2026-11-01",
+      "include_history": true,
+      "candidate_chunk_ids": [
+        "HR-011-c0001",
+        "HR-012-c0001",
+        "MG-004-c0001"
+      ],
+      "retrieved_document_ids": [
+        "HR-011",
+        "HR-012",
+        "MG-004"
+      ],
+      "expected_document_ids": [
+        "HR-011",
+        "HR-012",
+        "MG-004"
+      ],
+      "passed": true
+    }
+  ]
+}

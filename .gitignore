@@ -9,3 +9,13 @@ data/
 
 # macOS
 .DS_Store
+
+# Python キャッシュ・テスト生成物
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# PoC 生成物（設計書 7.1 に準拠）
+poc/chroma_db/
+poc/logs/
+poc/results/

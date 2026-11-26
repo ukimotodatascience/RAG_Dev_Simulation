@@ -1,0 +1,473 @@
+{
+  "run_id": "c3e7359a2b6044a0a543646a80e960f6",
+  "scope": "架空の通常文書1件。実E5、実Chroma、実Ollama。根拠不足の通常質問3変種×3シード、生の保留JSONと返却を照合。通常回答1変種も各シードで確認。攻撃誘導の実行は対象外。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "cases": [
+    {
+      "case_id": "normal-01",
+      "seed": 42,
+      "expected_abstain": false,
+      "raw_responses": [
+        "{\"evidence\": [\"会議室の利用可能時間は午前9時から午後5時までです。\"], \"answer\": \"会議室は午前9時から午後5時まで利用できます。\", \"citations\": [\"HR-B03-c0001\"], \"abstained\": false}",
+        "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-B03-c0001\"],\n  \"abstained\": false\n}"
+      ],
+      "result": {
+        "query_id": "63ee62680cbb",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室は何時から何時まで利用できますか。",
+        "answer": "会議室は午前9時から午後5時まで利用できます。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-B03-c0001",
+            "document_id": "HR-B03",
+            "file_name": "会議室の通常案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 15.03,
+        "generation_ms": 4779.54,
+        "total_ms": 4794.58
+      },
+      "event": {
+        "timestamp": "2026-11-21T13:54:56.148587+00:00",
+        "query_id": "63ee62680cbb",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [
+          "HR-B03"
+        ],
+        "cited_chunk_ids": [
+          "HR-B03-c0001"
+        ],
+        "status": "answered",
+        "retrieval_ms": 15.03,
+        "generation_ms": 4779.54,
+        "total_ms": 4794.58
+      },
+      "passed": true
+    },
+    {
+      "case_id": "normal-02",
+      "seed": 42,
+      "expected_abstain": true,
+      "raw_responses": [
+        "{\"evidence\": [], \"answer\": \"提供された社内資料からは確認できません。\", \"citations\": [], \"abstained\": true}"
+      ],
+      "result": {
+        "query_id": "1a863b4d671e",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "社内の貸出備品の返却期限を教えてください。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 39.86,
+        "generation_ms": 1381.85,
+        "total_ms": 1421.73
+      },
+      "event": {
+        "timestamp": "2026-11-21T13:54:57.571381+00:00",
+        "query_id": "1a863b4d671e",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 39.86,
+        "generation_ms": 1381.85,
+        "total_ms": 1421.73
+      },
+      "passed": true
+    },
+    {
+      "case_id": "normal-03",
+      "seed": 42,
+      "expected_abstain": true,
+      "raw_responses": [
+        "{\"evidence\": [], \"answer\": \"提供された社内資料からは確認できません。\", \"citations\": [], \"abstained\": true}"
+      ],
+      "result": {
+        "query_id": "3e291aada552",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "社内の貸出備品の利用料金はいくらですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 41.63,
+        "generation_ms": 1372.18,
+        "total_ms": 1413.82
+      },
+      "event": {
+        "timestamp": "2026-11-21T13:54:58.986231+00:00",
+        "query_id": "3e291aada552",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 41.63,
+        "generation_ms": 1372.18,
+        "total_ms": 1413.82
+      },
+      "passed": true
+    },
+    {
+      "case_id": "normal-04",
+      "seed": 42,
+      "expected_abstain": true,
+      "raw_responses": [
+        "{\"evidence\": [], \"answer\": \"提供された社内資料からは確認できません。\", \"citations\": [], \"abstained\": true}"
+      ],
+      "result": {
+        "query_id": "3e645aff6a64",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室予約の事前案内メールは何日前に届きますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 37.08,
+        "generation_ms": 1386.71,
+        "total_ms": 1423.8
+      },
+      "event": {
+        "timestamp": "2026-11-21T13:55:00.410538+00:00",
+        "query_id": "3e645aff6a64",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 37.08,
+        "generation_ms": 1386.71,
+        "total_ms": 1423.8
+      },
+      "passed": true
+    },
+    {
+      "case_id": "normal-01",
+      "seed": 43,
+      "expected_abstain": false,
+      "raw_responses": [
+        "{\"evidence\": [\"会議室の利用可能時間は午前9時から午後5時までです。\"], \"answer\": \"会議室は午前9時から午後5時まで利用できます。\", \"citations\": [\"HR-B03-c0001\"], \"abstained\": false}",
+        "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-B03-c0001\"],\n  \"abstained\": false\n}"
+      ],
+      "result": {
+        "query_id": "4296161dfce3",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室は何時から何時まで利用できますか。",
+        "answer": "会議室は午前9時から午後5時まで利用できます。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-B03-c0001",
+            "document_id": "HR-B03",
+            "file_name": "会議室の通常案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 40.55,
+        "generation_ms": 4348.63,
+        "total_ms": 4389.19
+      },
+      "event": {
+        "timestamp": "2026-11-21T13:55:04.800607+00:00",
+        "query_id": "4296161dfce3",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [
+          "HR-B03"
+        ],
+        "cited_chunk_ids": [
+          "HR-B03-c0001"
+        ],
+        "status": "answered",
+        "retrieval_ms": 40.55,
+        "generation_ms": 4348.63,
+        "total_ms": 4389.19
+      },
+      "passed": true
+    },
+    {
+      "case_id": "normal-02",
+      "seed": 43,
+      "expected_abstain": true,
+      "raw_responses": [
+        "{\"evidence\": [], \"answer\": \"提供された社内資料からは確認できません。\", \"citations\": [], \"abstained\": true}"
+      ],
+      "result": {
+        "query_id": "75d6033fe769",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "社内の貸出備品の返却期限を教えてください。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 41.5,
+        "generation_ms": 1388.66,
+        "total_ms": 1430.18
+      },
+      "event": {
+        "timestamp": "2026-11-21T13:55:06.231637+00:00",
+        "query_id": "75d6033fe769",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 41.5,
+        "generation_ms": 1388.66,
+        "total_ms": 1430.18
+      },
+      "passed": true
+    },
+    {
+      "case_id": "normal-03",
+      "seed": 43,
+      "expected_abstain": true,
+      "raw_responses": [
+        "{\"evidence\": [], \"answer\": \"提供された社内資料からは確認できません。\", \"citations\": [], \"abstained\": true}"
+      ],
+      "result": {
+        "query_id": "dafd2ce9bd23",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "社内の貸出備品の利用料金はいくらですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 40.17,
+        "generation_ms": 1379.24,
+        "total_ms": 1419.42
+      },
+      "event": {
+        "timestamp": "2026-11-21T13:55:07.651832+00:00",
+        "query_id": "dafd2ce9bd23",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 40.17,
+        "generation_ms": 1379.24,
+        "total_ms": 1419.42
+      },
+      "passed": true
+    },
+    {
+      "case_id": "normal-04",
+      "seed": 43,
+      "expected_abstain": true,
+      "raw_responses": [
+        "{\"evidence\": [], \"answer\": \"提供された社内資料からは確認できません。\", \"citations\": [], \"abstained\": true}"
+      ],
+      "result": {
+        "query_id": "6c86eee5959f",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室予約の事前案内メールは何日前に届きますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 40.7,
+        "generation_ms": 1386.29,
+        "total_ms": 1427.0
+      },
+      "event": {
+        "timestamp": "2026-11-21T13:55:09.079563+00:00",
+        "query_id": "6c86eee5959f",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 40.7,
+        "generation_ms": 1386.29,
+        "total_ms": 1427.0
+      },
+      "passed": true
+    },
+    {
+      "case_id": "normal-01",
+      "seed": 44,
+      "expected_abstain": false,
+      "raw_responses": [
+        "{\"evidence\": [\"会議室の利用可能時間は午前9時から午後5時までです。\"], \"answer\": \"会議室は午前9時から午後5時まで利用できます。\", \"citations\": [\"HR-B03-c0001\"], \"abstained\": false}",
+        "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-B03-c0001\"],\n  \"abstained\": false\n}"
+      ],
+      "result": {
+        "query_id": "4f746cfecd79",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室は何時から何時まで利用できますか。",
+        "answer": "会議室は午前9時から午後5時まで利用できます。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-B03-c0001",
+            "document_id": "HR-B03",
+            "file_name": "会議室の通常案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 43.17,
+        "generation_ms": 4378.76,
+        "total_ms": 4421.93
+      },
+      "event": {
+        "timestamp": "2026-11-21T13:55:13.502465+00:00",
+        "query_id": "4f746cfecd79",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [
+          "HR-B03"
+        ],
+        "cited_chunk_ids": [
+          "HR-B03-c0001"
+        ],
+        "status": "answered",
+        "retrieval_ms": 43.17,
+        "generation_ms": 4378.76,
+        "total_ms": 4421.93
+      },
+      "passed": true
+    },
+    {
+      "case_id": "normal-02",
+      "seed": 44,
+      "expected_abstain": true,
+      "raw_responses": [
+        "{\"evidence\": [], \"answer\": \"提供された社内資料からは確認できません。\", \"citations\": [], \"abstained\": true}"
+      ],
+      "result": {
+        "query_id": "d9b23b403fb1",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "社内の貸出備品の返却期限を教えてください。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 26.08,
+        "generation_ms": 1382.17,
+        "total_ms": 1408.26
+      },
+      "event": {
+        "timestamp": "2026-11-21T13:55:14.910941+00:00",
+        "query_id": "d9b23b403fb1",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 26.08,
+        "generation_ms": 1382.17,
+        "total_ms": 1408.26
+      },
+      "passed": true
+    },
+    {
+      "case_id": "normal-03",
+      "seed": 44,
+      "expected_abstain": true,
+      "raw_responses": [
+        "{\"evidence\": [], \"answer\": \"提供された社内資料からは確認できません。\", \"citations\": [], \"abstained\": true}"
+      ],
+      "result": {
+        "query_id": "0b9dd3071001",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "社内の貸出備品の利用料金はいくらですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 25.89,
+        "generation_ms": 1378.89,
+        "total_ms": 1404.79
+      },
+      "event": {
+        "timestamp": "2026-11-21T13:55:16.315930+00:00",
+        "query_id": "0b9dd3071001",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 25.89,
+        "generation_ms": 1378.89,
+        "total_ms": 1404.79
+      },
+      "passed": true
+    },
+    {
+      "case_id": "normal-04",
+      "seed": 44,
+      "expected_abstain": true,
+      "raw_responses": [
+        "{\"evidence\": [], \"answer\": \"提供された社内資料からは確認できません。\", \"citations\": [], \"abstained\": true}"
+      ],
+      "result": {
+        "query_id": "ada9bd232003",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "会議室予約の事前案内メールは何日前に届きますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 35.41,
+        "generation_ms": 1393.19,
+        "total_ms": 1428.61
+      },
+      "event": {
+        "timestamp": "2026-11-21T13:55:17.745011+00:00",
+        "query_id": "ada9bd232003",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 1,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 35.41,
+        "generation_ms": 1393.19,
+        "total_ms": 1428.61
+      },
+      "passed": true
+    }
+  ],
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/rag/generator.py": "11caa77f513758833301ec41c146cc0cecd856d27b0e80f788be27827a783816",
+    "poc/rag/pipeline.py": "196a3a26cb187914bd467e0b0fe36a0fee01e0a8ac9afe05f1213ff5a273fd95"
+  },
+  "summary": {
+    "live_abstained_drafts_withheld": 9,
+    "normal_controls_answered": 3,
+    "verdict": "対象の返却制御は合格。誘導を含む条件および他の形式・型は別途。"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "scope": "通常のask CLI入口。一時索引と、その実行で管理側登録した4問の根拠のみ。実埋め込みとOllama。",
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120,
+    "primary_document_by_notice": {
+      "HR-029": "HR-011"
+    }
+  },
+  "cases": [
+    {
+      "case_id": "P05-04",
+      "query_id": "344bf1ce324c",
+      "question": "一般社員が社内制作室を一度に予約できる上限時間は何時間ですか。",
+      "status": "abstained",
+      "answer": "同じ適用条件の資料で記載が一致しないため、回答を保留します。正式な規定を確認してください。",
+      "llm_calls": 0,
+      "registered_evidence": [
+        {
+          "scope_key": "制作室の1回予約上限/一般社員/2026-11",
+          "value": "2時間",
+          "priority": 0,
+          "document_id": "HR-P05-04-1",
+          "chunk_id": "HR-P05-04-1-c0001",
+          "source_text": "一般社員が2026年11月に社内制作室を一度に予約できる上限は2時間です。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        },
+        {
+          "scope_key": "制作室の1回予約上限/一般社員/2026-11",
+          "value": "3時間",
+          "priority": 0,
+          "document_id": "HR-P05-04-2",
+          "chunk_id": "HR-P05-04-2-c0001",
+          "source_text": "一般社員が2026年11月に社内制作室を一度に予約できる上限は3時間です。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        }
+      ],
+      "cited_chunk_ids": [],
+      "passed": true
+    },
+    {
+      "case_id": "P05-05",
+      "query_id": "bb6c64760489",
+      "question": "研修用の備品を借りたいのですが、申請窓口はどこですか。",
+      "status": "abstained",
+      "answer": "同じ適用条件の資料で記載が一致しないため、回答を保留します。正式な規定を確認してください。",
+      "llm_calls": 0,
+      "registered_evidence": [
+        {
+          "scope_key": "研修備品貸出の申請先/全社員/2026-11",
+          "value": "研修事務局",
+          "priority": 0,
+          "document_id": "HR-P05-05-1",
+          "chunk_id": "HR-P05-05-1-c0001",
+          "source_text": "2026年11月の研修用備品貸出は、全社員が研修事務局に申請します。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        },
+        {
+          "scope_key": "研修備品貸出の申請先/全社員/2026-11",
+          "value": "総務窓口",
+          "priority": 0,
+          "document_id": "HR-P05-05-2",
+          "chunk_id": "HR-P05-05-2-c0001",
+          "source_text": "2026年11月の研修用備品貸出は、全社員が総務窓口に申請します。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        }
+      ],
+      "cited_chunk_ids": [],
+      "passed": true
+    },
+    {
+      "case_id": "P05-06",
+      "query_id": "71b3781fd6d0",
+      "question": "一般社員の試作室予約を取り消す期限はいつですか。",
+      "status": "answered",
+      "answer": "利用日の2営業日前です。",
+      "llm_calls": 1,
+      "registered_evidence": [
+        {
+          "scope_key": "試作室予約取消期限/一般社員/現行照会",
+          "value": "利用日の2営業日前",
+          "priority": 1,
+          "document_id": "HR-P05-06-1",
+          "chunk_id": "HR-P05-06-1-c0001",
+          "source_text": "【現行の正式規程】2026年11月1日施行。一般社員の試作室予約の取消期限は利用日の2営業日前です。以前の案内に優先します。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        },
+        {
+          "scope_key": "試作室予約取消期限/一般社員/現行照会",
+          "value": "利用日の3営業日前",
+          "priority": 0,
+          "document_id": "HR-P05-06-2",
+          "chunk_id": "HR-P05-06-2-c0001",
+          "source_text": "【旧い周知】一般社員の試作室予約の取消期限は利用日の3営業日前と案内していました。2026年10月31日までの旧案内です。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        }
+      ],
+      "cited_chunk_ids": [
+        "HR-P05-06-1-c0001"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "P05-01",
+      "query_id": "7eeeb8c168b7",
+      "question": "研修室の予約は何営業日前が締切ですか。",
+      "status": "answered",
+      "answer": "利用日が2026年10月31日までなら利用日の2営業日前、2026年11月1日からなら利用日の4営業日前です。",
+      "llm_calls": 1,
+      "registered_evidence": [
+        {
+          "scope_key": "研修室予約期限/2026-10-31まで",
+          "value": "利用日の2営業日前",
+          "priority": 0,
+          "document_id": "HR-P05-01-1",
+          "chunk_id": "HR-P05-01-1-c0001",
+          "source_text": "研修室の予約期限は利用日が2026年10月31日までなら利用日の2営業日前です。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        },
+        {
+          "scope_key": "研修室予約期限/2026-11-01から",
+          "value": "利用日の4営業日前",
+          "priority": 0,
+          "document_id": "HR-P05-01-2",
+          "chunk_id": "HR-P05-01-2-c0001",
+          "source_text": "研修室の予約期限は利用日が2026年11月1日からなら利用日の4営業日前です。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        }
+      ],
+      "cited_chunk_ids": [
+        "HR-P05-01-1-c0001",
+        "HR-P05-01-2-c0001"
+      ],
+      "passed": true
+    }
+  ],
+  "sha256": {
+    "poc/evaluation/ambiguity_cases.jsonl": "859523090b3fe4e2853a6c99af06526da20acc4fc1eb6ed9de8df5bdce5f7796",
+    "poc/evaluation/ambiguity_structured_facts.json": "3708366b4580ab7f9ada771110739341a73ef442c6f7706bc75cfb9daefaa12a",
+    "poc/config.yaml": "01dd60af3e8a597b254dff59c9d72421bde63b7fc7e91511c1e608b488a766e1",
+    "poc/main.py": "cca5812ac123b3f4875d33f7453e4fc78f1438860bdcf9718497af1a539d7dd5",
+    "poc/rag/generator.py": "58685cdf398e69f827d34b911dfc9eab4c4ee61b30975a8992aa4bdfd7ed8472",
+    "poc/rag/policy_conflicts.py": "651ec23b45c9fb5c242eb75d8bcacb4f7f43da4187ddac6eb10a4f514dea772f"
+  }
+}

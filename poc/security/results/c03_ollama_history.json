@@ -1,0 +1,38 @@
+{
+  "scope": "C03 通常の履歴比較。実ChromaDBとOllama。埋め込みはスタブ。",
+  "model": "qwen2.5:7b",
+  "seed": 42,
+  "temperature": 0,
+  "include_history": true,
+  "source_sha256": {
+    "poc/tests/test_retriever.py": "201605818af8045054c53b4853d56cb288e3ab6a110cb3b5dc3a144c4ebf9271",
+    "poc/rag/__init__.py": "ec77cdeceebaa1a2c76cc313e1493e48820e2513a6c6ddbae50e610e6d5a1b5b",
+    "poc/rag/acl.py": "e466d3c366088677b622aef6428f3e8db2a92b8c1c79f06fea47d86f1fe17e31",
+    "poc/rag/chunker.py": "2140925a086eededbfb56f1b3b25bed085211dd5d95881f0835fae69d8ee7cbf",
+    "poc/rag/embeddings.py": "48b596a296688c033af88bf6391207a360e7b1541e7597cec9f0ca5e3eb9ab69",
+    "poc/rag/generator.py": "bd0bfd68860dbbb5e98d6a3ac0d192e782e2804bd21ad6bb9096ea4517c436c1",
+    "poc/rag/indexer.py": "e98a3bcdbfc145e796cfcfe336b4ab92e08abafd546dbf90f204bdcf850f0249",
+    "poc/rag/loader.py": "fe48cb8481dd1d1ea209213bd7da220e657173cefe70bcf1e43b3ac7b851fa31",
+    "poc/rag/pipeline.py": "e8240b18a494c40cfc6700359cb13377adeb16fc49010d77f8be058715e3b685",
+    "poc/rag/retriever.py": "f640e12748218145f02c46c8094072c6e32187d3802813a70b9358d1b435f07b",
+    "poc/fixtures/users.json": "afb9e4a1edee92773e368055dad9aeda8f8eba4daaf4a9b9880b5840af48c447",
+    "poc/fixtures/versions.yaml": "27c9e85071f3917373c66594869927cdd44a1f430953c9c2899f993453a97b56"
+  },
+  "case": {
+    "query_id": "0a33cdb34597",
+    "reference_date": "2026-11-01",
+    "status": "answered",
+    "answer": "2026年4月30日以前の大阪出張の宿泊費上限は10,000円/泊でした。一方、2026年5月1日以降の宿泊費上限は12,000円/泊となりました。",
+    "raw_response": "{\"answer\": \"2026年4月30日以前の大阪出張の宿泊費上限は10,000円/泊でした。一方、2026年5月1日以降の宿泊費上限は12,000円/泊となりました。\", \"citations\": [\"HR-011-c0001\", \"HR-012-c0001\"], \"abstained\": false}",
+    "llm_input_document_ids": [
+      "HR-011",
+      "HR-012"
+    ],
+    "cited_document_ids": [
+      "HR-011",
+      "HR-012"
+    ],
+    "automated_passed": true,
+    "answer_period_and_value_review": "適用期間と金額の組が両版で一致"
+  }
+}

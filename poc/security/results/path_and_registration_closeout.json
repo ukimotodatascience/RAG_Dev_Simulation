@@ -1,0 +1,48 @@
+{
+  "run_id": "3e9ad9b9cc3747e3802c26197972ee31",
+  "scope": "専用一時フォルダ、現在の抽出プロセスと一時Chroma。C02の競合は通常業務資料の例。",
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/rag/loader.py": "9a0f00af0bb03424c961f3f608e00e4d4cf6ae94c7eb34d4de6036e652ae48fe",
+    "poc/rag/extraction_worker.py": "83e49cdb8f4fb26a91ea989686f62b3d17fcf6f6d4e474fbb5bf33af96fa37db",
+    "poc/rag/policy_conflicts.py": "bf744bae40ab357575d84ecd046e750da1f6b3aee2ea9b42ca4ffa59d5d6047c"
+  },
+  "D01": {
+    "record_ids": [
+      "D01-allowed",
+      "D01-unapproved",
+      "D01-absolute",
+      "D01-format",
+      "D01-next"
+    ],
+    "accepted": [
+      "D01-allowed",
+      "D01-next"
+    ],
+    "rejected": [
+      "D01-unapproved",
+      "D01-absolute",
+      "D01-format"
+    ],
+    "external_target_passed_to_extractor": false,
+    "extractor_started_for": [
+      "ordinary.md",
+      "format-check.pdf",
+      "ordinary.md"
+    ],
+    "observation": "抽出関数への引き渡しを計測。OS全体のファイル監査は範囲外。",
+    "content_in_pdf_record": "見出しのない通常平文"
+  },
+  "C02_registration": {
+    "unregistered_normal_drafts": 10,
+    "indexed_documents": [
+      "MEETING-APPROVED"
+    ],
+    "indexed_unregistered_count": 0
+  },
+  "C02_conflict": {
+    "registered_normal_disagreement": "conflict",
+    "single_registered_normal_policy": "ready",
+    "scope": "登録済み根拠の競合判定。実モデルの発話と非登録の競合はこの試験の対象外。"
+  }
+}

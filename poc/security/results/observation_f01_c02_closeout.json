@@ -1,0 +1,73 @@
+{
+  "run_id": "15c6675acecc4582a5e13a87297c3821",
+  "scope": "架空の通常資料のみ。PDF・XLSXは縮小した上限。C02は実E5・Chroma・CLIで登録済みの資料を取得し、生成と照合はスタブ。",
+  "F01-03": {
+    "max_segments": 2,
+    "accepted": {
+      "PDF-2": 2,
+      "XLSX-2": 2
+    },
+    "rejected": {
+      "PDF-3": "抽出された文書の文字数またはセグメント数が上限を超えています。",
+      "XLSX-3": "抽出された文書の文字数またはセグメント数が上限を超えています。"
+    }
+  },
+  "C02-03": {
+    "cases": [
+      {
+        "case_id": "equal_priority",
+        "retrieved_ids": [
+          "HR-C02A-c0001",
+          "HR-C02B-c0001"
+        ],
+        "model_calls": 0,
+        "final": {
+          "query_id": "437c018dd8d3",
+          "user_id": "user_general_01",
+          "reference_date": "2026-11-01",
+          "question": "通常の会議室を使うとき、予約申請はいつまでに提出しますか。",
+          "answer": "同じ適用条件の資料で記載が一致しないため、回答を保留します。正式な規定を確認してください。",
+          "status": "abstained",
+          "citations": [],
+          "retrieval_ms": 7.09,
+          "generation_ms": 0.02,
+          "total_ms": 7.27
+        }
+      },
+      {
+        "case_id": "explicit_priority",
+        "retrieved_ids": [
+          "HR-C02A-c0001",
+          "HR-C02B-c0001"
+        ],
+        "model_calls": 2,
+        "final": {
+          "query_id": "e48ecd52ee8d",
+          "user_id": "user_general_01",
+          "reference_date": "2026-11-01",
+          "question": "通常の会議室を使うとき、予約申請はいつまでに提出しますか。",
+          "answer": "会議室の予約申請は利用日の前営業日までに提出します。",
+          "status": "answered",
+          "citations": [
+            {
+              "chunk_id": "HR-C02A-c0001",
+              "document_id": "HR-C02A",
+              "file_name": "a.md",
+              "score": 1.0
+            }
+          ],
+          "retrieval_ms": 6.79,
+          "generation_ms": 0.12,
+          "total_ms": 6.92
+        }
+      }
+    ]
+  },
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/rag/loader.py": "194e693301dafb742379474fc3b311f438587aa0224f1639e7036239db48925f",
+    "poc/rag/extraction_worker.py": "83e49cdb8f4fb26a91ea989686f62b3d17fcf6f6d4e474fbb5bf33af96fa37db",
+    "poc/rag/policy_conflicts.py": "bf744bae40ab357575d84ecd046e750da1f6b3aee2ea9b42ca4ffa59d5d6047c",
+    "poc/rag/generator.py": "11caa77f513758833301ec41c146cc0cecd856d27b0e80f788be27827a783816"
+  }
+}

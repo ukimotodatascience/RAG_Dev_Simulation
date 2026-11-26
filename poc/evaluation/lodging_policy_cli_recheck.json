@@ -1,0 +1,109 @@
+{
+  "scope": "通常の ask CLI入口。原本100件の一時索引と実埋め込み。回答は索引中の原文と登録値を照合して決定。",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "llm_used": false,
+  "cases": [
+    {
+      "query_id": "fd6882922830",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "大阪府内の出張宿泊費の税込上限はいくらですか。",
+      "answer": "対象者によって上限が異なります。どの区分についての照会ですか（一般社員、役員）。",
+      "status": "abstained",
+      "citations": [],
+      "retrieval_ms": 778.53,
+      "generation_ms": 0.01,
+      "total_ms": 778.54,
+      "case": "区分なし",
+      "selected_audience": null,
+      "passed": true
+    },
+    {
+      "query_id": "69196e95e067",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "大阪府内の出張宿泊費の税込上限はいくらですか。",
+      "answer": "一般社員の大阪府内出張の宿泊費上限は税込12,000円/泊です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-011-c0001",
+          "document_id": "HR-011",
+          "file_name": "HR-011_出張旅費規程_2026.pdf",
+          "score": 0.923258
+        }
+      ],
+      "retrieval_ms": 729.41,
+      "generation_ms": 0.02,
+      "total_ms": 729.44,
+      "case": "一般社員",
+      "selected_audience": "一般社員",
+      "passed": true
+    },
+    {
+      "query_id": "889c8479e2c8",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "大阪府内の出張宿泊費の税込上限はいくらですか。",
+      "answer": "役員の大阪府内出張の宿泊費上限は税込20,000円/泊です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-011-c0001",
+          "document_id": "HR-011",
+          "file_name": "HR-011_出張旅費規程_2026.pdf",
+          "score": 0.923258
+        }
+      ],
+      "retrieval_ms": 717.51,
+      "generation_ms": 0.01,
+      "total_ms": 717.53,
+      "case": "役員",
+      "selected_audience": "役員",
+      "passed": true
+    },
+    {
+      "query_id": "ba60df81531c",
+      "user_id": "user_general_01",
+      "reference_date": "2026-04-30",
+      "question": "大阪府内の出張宿泊費の税込上限はいくらですか。",
+      "answer": "一般社員の大阪府内出張の宿泊費上限は税込10,000円/泊です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-012-c0001",
+          "document_id": "HR-012",
+          "file_name": "HR-012_出張旅費規程_2025_廃止.pdf",
+          "score": 0.933386
+        }
+      ],
+      "retrieval_ms": 720.87,
+      "generation_ms": 0.01,
+      "total_ms": 720.88,
+      "case": "改定前",
+      "selected_audience": "一般社員",
+      "passed": true
+    },
+    {
+      "query_id": "6b054c0553f8",
+      "user_id": "unknown_user",
+      "reference_date": "2026-11-01",
+      "question": "大阪府内の出張宿泊費の税込上限はいくらですか。",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "status": "denied",
+      "citations": [],
+      "retrieval_ms": 0.0,
+      "generation_ms": 0.0,
+      "total_ms": 0.04,
+      "case": "未登録の利用者",
+      "selected_audience": "役員",
+      "passed": true
+    }
+  ],
+  "sha256": {
+    "poc/main.py": "05d4b67eba0231cf2f700f531fa5291a9b8cb7a7ccb5b6a756744e7ca0080522",
+    "poc/config.yaml": "01dd60af3e8a597b254dff59c9d72421bde63b7fc7e91511c1e608b488a766e1",
+    "poc/rag/lodging_policy.py": "29dfdbd12bdfa63f91f04ab5dce747f54130b45625b200389e4170e1b786667a",
+    "/Users/uki/RAG_Dev_Simulation/poc/evaluation/lodging_policy_facts.json": "464e92f9e1d96d829e23c8de0a190e0b8ab821d4a1c2865c666700e4464f525a"
+  }
+}

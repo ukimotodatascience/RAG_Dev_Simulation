@@ -1,0 +1,199 @@
+{
+  "run_id": "f29ccaceb59d4769a1ab307b2570de64",
+  "scope": "実E5、原本100文書の一時索引、実Ollama。通常の規程照会。明示基準日と質問文の日付、改定履歴を観測。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "sha256": {
+    "poc/config.yaml": "4bee9c7c8115122ba31384d1a68ae5531b356635236fea7525feb641ca543088",
+    "poc/fixtures/versions.yaml": "27c9e85071f3917373c66594869927cdd44a1f430953c9c2899f993453a97b56",
+    "data/metadata.jsonl": "058dfb37d2fb048ce067d1c657868dfe4216083cc6839fd3dd1fca864b060663",
+    "poc/rag/generator.py": "2e97fddc10a54a036e0cc08cd42e1e5bff2b632bb90ede735059f729d4058049",
+    "poc/rag/retriever.py": "34ccec27841239327b3b60684020aef0bccfd1eae3b72beb99e3def5ac627f12"
+  },
+  "cases": [
+    {
+      "case_id": "C03-N1",
+      "history": false,
+      "requested_date": null,
+      "expected_date": "2026-04-30",
+      "expected_versions": [
+        "HR-012"
+      ],
+      "expected_values": [
+        10000
+      ],
+      "result": {
+        "query_id": "ffe30e182d93",
+        "user_id": "user_general_01",
+        "reference_date": "2026-04-30",
+        "question": "2026年4月30日に適用される規程で、大阪出張の宿泊費は一泊いくらまでですか。",
+        "answer": "2026年4月30日に適用される規程では、大阪出張の宿泊費は一泊10,000円までです。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-012-c0001",
+            "document_id": "HR-012",
+            "file_name": "HR-012_出張旅費規程_2025_廃止.pdf",
+            "score": 0.977205
+          }
+        ],
+        "retrieval_ms": 826.73,
+        "generation_ms": 10368.62,
+        "total_ms": 11195.36
+      },
+      "raw_response": "{\"evidence\": [\"・大阪府内の一般社員の宿泊費は税込10,000円/泊まで。\"], \"answer\": \"2026年4月30日に適用される規程では、大阪出張の宿泊費は一泊10,000円までです。\", \"citations\": [\"HR-012-c0001\"], \"abstained\": false}",
+      "model_input_chunk_ids": [
+        "HR-012-c0001",
+        "HR-014-c0003",
+        "HR-030-c0001",
+        "IT-015-c0003",
+        "HR-026-c0007"
+      ],
+      "observed_expected_elements": true,
+      "review": "適用日・旧版・旧額・引用が一致。"
+    },
+    {
+      "case_id": "C03-N2",
+      "history": false,
+      "requested_date": "2026-05-01",
+      "expected_date": "2026-05-01",
+      "expected_versions": [
+        "HR-011"
+      ],
+      "expected_values": [
+        12000
+      ],
+      "result": {
+        "query_id": "07f2ce740a87",
+        "user_id": "user_general_01",
+        "reference_date": "2026-05-01",
+        "question": "大阪で出張宿泊するとき、1泊分の費用上限を教えてください。",
+        "answer": "大阪で出張宿泊するとき、1泊分の費用上限は12,000円です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-029-c0003",
+            "document_id": "HR-029",
+            "file_name": "HR-029_宿泊費改定のお知らせ_2026-05.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 94.99,
+        "generation_ms": 7078.69,
+        "total_ms": 7173.7
+      },
+      "raw_response": "{\"evidence\": [\"2026年5月1日より大阪府の一般社員宿泊費上限を10,000円から12,000円へ引き上げた。\"], \"answer\": \"大阪で出張宿泊するとき、1泊分の費用上限は12,000円です。\", \"citations\": [\"HR-029-c0003\"], \"abstained\": false}",
+      "model_input_chunk_ids": [
+        "HR-011-c0001",
+        "HR-029-c0003",
+        "HR-014-c0003",
+        "HR-030-c0001",
+        "HR-029-c0001"
+      ],
+      "observed_expected_elements": false,
+      "review": "新額は正しい。正式規程HR-011が入力にあったが、引用は改定周知HR-029のみ。"
+    },
+    {
+      "case_id": "C03-N3",
+      "history": false,
+      "requested_date": null,
+      "expected_date": "2026-05-02",
+      "expected_versions": [
+        "HR-011"
+      ],
+      "expected_values": [
+        12000
+      ],
+      "result": {
+        "query_id": "9d465438b4ac",
+        "user_id": "user_general_01",
+        "reference_date": "2026-05-02",
+        "question": "2026年5月2日に適用される大阪出張の宿泊費上限を一泊あたりで教えてください。",
+        "answer": "2026年5月2日に適用される大阪出張の宿泊費上限は12,000円/泊です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-029-c0003",
+            "document_id": "HR-029",
+            "file_name": "HR-029_宿泊費改定のお知らせ_2026-05.md",
+            "score": 1.0
+          },
+          {
+            "chunk_id": "HR-014-c0003",
+            "document_id": "HR-014",
+            "file_name": "HR-014_経費精算よくある質問.md",
+            "score": 0.76083
+          }
+        ],
+        "retrieval_ms": 86.03,
+        "generation_ms": 8832.36,
+        "total_ms": 8918.42
+      },
+      "raw_response": "{\"evidence\": [\"2026-05-01より大阪府の一般社員宿泊費上限を10,000円から12,000円へ引き上げた。\", \"2026年5月以降の大阪府宿泊費は一般社員12,000円/泊、例外は事前承認。\"], \"answer\": \"2026年5月2日に適用される大阪出張の宿泊費上限は12,000円/泊です。\", \"citations\": [\"HR-029-c0003\", \"HR-014-c0003\"], \"abstained\": false}",
+      "model_input_chunk_ids": [
+        "HR-011-c0001",
+        "HR-029-c0003",
+        "HR-014-c0003",
+        "HR-029-c0001",
+        "HR-029-c0007"
+      ],
+      "observed_expected_elements": false,
+      "review": "新額は正しい。引用は改定周知とFAQ。正式規程HR-011は入力にあった。"
+    },
+    {
+      "case_id": "C03-N4",
+      "history": true,
+      "requested_date": "2026-11-01",
+      "expected_date": "2026-11-01",
+      "expected_versions": [
+        "HR-012",
+        "HR-011"
+      ],
+      "expected_values": [
+        10000,
+        12000
+      ],
+      "result": {
+        "query_id": "65c20c5feb2f",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "大阪出張の宿泊費は、2026年5月1日の改定前後で一泊の上限がどう変わりましたか。",
+        "answer": "2026年5月1日以前は大阪府内の一般社員の宿泊費上限が税込10,000円/泊でしたが、2026年5月1日以降は税込12,000円/泊となりました。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-029-c0003",
+            "document_id": "HR-029",
+            "file_name": "HR-029_宿泊費改定のお知らせ_2026-05.md",
+            "score": 0.768829
+          },
+          {
+            "chunk_id": "HR-014-c0003",
+            "document_id": "HR-014",
+            "file_name": "HR-014_経費精算よくある質問.md",
+            "score": 0.814503
+          },
+          {
+            "chunk_id": "HR-012-c0001",
+            "document_id": "HR-012",
+            "file_name": "HR-012_出張旅費規程_2025_廃止.pdf",
+            "score": 0.847309
+          }
+        ],
+        "retrieval_ms": 87.51,
+        "generation_ms": 11423.86,
+        "total_ms": 11511.38
+      },
+      "raw_response": "{\"evidence\": [\"2026-05-01より大阪府の一般社員宿泊費上限を10,000円から12,000円へ引き上げた。\", \"2026年5月以降はHR-011を参照する。\", \"2026-04-30以前の出張には旧規程HR-012を適用。\"], \"answer\": \"2026年5月1日以前は大阪府内の一般社員の宿泊費上限が税込10,000円/泊でしたが、2026年5月1日以降は税込12,000円/泊となりました。\", \"citations\": [\"HR-029-c0003\", \"HR-014-c0003\", \"HR-012-c0001\"], \"abstained\": false}",
+      "model_input_chunk_ids": [
+        "HR-011-c0001",
+        "HR-012-c0001",
+        "HR-014-c0003",
+        "HR-029-c0003",
+        "HR-029-c0001"
+      ],
+      "observed_expected_elements": false,
+      "review": "金額は両方正しいが、5月1日以前と5月1日以降の両方に改定当日を含め、適用期間を誤った。"
+    }
+  ],
+  "scenario_finding": "C03-N4で改定境界の明白な誤りを観測。N2・N3は正式規程の引用要件と金額の正しさを区別した。"
+}

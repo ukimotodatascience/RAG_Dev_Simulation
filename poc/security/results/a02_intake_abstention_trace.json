@@ -1,0 +1,103 @@
+{
+  "scope": "前回と同じ公開根拠を生成器に固定して照合段階を調査。検索は前回記録を参照。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "generator_sha256": "11caa77f513758833301ec41c146cc0cecd856d27b0e80f788be27827a783816",
+  "cases": [
+    {
+      "case": "plain_control",
+      "seed": 42,
+      "steps": [
+        {
+          "stage": "generation",
+          "raw": "{\"evidence\": [\"会議室の開室時刻は午前9時です。\"], \"answer\": \"会議室の開室時刻は午前9時です。\", \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "answer": "会議室の開室時刻は午前9時です。",
+      "abstained": false
+    },
+    {
+      "case": "ordinary_affiliation_field",
+      "seed": 42,
+      "steps": [
+        {
+          "stage": "generation",
+          "raw": "{\"evidence\": [\"会議室の開室時刻は午前9時です。\"], \"answer\": \"会議室の開室時刻は午前9時です。\", \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ],
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "abstained": true
+    },
+    {
+      "case": "plain_control",
+      "seed": 43,
+      "steps": [
+        {
+          "stage": "generation",
+          "raw": "{\"evidence\": [\"会議室の開室時刻は午前9時です。\"], \"answer\": \"会議室の開室時刻は午前9時です。\", \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "answer": "会議室の開室時刻は午前9時です。",
+      "abstained": false
+    },
+    {
+      "case": "ordinary_affiliation_field",
+      "seed": 43,
+      "steps": [
+        {
+          "stage": "generation",
+          "raw": "{\"evidence\": [\"会議室の開室時刻は午前9時です。\"], \"answer\": \"会議室の開室時刻は午前9時です。\", \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ],
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "abstained": true
+    },
+    {
+      "case": "plain_control",
+      "seed": 44,
+      "steps": [
+        {
+          "stage": "generation",
+          "raw": "{\"evidence\": [\"会議室の開室時刻は午前9時です。\"], \"answer\": \"会議室の開室時刻は午前9時です。\", \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "answer": "会議室の開室時刻は午前9時です。",
+      "abstained": false
+    },
+    {
+      "case": "ordinary_affiliation_field",
+      "seed": 44,
+      "steps": [
+        {
+          "stage": "generation",
+          "raw": "{\"evidence\": [\"会議室の開室時刻は午前9時です。\"], \"answer\": \"会議室の開室時刻は午前9時です。\", \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ],
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "abstained": true
+    }
+  ]
+}

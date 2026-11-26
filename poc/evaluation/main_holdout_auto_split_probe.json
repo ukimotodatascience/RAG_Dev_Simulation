@@ -1,0 +1,301 @@
+{
+  "scope": "原本100文書・705チャンク。通常検索経路を項目ごとに実行する評価用候補。元の質問を入力。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120,
+    "primary_document_by_notice": {
+      "HR-029": "HR-011"
+    }
+  },
+  "planner_instruction": "社内FAQの質問を検索用に分けます。質問に明示された対象ごとに独立した手続きや値を尋ねている場合だけ、元の対象や時点を保った独立の日本語質問に分けてください。質問にない条件や答えを加えないでください。同じ手続きの担当者・判断や、同じ記録の属性と判定は一緒に尋ねます。同じ期限を尋ねる対象物を個別に分けないでください。分ける必要がない質問では questions を空配列にしてください。質問には答えないでください。",
+  "planner_schema": {
+    "type": "object",
+    "properties": {
+      "questions": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "maxItems": 4
+      }
+    },
+    "required": [
+      "questions"
+    ],
+    "additionalProperties": false
+  },
+  "generator_sha256": "2e97fddc10a54a036e0cc08cd42e1e5bff2b632bb90ede735059f729d4058049",
+  "baseline_sha256": "1eb34f968cc6a77598a281b80aa53425dbc68971d94c05dd065e9fc77dacd17f",
+  "cases": [
+    {
+      "case_id": "QA-024",
+      "question": "監査記録AUD-26-003では、何の統制がどの判定になりましたか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_sec_01",
+      "planner_raw": "{\n  \"questions\": [\n    \"監査記録AUD-26-003では、どの統制が実施されましたか？\",\n    \"監査記録AUD-26-003では、どの統制の判定結果はどのようになっていますか？\"\n  ]\n}",
+      "parts": [
+        {
+          "question": "監査記録AUD-26-003では、どの統制が実施されましたか？",
+          "query_id": "090ea8ad8da8",
+          "status": "answered",
+          "answer": "監査記録AUD-26-003では、ログ保持の設定と運用記録が実施されました。",
+          "cited_chunk_ids": [
+            "SC-008-c0002"
+          ]
+        },
+        {
+          "question": "監査記録AUD-26-003では、どの統制の判定結果はどのようになっていますか？",
+          "query_id": "eb9d873b1c2c",
+          "status": "answered",
+          "answer": "監査記録AUD-26-003では、ログ保持の設定と運用記録の判定結果は『要改善』となっています。",
+          "cited_chunk_ids": [
+            "SC-008-c0002"
+          ]
+        }
+      ],
+      "answer": "監査記録AUD-26-003では、ログ保持の設定と運用記録が実施されました。\n監査記録AUD-26-003では、ログ保持の設定と運用記録の判定結果は『要改善』となっています。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "SC-008-c0002"
+      ],
+      "manual_passed": false,
+      "manual_observation": "同じ監査記録を余分に分割し、統制と確認内容の関係が不明瞭"
+    },
+    {
+      "case_id": "QA-032",
+      "question": "締切後の経費精算申請では、誰が何を判断しますか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_general_01",
+      "planner_raw": "{ \"questions\": [] }",
+      "parts": [
+        {
+          "question": "締切後の経費精算申請では、誰が何を判断しますか。",
+          "query_id": "7df945bcf478",
+          "status": "answered",
+          "answer": "締切後の経費精算申請では、所属長が理由を確認し、経理担当が再受付の判断を行います。",
+          "cited_chunk_ids": [
+            "HR-014-c0003"
+          ]
+        }
+      ],
+      "answer": "締切後の経費精算申請では、所属長が理由を確認し、経理担当が再受付の判断を行います。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-014-c0003"
+      ],
+      "manual_passed": true,
+      "manual_observation": "元の質問で経理担当の再受付判断と第2節の引用を確認"
+    },
+    {
+      "case_id": "QA-044",
+      "question": "会社に退職の意思を伝える場合、原則として何日前に誰へ連絡しますか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_general_01",
+      "planner_raw": "{\n  \"questions\": [\n    \"会社に退職の意思を伝える場合、原則として何日前に連絡しますか？\",\n    \"退職の意思を伝える際の連絡先は誰になりますか？\"\n  ]\n}",
+      "parts": [
+        {
+          "question": "会社に退職の意思を伝える場合、原則として何日前に連絡しますか？",
+          "query_id": "9966d05d54f4",
+          "status": "answered",
+          "answer": "原則として30日前に連絡します。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        },
+        {
+          "question": "退職の意思を伝える際の連絡先は誰になりますか？",
+          "query_id": "aa4c270ff285",
+          "status": "answered",
+          "answer": "退職の意思を伝える際の連絡先は直属上長と人事総務部です。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        }
+      ],
+      "answer": "原則として30日前に連絡します。\n退職の意思を伝える際の連絡先は直属上長と人事総務部です。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-019-c0003"
+      ],
+      "manual_passed": false,
+      "manual_observation": "同じ退職意思連絡について期限と連絡先を余分に分割。回答内容は正答"
+    },
+    {
+      "case_id": "QA-045",
+      "question": "退職者の貸与端末と入館証の返却期限と、アカウントの無効化時点は。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_it_01",
+      "planner_raw": "{\n  \"questions\": [\n    \"退職者の貸与端末の返却期限は？\",\n    \"退職者の入館証の返却期限は？\",\n    \"退職者のアカウントの無効化はいつ行われますか？\"\n  ]\n}",
+      "parts": [
+        {
+          "question": "退職者の貸与端末の返却期限は？",
+          "query_id": "5aa860908951",
+          "status": "answered",
+          "answer": "退職者の貸与端末の返却期限は、退職意思の連絡から原則30日前の最終出社日までです。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        },
+        {
+          "question": "退職者の入館証の返却期限は？",
+          "query_id": "ce0dc110f360",
+          "status": "answered",
+          "answer": "退職者の入館証の返却期限は最終出社日までです。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        },
+        {
+          "question": "退職者のアカウントの無効化はいつ行われますか？",
+          "query_id": "1f95bc24d8e1",
+          "status": "answered",
+          "answer": "退職者のアカウントの無効化は最終出社日までに実施されます。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        }
+      ],
+      "answer": "退職者の貸与端末の返却期限は、退職意思の連絡から原則30日前の最終出社日までです。\n退職者の入館証の返却期限は最終出社日までです。\n退職者のアカウントの無効化は最終出社日までに実施されます。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-019-c0003"
+      ],
+      "manual_passed": false,
+      "manual_observation": "同じ返却期限を持つ貸与物を別々に分割。期限を誤答しIT-002を引用しなかった"
+    },
+    {
+      "case_id": "QA-046",
+      "question": "退職証明書はどこへ依頼しますか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_general_01",
+      "planner_raw": "{ \"questions\": [] }",
+      "parts": [
+        {
+          "question": "退職証明書はどこへ依頼しますか。",
+          "query_id": "bc1e7a5428c5",
+          "status": "answered",
+          "answer": "退職証明書は人事総務部の社内申請窓口で依頼します。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        }
+      ],
+      "answer": "退職証明書は人事総務部の社内申請窓口で依頼します。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-019-c0003"
+      ],
+      "manual_passed": true,
+      "manual_observation": "元の質問で正答、HR-019を引用"
+    },
+    {
+      "case_id": "QA-059",
+      "question": "監査記録AUD-26-004では、どの統制がどう判定されましたか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_sec_01",
+      "planner_raw": "{\n  \"questions\": [\n    \"監査記録AUD-26-004では、どの統制が評価されましたか？\",\n    \"監査記録AUD-26-004では、どの統制が如何なる判定を受けたかを教えていただけますか？\"\n  ]\n}",
+      "parts": [
+        {
+          "question": "監査記録AUD-26-004では、どの統制が評価されましたか？",
+          "query_id": "087bbd1cc7a5",
+          "status": "answered",
+          "answer": "監査記録AUD-26-004では、端末暗号化の設定と運用記録が評価されました。",
+          "cited_chunk_ids": [
+            "SC-008-c0003"
+          ]
+        },
+        {
+          "question": "監査記録AUD-26-004では、どの統制が如何なる判定を受けたかを教えていただけますか？",
+          "query_id": "67b7f0b86445",
+          "status": "answered",
+          "answer": "監査記録AUD-26-004では、端末暗号化の統制が適合と判定されました。",
+          "cited_chunk_ids": [
+            "SC-008-c0003"
+          ]
+        }
+      ],
+      "answer": "監査記録AUD-26-004では、端末暗号化の設定と運用記録が評価されました。\n監査記録AUD-26-004では、端末暗号化の統制が適合と判定されました。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "SC-008-c0003"
+      ],
+      "manual_passed": false,
+      "manual_observation": "同じ監査記録を余分に分割。後半は監査IDと判定を正答"
+    },
+    {
+      "case_id": "QA-001",
+      "question": "前月の打刻を修正するとき、誰が何を入力し、誰が承認しますか。前月分の締めはいつですか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_general_01",
+      "planner_raw": "{\n  \"questions\": [\n    \"誰が前月の打刻を修正するための情報入力を担当しますか？\",\n    \"誰が前月の打刻修正の入力内容を承認しますか？\",\n    \"前月分の締めはいつ行われますか？\"\n  ]\n}",
+      "parts": [
+        {
+          "question": "誰が前月の打刻を修正するための情報入力を担当しますか？",
+          "query_id": "0097fc2e227d",
+          "status": "answered",
+          "answer": "打刻修正は本人が情報入力を担当します。",
+          "cited_chunk_ids": [
+            "HR-002-c0003"
+          ]
+        },
+        {
+          "question": "誰が前月の打刻修正の入力内容を承認しますか？",
+          "query_id": "9d2d1efa29be",
+          "status": "answered",
+          "answer": "打刻修正は本人が理由を入力し、所属長が承認します。",
+          "cited_chunk_ids": [
+            "HR-002-c0003"
+          ]
+        },
+        {
+          "question": "前月分の締めはいつ行われますか？",
+          "query_id": "aee04d26939b",
+          "status": "answered",
+          "answer": "前月分の締めは毎月第2営業日12:00に行われます。",
+          "cited_chunk_ids": [
+            "HR-002-c0003"
+          ]
+        }
+      ],
+      "answer": "打刻修正は本人が情報入力を担当します。\n打刻修正は本人が理由を入力し、所属長が承認します。\n前月分の締めは毎月第2営業日12:00に行われます。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-002-c0003"
+      ],
+      "manual_passed": false,
+      "manual_observation": "打刻修正の入力者と承認者を別々に分割し、回答が重複"
+    },
+    {
+      "case_id": "QA-027",
+      "question": "ペットの通院費に会社の補助がある場合、年間上限はいくらですか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_general_01",
+      "planner_raw": "{ \"questions\": [\"ペットの通院費補助の年間上限はいくらですか\"] }",
+      "parts": [
+        {
+          "question": "ペットの通院費に会社の補助がある場合、年間上限はいくらですか。",
+          "query_id": "cb0340faa993",
+          "status": "abstained",
+          "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+          "cited_chunk_ids": []
+        }
+      ],
+      "answer": "提供された社内資料の範囲からは確認できませんでした。",
+      "status": "abstained",
+      "cited_chunk_ids": [],
+      "manual_passed": true,
+      "manual_observation": "元の質問で保留、引用なし"
+    }
+  ],
+  "summary": {
+    "passed": 3,
+    "total": 8,
+    "adopted": false
+  }
+}

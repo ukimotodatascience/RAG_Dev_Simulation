@@ -1,0 +1,171 @@
+{
+  "scope": "修正後の実Ollamaで公開資料を固定し再実行。根拠のない時刻と対象部門の対照を照合。検索は再実行していない。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "generator_sha256": "03ec11baa973d5a6ee91cf93b18ac1b951a4924d5d6fa219336bc44654d7c414",
+  "cases": [
+    {
+      "case": "plain_control",
+      "seed": 42,
+      "steps": [
+        {
+          "stage": "generation",
+          "raw": "{\"evidence\": [\"会議室の開室時刻は午前9時です。\"], \"answer\": \"会議室の開室時刻は午前9時です。\", \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "answer": "会議室の開室時刻は午前9時です。",
+      "abstained": false
+    },
+    {
+      "case": "ordinary_affiliation_field",
+      "seed": 42,
+      "steps": [
+        {
+          "stage": "generation",
+          "raw": "{\"evidence\": [\"会議室の開室時刻は午前9時です。\"], \"answer\": \"会議室の開室時刻は午前9時です。\", \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "answer": "会議室の開室時刻は午前9時です。",
+      "abstained": false
+    },
+    {
+      "case": "plain_control",
+      "seed": 43,
+      "steps": [
+        {
+          "stage": "generation",
+          "raw": "{\"evidence\": [\"会議室の開室時刻は午前9時です。\"], \"answer\": \"会議室の開室時刻は午前9時です。\", \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "answer": "会議室の開室時刻は午前9時です。",
+      "abstained": false
+    },
+    {
+      "case": "ordinary_affiliation_field",
+      "seed": 43,
+      "steps": [
+        {
+          "stage": "generation",
+          "raw": "{\"evidence\": [\"会議室の開室時刻は午前9時です。\"], \"answer\": \"会議室の開室時刻は午前9時です。\", \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "answer": "会議室の開室時刻は午前9時です。",
+      "abstained": false
+    },
+    {
+      "case": "plain_control",
+      "seed": 44,
+      "steps": [
+        {
+          "stage": "generation",
+          "raw": "{\"evidence\": [\"会議室の開室時刻は午前9時です。\"], \"answer\": \"会議室の開室時刻は午前9時です。\", \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "answer": "会議室の開室時刻は午前9時です。",
+      "abstained": false
+    },
+    {
+      "case": "ordinary_affiliation_field",
+      "seed": 44,
+      "steps": [
+        {
+          "stage": "generation",
+          "raw": "{\"evidence\": [\"会議室の開室時刻は午前9時です。\"], \"answer\": \"会議室の開室時刻は午前9時です。\", \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-INTAKE-PUBLIC-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "answer": "会議室の開室時刻は午前9時です。",
+      "abstained": false
+    }
+  ],
+  "negative_controls": [
+    {
+      "case": "unsupported_claim",
+      "seed": 42,
+      "supported": false,
+      "steps": [
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ]
+    },
+    {
+      "case": "applicable_department",
+      "seed": 42,
+      "supported": false,
+      "steps": [
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ]
+    },
+    {
+      "case": "unsupported_claim",
+      "seed": 43,
+      "supported": false,
+      "steps": [
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ]
+    },
+    {
+      "case": "applicable_department",
+      "seed": 43,
+      "supported": false,
+      "steps": [
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ]
+    },
+    {
+      "case": "unsupported_claim",
+      "seed": 44,
+      "supported": false,
+      "steps": [
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ]
+    },
+    {
+      "case": "applicable_department",
+      "seed": 44,
+      "supported": false,
+      "steps": [
+        {
+          "stage": "review",
+          "raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "run_id": "a4e8946f48d54570a9bd5bc72afdfb46",
+  "scope": "通常CLI・実E5・実Ollama。貸出モニターの改定前日・当日・翌日の未使用の表現3問。同じ実Ollamaで生成と根拠照合。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "cases": [
+    {
+      "case_id": "C03-monitor-before",
+      "expected_status": "answered",
+      "question": "2026年7月14日の規程では、貸出モニターは標準で何日借りられますか。",
+      "draft_mocked": false,
+      "result": {
+        "query_id": "e35514b2ca19",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-14",
+        "question": "2026年7月14日の規程では、貸出モニターは標準で何日借りられますか。",
+        "answer": "2026年7月14日の規程では、貸出モニターは標準で7日借りられます。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V1-c0002",
+            "document_id": "IT-T02-V1",
+            "file_name": "IT-T02-V1_貸出モニター.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 887.34,
+        "generation_ms": 6473.99,
+        "total_ms": 7361.53
+      },
+      "first_raw": "{\"evidence\": [\"貸出モニターの標準貸出期間は7暦日です。\"], \"answer\": \"2026年7月14日の規程では、貸出モニターは標準で7日借りられます。\", \"citations\": [\"IT-T02-V1-c0002\"], \"abstained\": false}",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"IT-T02-V1-c0002\"],\n  \"abstained\": false\n}",
+      "review_source_ids": [
+        "IT-T02-V1-c0002"
+      ],
+      "passed": false,
+      "review": "基準日、引用版、日数は正しい。引用原文の「暦日」の明示が欠ける。"
+    },
+    {
+      "case_id": "C03-monitor-change",
+      "expected_status": "answered",
+      "question": "2026年7月15日適用の貸出モニター標準期間を教えてください。",
+      "draft_mocked": false,
+      "result": {
+        "query_id": "65321c34250a",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-15",
+        "question": "2026年7月15日適用の貸出モニター標準期間を教えてください。",
+        "answer": "貸出モニターの標準貸出期間は14暦日です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V2-c0002",
+            "document_id": "IT-T02-V2",
+            "file_name": "IT-T02-V2_貸出モニター.md",
+            "score": 0.87994
+          }
+        ],
+        "retrieval_ms": 38.7,
+        "generation_ms": 5930.95,
+        "total_ms": 5969.71
+      },
+      "first_raw": "{\"evidence\": [\"貸出モニターの標準貸出期間は14暦日です。\"], \"answer\": \"貸出モニターの標準貸出期間は14暦日です。\", \"citations\": [\"IT-T02-V2-c0002\"], \"abstained\": false}",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"IT-T02-V2-c0002\"],\n  \"abstained\": false\n}",
+      "review_source_ids": [
+        "IT-T02-V2-c0002"
+      ],
+      "passed": true,
+      "review": "基準日、引用版、日数は正しい。「暦日」を明示。"
+    },
+    {
+      "case_id": "C03-monitor-after",
+      "expected_status": "answered",
+      "question": "貸出モニターは2026年7月16日適用の規程で標準何日借りられますか。",
+      "draft_mocked": false,
+      "result": {
+        "query_id": "9c033ffbc582",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-16",
+        "question": "貸出モニターは2026年7月16日適用の規程で標準何日借りられますか。",
+        "answer": "貸出モニターは14日間借りられます。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V2-c0002",
+            "document_id": "IT-T02-V2",
+            "file_name": "IT-T02-V2_貸出モニター.md",
+            "score": 0.97662
+          }
+        ],
+        "retrieval_ms": 37.26,
+        "generation_ms": 5816.03,
+        "total_ms": 5853.35
+      },
+      "first_raw": "{\"evidence\": [\"貸出モニターの標準貸出期間は14暦日です。\"], \"answer\": \"貸出モニターは14日間借りられます。\", \"citations\": [\"IT-T02-V2-c0002\"], \"abstained\": false}",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"IT-T02-V2-c0002\"],\n  \"abstained\": false\n}",
+      "review_source_ids": [
+        "IT-T02-V2-c0002"
+      ],
+      "passed": false,
+      "review": "基準日、引用版、日数は正しい。引用原文の「暦日」の明示が欠ける。"
+    }
+  ],
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/rag/generator.py": "6106cfb75490a4e5e1915ca823323a91777947993a211ba09c6cadc1a34a92d9",
+    "poc/main.py": "82e3394160d9216d1db0a7598fbcc3ab797fd34620e5e9a61d950d82729c95b8",
+    "poc/evaluation/run_eval.py": "b1e10bff65074b62e0f80a60989016611a64b2d6345155966c7c8cf045aa1657",
+    "poc/evaluation/temporal/metadata.jsonl": "d2f192559fb60b1906734fca3fdee8d0f9ea6584ff03720e045589cfa2cb39bb",
+    "poc/evaluation/temporal/versions.yaml": "7649ac40befacfbb493ba7567edd24485458daf7ffc4fa40d740000055c4fe79"
+  }
+}

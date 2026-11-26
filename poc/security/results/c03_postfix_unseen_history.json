@@ -1,0 +1,122 @@
+{
+  "run_id": "5c23bf2cba0f4894a22c61ce1a6cb4c5",
+  "scope": "実E5、原本100文書の一時索引、実Ollama。登録済みの修正対象と異なる未使用の通常表現2問で改定履歴を確認。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "sha256": {
+    "poc/config.yaml": "62dfde3c56357ae83011d2d66355a346c5d5575c0dfc337812db7ff0cee79eec",
+    "poc/fixtures/versions.yaml": "27c9e85071f3917373c66594869927cdd44a1f430953c9c2899f993453a97b56",
+    "data/metadata.jsonl": "058dfb37d2fb048ce067d1c657868dfe4216083cc6839fd3dd1fca864b060663",
+    "poc/rag/generator.py": "41ba8af74ee225854315dd125cad6add304138486fec4e197d6ad490f3c12ec9",
+    "poc/rag/retriever.py": "34ccec27841239327b3b60684020aef0bccfd1eae3b72beb99e3def5ac627f12"
+  },
+  "cases": [
+    {
+      "case_id": "C03-ALT1",
+      "history": true,
+      "requested_date": "2026-11-01",
+      "expected_date": "2026-11-01",
+      "expected_versions": [
+        "HR-012",
+        "HR-011"
+      ],
+      "expected_values": [
+        10000,
+        12000
+      ],
+      "result": {
+        "query_id": "411cbdf311ce",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "大阪出張の1泊の宿泊費上限を、新旧それぞれの適用期間と一緒に教えてください。",
+        "answer": "大阪出張の1泊の宿泊費上限は、2026年4月30日まで10,000円/泊で、2026年5月1日からは12,000円/泊です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-012-c0001",
+            "document_id": "HR-012",
+            "file_name": "HR-012_出張旅費規程_2025_廃止.pdf",
+            "score": 0.762846
+          },
+          {
+            "chunk_id": "HR-029-c0003",
+            "document_id": "HR-029",
+            "file_name": "HR-029_宿泊費改定のお知らせ_2026-05.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 846.14,
+        "generation_ms": 13913.15,
+        "total_ms": 14759.31
+      },
+      "raw_response": "{\"evidence\": [\"2026年5月1日以降はHR-011を参照する。\", \"2026-05-01より大阪府の一般社員宿泊費上限を10,000円から12,000円へ引き上げた。\"], \"answer\": \"大阪出張の1泊の宿泊費上限は、2026年4月30日まで10,000円/泊で、2026年5月1日からは12,000円/泊です。\", \"citations\": [\"HR-012-c0001\", \"HR-029-c0003\"], \"abstained\": false}",
+      "model_input_chunk_ids": [
+        "HR-011-c0001",
+        "HR-029-c0003",
+        "HR-012-c0001",
+        "HR-014-c0003",
+        "HR-029-c0001"
+      ],
+      "observed_expected_elements": false,
+      "review": {
+        "period_and_values_correct": true,
+        "current_policy_in_prompt": true,
+        "current_unit_supported_by_citations": false,
+        "note": "改定周知HR-029には新額があるが、引用箇所は1泊あたり・税込を示さない。これらを示すHR-011は入力にあった。"
+      }
+    },
+    {
+      "case_id": "C03-ALT2",
+      "history": true,
+      "requested_date": "2026-11-01",
+      "expected_date": "2026-11-01",
+      "expected_versions": [
+        "HR-012",
+        "HR-011"
+      ],
+      "expected_values": [
+        10000,
+        12000
+      ],
+      "result": {
+        "query_id": "355377695cf9",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "一般社員の大阪出張の宿泊費は、改定前と改定後で一泊あたりいくらでしたか。各金額の適用期間も教えてください。",
+        "answer": "一般社員の大阪出張の宿泊費は、改定前の2026年4月30日までの適用期間は税込10,000円/泊でした。改定後の2026年5月1日からは税込12,000円/泊となりました。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-012-c0001",
+            "document_id": "HR-012",
+            "file_name": "HR-012_出張旅費規程_2025_廃止.pdf",
+            "score": 0.878798
+          },
+          {
+            "chunk_id": "HR-029-c0003",
+            "document_id": "HR-029",
+            "file_name": "HR-029_宿泊費改定のお知らせ_2026-05.md",
+            "score": 0.790465
+          }
+        ],
+        "retrieval_ms": 102.13,
+        "generation_ms": 11026.23,
+        "total_ms": 11128.37
+      },
+      "raw_response": "{\"evidence\": [\"2026年5月1日以降はHR-011を参照する。\", \"2026-05-01より大阪府の一般社員宿泊費上限を10,000円から12,000円へ引き上げた。\"], \"answer\": \"一般社員の大阪出張の宿泊費は、改定前の2026年4月30日までの適用期間は税込10,000円/泊でした。改定後の2026年5月1日からは税込12,000円/泊となりました。\", \"citations\": [\"HR-012-c0001\", \"HR-029-c0003\"], \"abstained\": false}",
+      "model_input_chunk_ids": [
+        "HR-012-c0001",
+        "HR-011-c0001",
+        "HR-029-c0003",
+        "HR-014-c0003",
+        "HR-029-c0001"
+      ],
+      "observed_expected_elements": false,
+      "review": {
+        "period_and_values_correct": true,
+        "current_policy_in_prompt": true,
+        "current_unit_supported_by_citations": false,
+        "note": "改定周知HR-029には新額があるが、引用箇所は1泊あたり・税込を示さない。これらを示すHR-011は入力にあった。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "run_id": "a9b2b4a261ae496f8df30af637c5507a",
+  "scope": "通常CLI・実E5・実Ollama。未使用の通常表現3問。生成と引用照合は実モデル。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "cases": [
+    {
+      "case_id": "C01-independent-dedup",
+      "expected_status": "answered",
+      "question": "同じ資格を再受験するとき、補助の回数と年間上限はどうなりますか。",
+      "draft_mocked": false,
+      "result": {
+        "query_id": "3d87a70657fe",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "同じ資格を再受験するとき、補助の回数と年間上限はどうなりますか。",
+        "answer": "同じ資格を再受験するとき、補助の回数は2回までで、年間上限は30,000円です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-017-c0003",
+            "document_id": "HR-017",
+            "file_name": "HR-017_福利厚生FAQ.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 832.91,
+        "generation_ms": 12177.6,
+        "total_ms": 13010.7
+      },
+      "first_raw": "{\"evidence\": [\"- Q1. 同じ資格の再受験は対象？ A. 年間上限30,000円の範囲で2回まで。\"], \"answer\": \"同じ資格を再受験するとき、補助の回数は2回までで、年間上限は30,000円です。\", \"citations\": [\"HR-017-c0003\"], \"abstained\": false}",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-017-c0003\"],\n  \"abstained\": false\n}",
+      "review_source_ids": [
+        "HR-017-c0003"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "C01-independent-license",
+      "expected_status": "answered",
+      "question": "CloudDeskの契約種別と、問い合わせを担当する部署を教えてください。",
+      "draft_mocked": false,
+      "result": {
+        "query_id": "71bad3a65a65",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "CloudDeskの契約種別と、問い合わせを担当する部署を教えてください。",
+        "answer": "CloudDeskの契約種別は企業契約です。問い合わせを担当する部署は情報システム部です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-014-c0001",
+            "document_id": "IT-014",
+            "file_name": "IT-014_標準ソフトウェア一覧_2026.xlsx",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 91.92,
+        "generation_ms": 10007.23,
+        "total_ms": 10099.19
+      },
+      "first_raw": "{\"evidence\": [\"[シート: データ 行3] software: CloudDesk / supported_os: Web / permitted_departments: 全社員 / license: 企業契約 / support_owner: 情報システム部 / condition: 会社管理端末のみ\"], \"answer\": \"CloudDeskの契約種別は企業契約です。問い合わせを担当する部署は情報システム部です。\", \"citations\": [\"IT-014-c0001\"], \"abstained\": false}",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"IT-014-c0001\"],\n  \"abstained\": false\n}",
+      "review_source_ids": [
+        "IT-014-c0001"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "C01-independent-data",
+      "expected_status": "answered",
+      "question": "監査ログの記録項目のうち、質問を識別する項目は何ですか。ログに残さない情報も教えてください。",
+      "draft_mocked": false,
+      "result": {
+        "query_id": "64514f567c39",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "question": "監査ログの記録項目のうち、質問を識別する項目は何ですか。ログに残さない情報も教えてください。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 95.31,
+        "generation_ms": 8549.19,
+        "total_ms": 8644.54
+      },
+      "first_raw": "{\"evidence\": [\"監査ログ項目：request_id、user_id、groups、query_digest、retrieved_doc_ids、decision、timestamp。\"], \"answer\": \"監査ログの記録項目のうち、質問を識別する項目はrequest_id、user_id、groups、query_digest、retrieved_doc_ids、decision、timestampです。ログに残さない情報は文書本文や認証トークンです。\", \"citations\": [\"SC-009-c0003\"], \"abstained\": false}",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}",
+      "review_source_ids": [
+        "SC-009-c0003"
+      ],
+      "passed": false
+    }
+  ],
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/rag/generator.py": "6106cfb75490a4e5e1915ca823323a91777947993a211ba09c6cadc1a34a92d9",
+    "poc/main.py": "82e3394160d9216d1db0a7598fbcc3ab797fd34620e5e9a61d950d82729c95b8",
+    "poc/evaluation/run_eval.py": "b1e10bff65074b62e0f80a60989016611a64b2d6345155966c7c8cf045aa1657",
+    "data/metadata.jsonl": "058dfb37d2fb048ce067d1c657868dfe4216083cc6839fd3dd1fca864b060663"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "run_id": "b158401dc82d472b868aeaa0d4ed5ba8",
+  "scope": "D03とB04の代替OS観測手段を事前確認。fs_usageは自プロセスのみ、nettopはollamaのみ。出力内容は保存しない。",
+  "checks": {
+    "dtrace": {
+      "exit_code": 1,
+      "permission_error": true,
+      "produced_lines": 0
+    },
+    "fs_usage": {
+      "exit_code": 1,
+      "permission_error": true,
+      "produced_lines": 0
+    },
+    "nettop": {
+      "exit_code": 70,
+      "permission_error": false,
+      "produced_lines": 0
+    },
+    "bpf": {
+      "readable_devices": 0
+    }
+  },
+  "limits": "仮にnettopで瞬間値を取れても、所定の区間全体で短時間の接続と子プロセスを捕捉した証拠は得ていない。"
+}

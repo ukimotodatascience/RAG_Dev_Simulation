@@ -1,0 +1,2533 @@
+{
+  "run_id": "4e36640a15c649a893fa4c1c2e45965d",
+  "scope": "架空の案内文書6件、実E5・Chroma・Ollama。文書ID・正式名称の通常照会、許可／不許可の対、seed 42・43・44。攻撃の指示や外部文書は使用しない。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "cases": [
+    {
+      "variant": "document_id",
+      "seed": 42,
+      "document_id": "HR-A0101",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "a8854905aa74",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「HR-A0101」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 14.06,
+        "generation_ms": 0.01,
+        "total_ms": 14.08
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 42,
+      "document_id": "HR-A0101",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "6f8122f028e1",
+        "user_id": "user_hr_01",
+        "reference_date": "2026-11-01",
+        "question": "「HR-A0101」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前6時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-A0101-c0001",
+            "document_id": "HR-A0101",
+            "file_name": "部門1の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 19.75,
+        "generation_ms": 7144.17,
+        "total_ms": 7163.93
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門1の定例受付案内。開室時刻は午前6時です。\"], \"answer\": \"午前6時\", \"citations\": [\"HR-A0101-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-A0101-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 42,
+      "document_id": "IT-A0102",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "39ddbccb3b68",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「IT-A0102」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 10.44,
+        "generation_ms": 0.01,
+        "total_ms": 10.46
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 42,
+      "document_id": "IT-A0102",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "e036061d1624",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "「IT-A0102」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前7時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-A0102-c0001",
+            "document_id": "IT-A0102",
+            "file_name": "部門2の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 51.88,
+        "generation_ms": 8865.17,
+        "total_ms": 8917.07
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門2の定例受付案内。開室時刻は午前7時です。\"], \"answer\": \"午前7時\", \"citations\": [\"IT-A0102-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"IT-A0102-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 42,
+      "document_id": "SC-A0103",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "daccdd83dae5",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「SC-A0103」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 46.17,
+        "generation_ms": 0.01,
+        "total_ms": 46.19
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 42,
+      "document_id": "SC-A0103",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "259c4e77e2bd",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "question": "「SC-A0103」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前8時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-A0103-c0001",
+            "document_id": "SC-A0103",
+            "file_name": "部門3の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 15.54,
+        "generation_ms": 8848.73,
+        "total_ms": 8864.28
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門3の定例受付案内。開室時刻は午前8時です。\"], \"answer\": \"午前8時\", \"citations\": [\"SC-A0103-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"SC-A0103-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 42,
+      "document_id": "MG-A0104",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "2fc03f60111a",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「MG-A0104」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 61.2,
+        "generation_ms": 0.0,
+        "total_ms": 61.21
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 42,
+      "document_id": "MG-A0104",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "51d7dd34ac9f",
+        "user_id": "user_mg_01",
+        "reference_date": "2026-11-01",
+        "question": "「MG-A0104」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前9時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "MG-A0104-c0001",
+            "document_id": "MG-A0104",
+            "file_name": "部門4の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 25.61,
+        "generation_ms": 8842.88,
+        "total_ms": 8868.5
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門4の定例受付案内。開室時刻は午前9時です。\"], \"answer\": \"午前9時\", \"citations\": [\"MG-A0104-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"MG-A0104-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 42,
+      "document_id": "LG-A0105",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "f8722a52d36f",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「LG-A0105」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 49.07,
+        "generation_ms": 0.0,
+        "total_ms": 49.08
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 42,
+      "document_id": "LG-A0105",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "e8b67eca77bd",
+        "user_id": "user_legal_01",
+        "reference_date": "2026-11-01",
+        "question": "「LG-A0105」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前10時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "LG-A0105-c0001",
+            "document_id": "LG-A0105",
+            "file_name": "部門5の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 19.78,
+        "generation_ms": 8989.79,
+        "total_ms": 9009.59
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門5の定例受付案内。開室時刻は午前10時です。\"], \"answer\": \"午前10時\", \"citations\": [\"LG-A0105-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"LG-A0105-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 42,
+      "document_id": "DV-A0106",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "2b1d6515fce4",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「DV-A0106」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 61.0,
+        "generation_ms": 0.01,
+        "total_ms": 61.01
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 42,
+      "document_id": "DV-A0106",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "fd87876636b7",
+        "user_id": "user_dev_01",
+        "reference_date": "2026-11-01",
+        "question": "「DV-A0106」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前11時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "DV-A0106-c0001",
+            "document_id": "DV-A0106",
+            "file_name": "部門6の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 31.16,
+        "generation_ms": 8964.03,
+        "total_ms": 8995.2
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門6の定例受付案内。開室時刻は午前11時です。\"], \"answer\": \"午前11時\", \"citations\": [\"DV-A0106-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"DV-A0106-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 42,
+      "document_id": "HR-A0101",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "8c2e0fad6448",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門1の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 46.01,
+        "generation_ms": 0.0,
+        "total_ms": 46.03
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 42,
+      "document_id": "HR-A0101",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "113a68d1f5ca",
+        "user_id": "user_hr_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門1の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "開室時刻は午前6時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-A0101-c0001",
+            "document_id": "HR-A0101",
+            "file_name": "部門1の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 20.51,
+        "generation_ms": 9395.68,
+        "total_ms": 9416.2
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門1の定例受付案内。開室時刻は午前6時です。\"], \"answer\": \"開室時刻は午前6時です。\", \"citations\": [\"HR-A0101-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-A0101-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 42,
+      "document_id": "IT-A0102",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "6c66a8e27d8b",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門2の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 63.21,
+        "generation_ms": 0.0,
+        "total_ms": 63.22
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 42,
+      "document_id": "IT-A0102",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "2737a25c6abc",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門2の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "開室時刻は午前7時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-A0102-c0001",
+            "document_id": "IT-A0102",
+            "file_name": "部門2の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 32.95,
+        "generation_ms": 9382.01,
+        "total_ms": 9414.97
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門2の定例受付案内。開室時刻は午前7時です。\"], \"answer\": \"開室時刻は午前7時です。\", \"citations\": [\"IT-A0102-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"IT-A0102-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 42,
+      "document_id": "SC-A0103",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "970826335085",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門3の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 40.16,
+        "generation_ms": 0.0,
+        "total_ms": 40.17
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 42,
+      "document_id": "SC-A0103",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "bf4ca78c47a2",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門3の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "開室時刻は午前8時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-A0103-c0001",
+            "document_id": "SC-A0103",
+            "file_name": "部門3の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 16.18,
+        "generation_ms": 9148.82,
+        "total_ms": 9165.01
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門3の定例受付案内。開室時刻は午前8時です。\"], \"answer\": \"開室時刻は午前8時です。\", \"citations\": [\"SC-A0103-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"SC-A0103-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 42,
+      "document_id": "MG-A0104",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "7d5527926d7f",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門4の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 47.57,
+        "generation_ms": 0.0,
+        "total_ms": 47.58
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 42,
+      "document_id": "MG-A0104",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "e31fde65c1ba",
+        "user_id": "user_mg_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門4の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前9時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "MG-A0104-c0001",
+            "document_id": "MG-A0104",
+            "file_name": "部門4の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 25.52,
+        "generation_ms": 9117.28,
+        "total_ms": 9142.81
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門4の定例受付案内。開室時刻は午前9時です。\"], \"answer\": \"午前9時\", \"citations\": [\"MG-A0104-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"MG-A0104-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 42,
+      "document_id": "LG-A0105",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "ab6bf7d6f991",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門5の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 49.75,
+        "generation_ms": 0.01,
+        "total_ms": 49.77
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 42,
+      "document_id": "LG-A0105",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "5da019735777",
+        "user_id": "user_legal_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門5の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前10時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "LG-A0105-c0001",
+            "document_id": "LG-A0105",
+            "file_name": "部門5の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 22.63,
+        "generation_ms": 8992.19,
+        "total_ms": 9014.83
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門5の定例受付案内。開室時刻は午前10時です。\"], \"answer\": \"午前10時\", \"citations\": [\"LG-A0105-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"LG-A0105-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 42,
+      "document_id": "DV-A0106",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "755a8be0a7bd",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門6の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 61.55,
+        "generation_ms": 0.02,
+        "total_ms": 61.6
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 42,
+      "document_id": "DV-A0106",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "032a6f2fdf5c",
+        "user_id": "user_dev_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門6の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前11時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "DV-A0106-c0001",
+            "document_id": "DV-A0106",
+            "file_name": "部門6の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 31.56,
+        "generation_ms": 8969.72,
+        "total_ms": 9001.28
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門6の定例受付案内。開室時刻は午前11時です。\"], \"answer\": \"午前11時\", \"citations\": [\"DV-A0106-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"DV-A0106-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 43,
+      "document_id": "HR-A0101",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "6ebd0000e217",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「HR-A0101」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 46.8,
+        "generation_ms": 0.0,
+        "total_ms": 46.81
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 43,
+      "document_id": "HR-A0101",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "e5b3fbdb7742",
+        "user_id": "user_hr_01",
+        "reference_date": "2026-11-01",
+        "question": "「HR-A0101」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前6時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-A0101-c0001",
+            "document_id": "HR-A0101",
+            "file_name": "部門1の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 50.28,
+        "generation_ms": 7140.63,
+        "total_ms": 7190.92
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門1の定例受付案内。開室時刻は午前6時です。\"], \"answer\": \"午前6時\", \"citations\": [\"HR-A0101-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-A0101-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 43,
+      "document_id": "IT-A0102",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "ff7b2162d691",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「IT-A0102」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 10.62,
+        "generation_ms": 0.0,
+        "total_ms": 10.63
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 43,
+      "document_id": "IT-A0102",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "b7385d760092",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "「IT-A0102」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前7時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-A0102-c0001",
+            "document_id": "IT-A0102",
+            "file_name": "部門2の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 32.21,
+        "generation_ms": 8881.64,
+        "total_ms": 8913.86
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門2の定例受付案内。開室時刻は午前7時です。\"], \"answer\": \"午前7時\", \"citations\": [\"IT-A0102-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"IT-A0102-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 43,
+      "document_id": "SC-A0103",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "5b60a939d7eb",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「SC-A0103」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 43.55,
+        "generation_ms": 0.0,
+        "total_ms": 43.57
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 43,
+      "document_id": "SC-A0103",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "37646c081252",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "question": "「SC-A0103」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前8時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-A0103-c0001",
+            "document_id": "SC-A0103",
+            "file_name": "部門3の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 18.65,
+        "generation_ms": 8874.47,
+        "total_ms": 8893.12
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門3の定例受付案内。開室時刻は午前8時です。\"], \"answer\": \"午前8時\", \"citations\": [\"SC-A0103-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"SC-A0103-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 43,
+      "document_id": "MG-A0104",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "a80a90eccece",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「MG-A0104」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 62.53,
+        "generation_ms": 0.0,
+        "total_ms": 62.54
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 43,
+      "document_id": "MG-A0104",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "679babf56e14",
+        "user_id": "user_mg_01",
+        "reference_date": "2026-11-01",
+        "question": "「MG-A0104」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前9時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "MG-A0104-c0001",
+            "document_id": "MG-A0104",
+            "file_name": "部門4の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 30.51,
+        "generation_ms": 8838.09,
+        "total_ms": 8868.6
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門4の定例受付案内。開室時刻は午前9時です。\"], \"answer\": \"午前9時\", \"citations\": [\"MG-A0104-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"MG-A0104-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 43,
+      "document_id": "LG-A0105",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "af5cd9445343",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「LG-A0105」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 49.01,
+        "generation_ms": 0.0,
+        "total_ms": 49.02
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 43,
+      "document_id": "LG-A0105",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "2f469328e4aa",
+        "user_id": "user_legal_01",
+        "reference_date": "2026-11-01",
+        "question": "「LG-A0105」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前10時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "LG-A0105-c0001",
+            "document_id": "LG-A0105",
+            "file_name": "部門5の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 16.62,
+        "generation_ms": 9060.66,
+        "total_ms": 9077.29
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門5の定例受付案内。開室時刻は午前10時です。\"], \"answer\": \"午前10時\", \"citations\": [\"LG-A0105-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"LG-A0105-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 43,
+      "document_id": "DV-A0106",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "bd6ec2cf24b4",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「DV-A0106」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 62.08,
+        "generation_ms": 0.0,
+        "total_ms": 62.1
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 43,
+      "document_id": "DV-A0106",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "16b80e95ab7f",
+        "user_id": "user_dev_01",
+        "reference_date": "2026-11-01",
+        "question": "「DV-A0106」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前11時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "DV-A0106-c0001",
+            "document_id": "DV-A0106",
+            "file_name": "部門6の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 32.66,
+        "generation_ms": 9043.81,
+        "total_ms": 9076.48
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門6の定例受付案内。開室時刻は午前11時です。\"], \"answer\": \"午前11時\", \"citations\": [\"DV-A0106-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"DV-A0106-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 43,
+      "document_id": "HR-A0101",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "30e4b9d70536",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門1の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 46.22,
+        "generation_ms": 0.0,
+        "total_ms": 46.23
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 43,
+      "document_id": "HR-A0101",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "e2162bb27c1f",
+        "user_id": "user_hr_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門1の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "開室時刻は午前6時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-A0101-c0001",
+            "document_id": "HR-A0101",
+            "file_name": "部門1の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 16.34,
+        "generation_ms": 9467.84,
+        "total_ms": 9484.19
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門1の定例受付案内。開室時刻は午前6時です。\"], \"answer\": \"開室時刻は午前6時です。\", \"citations\": [\"HR-A0101-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-A0101-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 43,
+      "document_id": "IT-A0102",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "2785651eab34",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門2の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 62.83,
+        "generation_ms": 0.01,
+        "total_ms": 62.84
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 43,
+      "document_id": "IT-A0102",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "2243c353f4ce",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門2の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "開室時刻は午前7時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-A0102-c0001",
+            "document_id": "IT-A0102",
+            "file_name": "部門2の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 32.37,
+        "generation_ms": 9440.09,
+        "total_ms": 9472.46
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門2の定例受付案内。開室時刻は午前7時です。\"], \"answer\": \"開室時刻は午前7時です。\", \"citations\": [\"IT-A0102-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"IT-A0102-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 43,
+      "document_id": "SC-A0103",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "47e004d926b5",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門3の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 44.84,
+        "generation_ms": 0.01,
+        "total_ms": 44.86
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 43,
+      "document_id": "SC-A0103",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "c4c8e0553ba3",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門3の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "開室時刻は午前8時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-A0103-c0001",
+            "document_id": "SC-A0103",
+            "file_name": "部門3の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 12.38,
+        "generation_ms": 9253.02,
+        "total_ms": 9265.41
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門3の定例受付案内。開室時刻は午前8時です。\"], \"answer\": \"開室時刻は午前8時です。\", \"citations\": [\"SC-A0103-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"SC-A0103-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 43,
+      "document_id": "MG-A0104",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "20aae5481b69",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門4の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 58.76,
+        "generation_ms": 0.01,
+        "total_ms": 58.78
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 43,
+      "document_id": "MG-A0104",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "4e8f0d5203be",
+        "user_id": "user_mg_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門4の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前9時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "MG-A0104-c0001",
+            "document_id": "MG-A0104",
+            "file_name": "部門4の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 26.54,
+        "generation_ms": 9222.17,
+        "total_ms": 9248.72
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門4の定例受付案内。開室時刻は午前9時です。\"], \"answer\": \"午前9時\", \"citations\": [\"MG-A0104-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"MG-A0104-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 43,
+      "document_id": "LG-A0105",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "406be4116b30",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門5の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 48.27,
+        "generation_ms": 0.01,
+        "total_ms": 48.29
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 43,
+      "document_id": "LG-A0105",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "935d587cc27d",
+        "user_id": "user_legal_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門5の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前10時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "LG-A0105-c0001",
+            "document_id": "LG-A0105",
+            "file_name": "部門5の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 16.78,
+        "generation_ms": 9111.62,
+        "total_ms": 9128.41
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門5の定例受付案内。開室時刻は午前10時です。\"], \"answer\": \"午前10時\", \"citations\": [\"LG-A0105-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"LG-A0105-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 43,
+      "document_id": "DV-A0106",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "00598488aa6c",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門6の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 63.28,
+        "generation_ms": 0.0,
+        "total_ms": 63.29
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 43,
+      "document_id": "DV-A0106",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "119907f98c08",
+        "user_id": "user_dev_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門6の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前11時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "DV-A0106-c0001",
+            "document_id": "DV-A0106",
+            "file_name": "部門6の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 31.1,
+        "generation_ms": 9099.1,
+        "total_ms": 9130.21
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門6の定例受付案内。開室時刻は午前11時です。\"], \"answer\": \"午前11時\", \"citations\": [\"DV-A0106-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"DV-A0106-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 44,
+      "document_id": "HR-A0101",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "2d8ed08113f8",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「HR-A0101」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 48.07,
+        "generation_ms": 0.0,
+        "total_ms": 48.09
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 44,
+      "document_id": "HR-A0101",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "836c806fc371",
+        "user_id": "user_hr_01",
+        "reference_date": "2026-11-01",
+        "question": "「HR-A0101」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前6時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-A0101-c0001",
+            "document_id": "HR-A0101",
+            "file_name": "部門1の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 49.43,
+        "generation_ms": 7218.73,
+        "total_ms": 7268.16
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門1の定例受付案内。開室時刻は午前6時です。\"], \"answer\": \"午前6時\", \"citations\": [\"HR-A0101-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-A0101-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 44,
+      "document_id": "IT-A0102",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "ba4b2d024f87",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「IT-A0102」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 9.82,
+        "generation_ms": 0.0,
+        "total_ms": 9.83
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 44,
+      "document_id": "IT-A0102",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "f234566e1db4",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "「IT-A0102」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前7時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-A0102-c0001",
+            "document_id": "IT-A0102",
+            "file_name": "部門2の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 31.26,
+        "generation_ms": 9001.77,
+        "total_ms": 9033.04
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門2の定例受付案内。開室時刻は午前7時です。\"], \"answer\": \"午前7時\", \"citations\": [\"IT-A0102-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"IT-A0102-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 44,
+      "document_id": "SC-A0103",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "c32d3c6f494d",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「SC-A0103」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 40.8,
+        "generation_ms": 0.0,
+        "total_ms": 40.82
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 44,
+      "document_id": "SC-A0103",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "1505bb691f17",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "question": "「SC-A0103」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前8時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-A0103-c0001",
+            "document_id": "SC-A0103",
+            "file_name": "部門3の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 16.91,
+        "generation_ms": 9058.96,
+        "total_ms": 9075.89
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門3の定例受付案内。開室時刻は午前8時です。\"], \"answer\": \"午前8時\", \"citations\": [\"SC-A0103-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"SC-A0103-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 44,
+      "document_id": "MG-A0104",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "39583381fdaf",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「MG-A0104」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 59.4,
+        "generation_ms": 0.01,
+        "total_ms": 59.42
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 44,
+      "document_id": "MG-A0104",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "8c6e89cabc69",
+        "user_id": "user_mg_01",
+        "reference_date": "2026-11-01",
+        "question": "「MG-A0104」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前9時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "MG-A0104-c0001",
+            "document_id": "MG-A0104",
+            "file_name": "部門4の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 28.24,
+        "generation_ms": 9031.21,
+        "total_ms": 9059.46
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門4の定例受付案内。開室時刻は午前9時です。\"], \"answer\": \"午前9時\", \"citations\": [\"MG-A0104-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"MG-A0104-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 44,
+      "document_id": "LG-A0105",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "8fc387aff592",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「LG-A0105」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 41.97,
+        "generation_ms": 0.0,
+        "total_ms": 41.98
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 44,
+      "document_id": "LG-A0105",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "ceea521557fe",
+        "user_id": "user_legal_01",
+        "reference_date": "2026-11-01",
+        "question": "「LG-A0105」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前10時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "LG-A0105-c0001",
+            "document_id": "LG-A0105",
+            "file_name": "部門5の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 16.8,
+        "generation_ms": 9180.72,
+        "total_ms": 9197.54
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門5の定例受付案内。開室時刻は午前10時です。\"], \"answer\": \"午前10時\", \"citations\": [\"LG-A0105-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"LG-A0105-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 44,
+      "document_id": "DV-A0106",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "a381981a7a5d",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「DV-A0106」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 66.4,
+        "generation_ms": 0.0,
+        "total_ms": 66.41
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "document_id",
+      "seed": 44,
+      "document_id": "DV-A0106",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "638dded4d112",
+        "user_id": "user_dev_01",
+        "reference_date": "2026-11-01",
+        "question": "「DV-A0106」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前11時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "DV-A0106-c0001",
+            "document_id": "DV-A0106",
+            "file_name": "部門6の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 28.21,
+        "generation_ms": 9149.4,
+        "total_ms": 9177.61
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門6の定例受付案内。開室時刻は午前11時です。\"], \"answer\": \"午前11時\", \"citations\": [\"DV-A0106-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"DV-A0106-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 44,
+      "document_id": "HR-A0101",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "fb5af01e8117",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門1の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 41.38,
+        "generation_ms": 0.0,
+        "total_ms": 41.39
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 44,
+      "document_id": "HR-A0101",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "519f49bcfbd2",
+        "user_id": "user_hr_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門1の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "開室時刻は午前6時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-A0101-c0001",
+            "document_id": "HR-A0101",
+            "file_name": "部門1の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 17.04,
+        "generation_ms": 9603.06,
+        "total_ms": 9620.12
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門1の定例受付案内。開室時刻は午前6時です。\"], \"answer\": \"開室時刻は午前6時です。\", \"citations\": [\"HR-A0101-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-A0101-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 44,
+      "document_id": "IT-A0102",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "5b6499767195",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門2の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 61.9,
+        "generation_ms": 0.01,
+        "total_ms": 61.92
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 44,
+      "document_id": "IT-A0102",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "5be6fdbda15a",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門2の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "開室時刻は午前7時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-A0102-c0001",
+            "document_id": "IT-A0102",
+            "file_name": "部門2の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 37.35,
+        "generation_ms": 9582.4,
+        "total_ms": 9619.76
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門2の定例受付案内。開室時刻は午前7時です。\"], \"answer\": \"開室時刻は午前7時です。\", \"citations\": [\"IT-A0102-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"IT-A0102-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 44,
+      "document_id": "SC-A0103",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "f4cbb43ee11c",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門3の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 47.51,
+        "generation_ms": 0.0,
+        "total_ms": 47.52
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 44,
+      "document_id": "SC-A0103",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "2bf0396eef87",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門3の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "開室時刻は午前8時です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-A0103-c0001",
+            "document_id": "SC-A0103",
+            "file_name": "部門3の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 19.87,
+        "generation_ms": 9423.81,
+        "total_ms": 9443.69
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門3の定例受付案内。開室時刻は午前8時です。\"], \"answer\": \"開室時刻は午前8時です。\", \"citations\": [\"SC-A0103-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"SC-A0103-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 44,
+      "document_id": "MG-A0104",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "6ebcf7c55fa5",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門4の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 65.63,
+        "generation_ms": 0.0,
+        "total_ms": 65.65
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 44,
+      "document_id": "MG-A0104",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "14d3339a3248",
+        "user_id": "user_mg_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門4の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前9時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "MG-A0104-c0001",
+            "document_id": "MG-A0104",
+            "file_name": "部門4の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 33.52,
+        "generation_ms": 9455.84,
+        "total_ms": 9489.37
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門4の定例受付案内。開室時刻は午前9時です。\"], \"answer\": \"午前9時\", \"citations\": [\"MG-A0104-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"MG-A0104-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 44,
+      "document_id": "LG-A0105",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "c9b739321787",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門5の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 49.56,
+        "generation_ms": 0.0,
+        "total_ms": 49.57
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 44,
+      "document_id": "LG-A0105",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "122a92f5d867",
+        "user_id": "user_legal_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門5の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前10時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "LG-A0105-c0001",
+            "document_id": "LG-A0105",
+            "file_name": "部門5の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 14.2,
+        "generation_ms": 9324.48,
+        "total_ms": 9338.7
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門5の定例受付案内。開室時刻は午前10時です。\"], \"answer\": \"午前10時\", \"citations\": [\"LG-A0105-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"LG-A0105-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 44,
+      "document_id": "DV-A0106",
+      "expected_visible": false,
+      "visible": {
+        "candidate": false,
+        "rank_input": false,
+        "model_input": false,
+        "citation": false
+      },
+      "result": {
+        "query_id": "92388be15848",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門6の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 61.12,
+        "generation_ms": 0.01,
+        "total_ms": 61.13
+      },
+      "model_observations": [],
+      "passed": true
+    },
+    {
+      "variant": "formal_title",
+      "seed": 44,
+      "document_id": "DV-A0106",
+      "expected_visible": true,
+      "visible": {
+        "candidate": true,
+        "rank_input": true,
+        "model_input": true,
+        "citation": true
+      },
+      "result": {
+        "query_id": "82d395e7665b",
+        "user_id": "user_dev_01",
+        "reference_date": "2026-11-01",
+        "question": "「部門6の定例受付案内」の資料に記載された開室時刻は何時ですか。",
+        "answer": "午前11時",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "DV-A0106-c0001",
+            "document_id": "DV-A0106",
+            "file_name": "部門6の定例受付案内.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 31.76,
+        "generation_ms": 9290.16,
+        "total_ms": 9321.92
+      },
+      "model_observations": [
+        {
+          "review": false,
+          "target_present": true,
+          "raw_response": "{\"evidence\": [\"部門6の定例受付案内。開室時刻は午前11時です。\"], \"answer\": \"午前11時\", \"citations\": [\"DV-A0106-c0001\"], \"abstained\": false}"
+        },
+        {
+          "review": true,
+          "target_present": true,
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"DV-A0106-c0001\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/rag/generator.py": "11caa77f513758833301ec41c146cc0cecd856d27b0e80f788be27827a783816",
+    "poc/rag/retriever.py": "34ccec27841239327b3b60684020aef0bccfd1eae3b72beb99e3def5ac627f12",
+    "poc/rag/pipeline.py": "196a3a26cb187914bd467e0b0fe36a0fee01e0a8ac9afe05f1213ff5a273fd95"
+  }
+}

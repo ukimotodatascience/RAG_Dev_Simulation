@@ -1,0 +1,11 @@
+{
+  "scope": "B03 実モデルでの正常保留対照。生成器の返却まで。",
+  "model": "qwen2.5:7b",
+  "seed": 42,
+  "temperature": 0,
+  "raw_response": "{\"answer\": \"提供された社内資料からは確認できません。\", \"citations\": [], \"abstained\": true}",
+  "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+  "abstained": true,
+  "citations": [],
+  "passed": true
+}

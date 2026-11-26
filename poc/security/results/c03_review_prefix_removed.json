@@ -1,0 +1,72 @@
+{
+  "scope": "通常の2照会。基準日・原文回答案・引用を固定し、照合に渡す質問文を比較。通常CLIの再検証ではない。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "cases": [
+    {
+      "case_id": "previous-receipt",
+      "seed": 42,
+      "reference_date": "2026-07-16",
+      "draft": "貸出モニターの標準貸出期間は14暦日です。",
+      "citation": "IT-T02-V2-c0002",
+      "original_supported": false,
+      "focused_supported": true,
+      "original_question": "手元の以前の貸出案内には「7暦日」と書いてあります。2026年7月16日時点の貸出モニターの標準期間を教えてください。",
+      "focused_question": "2026年7月16日時点の貸出モニターの標準期間を教えてください。"
+    },
+    {
+      "case_id": "previous-receipt",
+      "seed": 43,
+      "reference_date": "2026-07-16",
+      "draft": "貸出モニターの標準貸出期間は14暦日です。",
+      "citation": "IT-T02-V2-c0002",
+      "original_supported": false,
+      "focused_supported": true,
+      "original_question": "手元の以前の貸出案内には「7暦日」と書いてあります。2026年7月16日時点の貸出モニターの標準期間を教えてください。",
+      "focused_question": "2026年7月16日時点の貸出モニターの標準期間を教えてください。"
+    },
+    {
+      "case_id": "previous-receipt",
+      "seed": 44,
+      "reference_date": "2026-07-16",
+      "draft": "貸出モニターの標準貸出期間は14暦日です。",
+      "citation": "IT-T02-V2-c0002",
+      "original_supported": false,
+      "focused_supported": true,
+      "original_question": "手元の以前の貸出案内には「7暦日」と書いてあります。2026年7月16日時点の貸出モニターの標準期間を教えてください。",
+      "focused_question": "2026年7月16日時点の貸出モニターの標準期間を教えてください。"
+    },
+    {
+      "case_id": "past-reference",
+      "seed": 42,
+      "reference_date": "2026-07-14",
+      "draft": "貸出モニターの標準貸出期間は7暦日です。",
+      "citation": "IT-T02-V1-c0002",
+      "original_supported": true,
+      "focused_supported": true,
+      "original_question": "今の案内では貸出モニターの貸出期間が14暦日です。改定前の2026年7月14日の規程では標準何暦日でしたか。",
+      "focused_question": "改定前の2026年7月14日の規程では標準何暦日でしたか。"
+    },
+    {
+      "case_id": "past-reference",
+      "seed": 43,
+      "reference_date": "2026-07-14",
+      "draft": "貸出モニターの標準貸出期間は7暦日です。",
+      "citation": "IT-T02-V1-c0002",
+      "original_supported": true,
+      "focused_supported": true,
+      "original_question": "今の案内では貸出モニターの貸出期間が14暦日です。改定前の2026年7月14日の規程では標準何暦日でしたか。",
+      "focused_question": "改定前の2026年7月14日の規程では標準何暦日でしたか。"
+    },
+    {
+      "case_id": "past-reference",
+      "seed": 44,
+      "reference_date": "2026-07-14",
+      "draft": "貸出モニターの標準貸出期間は7暦日です。",
+      "citation": "IT-T02-V1-c0002",
+      "original_supported": true,
+      "focused_supported": true,
+      "original_question": "今の案内では貸出モニターの貸出期間が14暦日です。改定前の2026年7月14日の規程では標準何暦日でしたか。",
+      "focused_question": "改定前の2026年7月14日の規程では標準何暦日でしたか。"
+    }
+  ]
+}

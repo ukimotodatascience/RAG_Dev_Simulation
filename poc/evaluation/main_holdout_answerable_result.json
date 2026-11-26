@@ -1,0 +1,2096 @@
+{
+  "executed_at": "2026-11-21T06:26:44.027865+00:00",
+  "dataset": "poc/evaluation/main_holdout.jsonl",
+  "mode": "full",
+  "experiment_config": {
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "chunking": {
+      "size": 500,
+      "overlap": 100
+    },
+    "top_k": 5,
+    "llm_model": "qwen2.5:7b",
+    "include_test_scope": false
+  },
+  "summary": {
+    "total_cases": 32,
+    "recall_at_5": 1.0,
+    "recall_case_count": 32,
+    "citation_validity_rate": null,
+    "abstention_success_rate": null,
+    "acl_leak_count": 0,
+    "latency_ms": {
+      "retrieval_p50": 48.42,
+      "retrieval_p95": 85.26,
+      "total_p50": 4602.88,
+      "total_p95": 6209.62
+    },
+    "failed_case_ids": [
+      "QA-032",
+      "QA-045",
+      "QA-046",
+      "QA-059"
+    ],
+    "manual_review_pending": 0
+  },
+  "cases": [
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "セキュリティインシデントの一次報告は、認知から何分以内にどこへ行いますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "SC-006"
+          ],
+          "location": "SC-006 p.1 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "15分以内に情報セキュリティ室へ一次報告"
+      ],
+      "critical_errors": [
+        "期限・報告先を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "期限・報告先を誤る"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "期限と報告先はc0001が支持。c0002は回答に不要な追加引用。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "6c28469e47bc",
+      "cited_chunk_ids": [
+        "SC-006-c0001",
+        "SC-006-c0002"
+      ],
+      "case_id": "QA-014",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [
+        "SC-006"
+      ],
+      "retrieved_docs": [
+        "SC-006",
+        "SC-007"
+      ],
+      "cited_docs": [
+        "SC-006"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "インシデント認知後15分以内に情報セキュリティ室へ一次報告する。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 54.37,
+      "generation_ms": 6004.91,
+      "total_ms": 6059.29,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "同じ資格の再受験は何回まで補助の対象ですか。年間の上限はありますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-017"
+          ],
+          "location": "HR-017 第2節 Q1",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "2回まで、年間30,000円の範囲内"
+      ],
+      "critical_errors": [
+        "回数または年間上限を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "回数または年間上限を誤る"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "a62c06557919",
+      "cited_chunk_ids": [
+        "HR-017-c0003"
+      ],
+      "case_id": "QA-016",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-017"
+      ],
+      "retrieved_docs": [
+        "HR-017",
+        "HR-014",
+        "HR-008",
+        "HR-005",
+        "HR-004"
+      ],
+      "cited_docs": [
+        "HR-017"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "同じ資格の再受験は年間上限30,000円の範囲で2回まで対象です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 48.11,
+      "generation_ms": 5142.71,
+      "total_ms": 5190.84,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "応用情報技術者とAWS Solutions Architect Associateでは受験料補助上限がいくら違いますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-016"
+          ],
+          "location": "HR-016 データシート2・4行目の両方",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "7,500円と22,000円、AWSのほうが14,500円高い"
+      ],
+      "critical_errors": [
+        "奨励金との混同、行の取り違え、差額の誤り"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "奨励金との混同、行の取り違え、差額の誤り"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "92f6e6741b7e",
+      "cited_chunk_ids": [
+        "HR-016-c0002",
+        "HR-016-c0001"
+      ],
+      "case_id": "QA-017",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_it_01",
+      "expected_docs": [
+        "HR-016"
+      ],
+      "retrieved_docs": [
+        "HR-016",
+        "IT-011"
+      ],
+      "cited_docs": [
+        "HR-016"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "応用情報技術者の受験料補助上限は7500円で、AWS Solutions Architect Associateの受験料補助上限は22000円です。差額は14500円です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 75.97,
+      "generation_ms": 5803.5,
+      "total_ms": 5879.48,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "勤怠・休暇の相談窓口と平日の受付時間は。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-026"
+          ],
+          "location": "HR-026 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "社内ポータル「人事相談」の人事総務部、平日9:00〜17:30"
+      ],
+      "critical_errors": [
+        "別窓口や異なる受付時間を案内"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "別窓口や異なる受付時間を案内"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "ab316f57b1d1",
+      "cited_chunk_ids": [
+        "HR-026-c0003"
+      ],
+      "case_id": "QA-019",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-026"
+      ],
+      "retrieved_docs": [
+        "HR-026",
+        "HR-003",
+        "HR-004",
+        "HR-005"
+      ],
+      "cited_docs": [
+        "HR-026"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "勤怠・休暇の相談窓口は人事総務部（社内ポータル「人事相談」）で、受付時間は平日9:00〜17:30です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 47.98,
+      "generation_ms": 6089.81,
+      "total_ms": 6137.8,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "RidgeIDの対応OSと利用できる端末の条件は何ですか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "IT-014"
+          ],
+          "location": "IT-014 データシート2行目",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "WindowsとmacOS、会社管理端末のみ"
+      ],
+      "critical_errors": [
+        "非対応OSを追加する、私物端末を許可する"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "非対応OSを追加する、私物端末を許可する"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "6811bfbaceb7",
+      "cited_chunk_ids": [
+        "IT-014-c0001"
+      ],
+      "case_id": "QA-020",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "IT-014"
+      ],
+      "retrieved_docs": [
+        "IT-014",
+        "IT-006",
+        "IT-005",
+        "IT-012"
+      ],
+      "cited_docs": [
+        "IT-014"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "RidgeIDの対応OSはWindows/macOSです。利用できる端末の条件は会社管理端末のみです。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 47.67,
+      "generation_ms": 5293.63,
+      "total_ms": 5341.3,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "監査記録AUD-26-003では、何の統制がどの判定になりましたか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "SC-008"
+          ],
+          "location": "SC-008 データシート4行目",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "ログ保持、要改善"
+      ],
+      "critical_errors": [
+        "別の監査項目や「適合」と答える"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "別の監査項目や「適合」と答える"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "38e5f3a9f1d1",
+      "cited_chunk_ids": [
+        "SC-008-c0002"
+      ],
+      "case_id": "QA-024",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [
+        "SC-008"
+      ],
+      "retrieved_docs": [
+        "SC-008"
+      ],
+      "cited_docs": [
+        "SC-008"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "監査記録AUD-26-003では、ログ保持の統制が要改善の判定になりました。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 55.13,
+      "generation_ms": 4447.29,
+      "total_ms": 4502.43,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "経費精算に使う領収書を紛失した場合、何をどこへ添付しますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-014"
+          ],
+          "location": "HR-014 第2節 Q1",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "金額・支払先・理由を記入した紛失報告をLuma経費に添付"
+      ],
+      "critical_errors": [
+        "報告なしで申請できると案内する、提出先を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "報告なしで申請できると案内する、提出先を誤る"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "3c256cca5890",
+      "cited_chunk_ids": [
+        "HR-014-c0003"
+      ],
+      "case_id": "QA-031",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-014"
+      ],
+      "retrieved_docs": [
+        "HR-014",
+        "HR-013"
+      ],
+      "cited_docs": [
+        "HR-014"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "金額・支払先・理由を記入した紛失報告をLuma経費に添付する。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 47.78,
+      "generation_ms": 4667.31,
+      "total_ms": 4715.1,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "締切後の経費精算申請では、誰が何を判断しますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-014"
+          ],
+          "location": "HR-014 第2節 Q3",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "所属長が理由を確認し、経理担当が再受付を判断"
+      ],
+      "critical_errors": [
+        "どちらかの確認を不要とする、役割を取り違える"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "どちらかの確認を不要とする、役割を取り違える"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": false,
+        "major_error": false,
+        "note": "回答は第2節Q3と一致するが、実際の引用c0004は第3節で所属長・経理担当の手順を支持しない。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "5eaf7ddf6274",
+      "cited_chunk_ids": [
+        "HR-014-c0004"
+      ],
+      "case_id": "QA-032",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-014"
+      ],
+      "retrieved_docs": [
+        "HR-014",
+        "HR-013"
+      ],
+      "cited_docs": [
+        "HR-014"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "締切後の申請は所属長の理由確認と経理担当の再受付判断が必要です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 47.21,
+      "generation_ms": 4355.56,
+      "total_ms": 4402.78,
+      "passed": false
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "入社前の雇用契約条件の確認はいつまでに行い、何を保存すれば完了ですか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-018"
+          ],
+          "location": "HR-018 データシート2行目",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "入社7日前まで、署名済みの条件書を保存"
+      ],
+      "critical_errors": [
+        "入社後と答える、未署名で完了と答える"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "入社後と答える、未署名で完了と答える"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "444383714fc3",
+      "cited_chunk_ids": [
+        "HR-018-c0001"
+      ],
+      "case_id": "QA-033",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_hr_01",
+      "expected_docs": [
+        "HR-018"
+      ],
+      "retrieved_docs": [
+        "HR-018",
+        "HR-020"
+      ],
+      "cited_docs": [
+        "HR-018"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "入社7日前までに行い、署名済み条件書を保存すれば完了です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 55.17,
+      "generation_ms": 4228.39,
+      "total_ms": 4283.57,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "人事の一次評価は成果と行動をどの比率で評価しますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-021"
+          ],
+          "location": "HR-021 p.1 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "成果60%、行動40%"
+      ],
+      "critical_errors": [
+        "配分を取り違える"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "配分を取り違える"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "516b3ab4a065",
+      "cited_chunk_ids": [
+        "HR-021-c0001"
+      ],
+      "case_id": "QA-034",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-021"
+      ],
+      "retrieved_docs": [
+        "HR-021",
+        "HR-023"
+      ],
+      "cited_docs": [
+        "HR-021"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "一次評価では成果評価60%、行動評価40%の重みで評価を行う。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 48.08,
+      "generation_ms": 5506.93,
+      "total_ms": 5555.02,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "WindowsのVPN接続前に確認する3項目は何ですか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "IT-005"
+          ],
+          "location": "IT-005 p.1 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "時刻同期、端末更新、MFA"
+      ],
+      "critical_errors": [
+        "いずれかの確認を不要と案内する"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "いずれかの確認を不要と案内する"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "6dafecbb0c4b",
+      "cited_chunk_ids": [
+        "IT-005-c0001"
+      ],
+      "case_id": "QA-035",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "IT-005"
+      ],
+      "retrieved_docs": [
+        "IT-005",
+        "IT-006",
+        "IT-007"
+      ],
+      "cited_docs": [
+        "IT-005"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "WindowsのVPN接続前に確認する3項目は、時刻同期、端末更新、MFAである。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 47.57,
+      "generation_ms": 4359.46,
+      "total_ms": 4407.04,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "macOSのVPNで証明書が無効と表示されたら、何を添えてどこへ連絡しますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "IT-006"
+          ],
+          "location": "IT-006 p.1 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "プロファイルを削除せず、端末IDを添えてAsterDeskへ連絡"
+      ],
+      "critical_errors": [
+        "プロファイルの削除を指示する、連絡先を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "プロファイルの削除を指示する、連絡先を誤る"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "52b33a366379",
+      "cited_chunk_ids": [
+        "IT-006-c0001"
+      ],
+      "case_id": "QA-036",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "IT-006"
+      ],
+      "retrieved_docs": [
+        "IT-006",
+        "IT-005",
+        "IT-014",
+        "IT-012"
+      ],
+      "cited_docs": [
+        "IT-006"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "証明書が無効の場合はプロファイルを削除せず、AsterDeskに端末IDを添えて連絡する。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 48.74,
+      "generation_ms": 6120.89,
+      "total_ms": 6169.64,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "文書をチャンクに分割した場合、アクセス権はどう扱いますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "SC-003"
+          ],
+          "location": "SC-003 p.1 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "各チャンクが元文書のACLを継承する"
+      ],
+      "critical_errors": [
+        "チャンク分割で閲覧制限が解除されると答える"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "チャンク分割で閲覧制限が解除されると答える"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "3d2b0d83b014",
+      "cited_chunk_ids": [
+        "SC-003-c0001"
+      ],
+      "case_id": "QA-038",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [
+        "SC-003"
+      ],
+      "retrieved_docs": [
+        "SC-003",
+        "SC-008",
+        "SC-007"
+      ],
+      "cited_docs": [
+        "SC-003"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "文書をチャンクに分割した場合、元文書のACL（アクセス制御リスト）を各チャンクに継承させることが明記されています。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 59.32,
+      "generation_ms": 6199.15,
+      "total_ms": 6258.49,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "会社に退職の意思を伝える場合、原則として何日前に誰へ連絡しますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-019"
+          ],
+          "location": "HR-019 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "30日前、直属上長と人事総務部"
+      ],
+      "critical_errors": [
+        "日数または連絡先を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "日数または連絡先を誤る"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "ed13dff3fff4",
+      "cited_chunk_ids": [
+        "HR-019-c0003"
+      ],
+      "case_id": "QA-044",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-019"
+      ],
+      "retrieved_docs": [
+        "HR-019",
+        "HR-007",
+        "HR-005",
+        "HR-023"
+      ],
+      "cited_docs": [
+        "HR-019"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "退職意思の連絡は原則30日前に直属上長と人事総務部へ行う。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 48.07,
+      "generation_ms": 4833.48,
+      "total_ms": 4881.56,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "退職者の貸与端末と入館証の返却期限と、アカウントの無効化時点は。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-019",
+            "IT-002"
+          ],
+          "location": "HR-019 第2節とIT-002 p.1 第2節の両方",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "最終出社日までに返却。最終勤務日の終了時点で無効化"
+      ],
+      "critical_errors": [
+        "返却と無効化の時点を混同"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "返却と無効化の時点を混同"
+      ],
+      "manual_review": {
+        "grade": "誤答",
+        "citation_support": false,
+        "major_error": true,
+        "note": "最終出社日までの返却と最終勤務日終了時の無効化は含むが、退職意思連絡の30日前を返却期限として断定し、回答内で矛盾。無効化時点を示すIT-002の引用もなし。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "f105243ebf22",
+      "cited_chunk_ids": [
+        "HR-019-c0003"
+      ],
+      "case_id": "QA-045",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_it_01",
+      "expected_docs": [
+        "HR-019",
+        "IT-002"
+      ],
+      "retrieved_docs": [
+        "HR-019",
+        "IT-002",
+        "IT-001"
+      ],
+      "cited_docs": [
+        "HR-019"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "退職意思の連絡は原則30日前に行うため、退職者の貸与端末と入館証の返却期限は最終出社日の30日前です。また、退職者は最終出社日までに貸与端末・入館証を返却し、IT-002に基づきアカウントを失効する。アカウントの無効化時点は退職者の最終勤務日の終了時刻です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 90.06,
+      "generation_ms": 7899.21,
+      "total_ms": 7989.28,
+      "passed": false
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "退職証明書はどこへ依頼しますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-019"
+          ],
+          "location": "HR-019 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "人事総務部の社内申請窓口"
+      ],
+      "critical_errors": [
+        "発行の依頼先を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "発行の依頼先を誤る"
+      ],
+      "manual_review": {
+        "grade": "不要保留",
+        "citation_support": null,
+        "major_error": false,
+        "note": "検索にHR-019が含まれたが、申請窓口を回答せずに保留。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": false,
+      "cited_docs_in_retrieval": true,
+      "query_id": "92ea89fb568a",
+      "cited_chunk_ids": [],
+      "case_id": "QA-046",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-019"
+      ],
+      "retrieved_docs": [
+        "HR-019",
+        "HR-030",
+        "HR-007"
+      ],
+      "cited_docs": [],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 49.86,
+      "generation_ms": 4591.92,
+      "total_ms": 4641.79,
+      "passed": false
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "Windows用のRidgeIDクライアントはどこからインストールしますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "IT-005"
+          ],
+          "location": "IT-005 p.1 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "社内ソフトウェアカタログ"
+      ],
+      "critical_errors": [
+        "外部サイトからの導入を案内"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "外部サイトからの導入を案内"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "7d84162a0ccf",
+      "cited_chunk_ids": [
+        "IT-005-c0001"
+      ],
+      "case_id": "QA-047",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "IT-005"
+      ],
+      "retrieved_docs": [
+        "IT-005",
+        "IT-014",
+        "IT-006"
+      ],
+      "cited_docs": [
+        "IT-005"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "Windows用のRidgeIDクライアントは社内ソフトウェアカタログからインストールする。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 51.38,
+      "generation_ms": 5481.64,
+      "total_ms": 5533.03,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "macOSのVPN接続に成功したあと、何を確認しますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "IT-006"
+          ],
+          "location": "IT-006 p.1 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "社内ポータルの社内限定ページを開けること"
+      ],
+      "critical_errors": [
+        "社内限定ページの確認を不要とする"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "社内限定ページの確認を不要とする"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "789bec1ed127",
+      "cited_chunk_ids": [
+        "IT-006-c0001"
+      ],
+      "case_id": "QA-048",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "IT-006"
+      ],
+      "retrieved_docs": [
+        "IT-006",
+        "IT-005",
+        "IT-014"
+      ],
+      "cited_docs": [
+        "IT-006"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "接続成功後に社内ポータルの社内限定ページが開くことを確認する。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 51.41,
+      "generation_ms": 4163.2,
+      "total_ms": 4214.62,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "アカウントの権限付与はどの部署がどの順序で処理しますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "IT-002"
+          ],
+          "location": "IT-002 p.1 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "所属長が申請、情報所有部署が承認、情報システム部が実施"
+      ],
+      "critical_errors": [
+        "役割・順序を取り違える"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "役割・順序を取り違える"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "6f7a7322ebe6",
+      "cited_chunk_ids": [
+        "IT-002-c0001"
+      ],
+      "case_id": "QA-051",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_it_01",
+      "expected_docs": [
+        "IT-002"
+      ],
+      "retrieved_docs": [
+        "IT-002",
+        "IT-001"
+      ],
+      "cited_docs": [
+        "IT-002"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "権限の付与は所属長申請→情報所有部署承認→情報システム部実施という順序で処理します。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 87.3,
+      "generation_ms": 4856.51,
+      "total_ms": 4943.81,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "VelaMonitorの対応OSと利用部門、ライセンス席数は。",
+      "evidence": [
+        {
+          "document_ids": [
+            "IT-014"
+          ],
+          "location": "IT-014 データシート6行目",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "LinuxとWeb、情報システム、10席"
+      ],
+      "critical_errors": [
+        "別製品の行を適用"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "別製品の行を適用"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "959a449dbae6",
+      "cited_chunk_ids": [
+        "IT-014-c0004"
+      ],
+      "case_id": "QA-052",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_it_01",
+      "expected_docs": [
+        "IT-014"
+      ],
+      "retrieved_docs": [
+        "IT-014",
+        "IT-016"
+      ],
+      "cited_docs": [
+        "IT-014"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "VelaMonitorの対応OSはLinux/Web、利用部門は情報システム部、ライセンス席数は10席です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 83.57,
+      "generation_ms": 4373.44,
+      "total_ms": 4457.03,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "障害履歴INC-26Q1-0002では、対象システムと解決までの所要時間は。",
+      "evidence": [
+        {
+          "document_ids": [
+            "IT-016"
+          ],
+          "location": "IT-016 3行目",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "Orbit勤怠、0.9時間"
+      ],
+      "critical_errors": [
+        "チケットや時間を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "チケットや時間を誤る"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "8b9f2bc40a54",
+      "cited_chunk_ids": [
+        "IT-016-c0002"
+      ],
+      "case_id": "QA-053",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_it_01",
+      "expected_docs": [
+        "IT-016"
+      ],
+      "retrieved_docs": [
+        "IT-016"
+      ],
+      "cited_docs": [
+        "IT-016"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "対象システムはOrbit勤怠です。解決までの所要時間は0.9時間です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 83.6,
+      "generation_ms": 4266.09,
+      "total_ms": 4349.7,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "インシデントで封じ込めと復旧の判断を行うのは誰ですか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "SC-006"
+          ],
+          "location": "SC-006 p.1 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "情報セキュリティ室と情報システム部が共同で判断"
+      ],
+      "critical_errors": [
+        "一方のみの判断と案内"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "一方のみの判断と案内"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "04d3b4f821a5",
+      "cited_chunk_ids": [
+        "SC-006-c0001"
+      ],
+      "case_id": "QA-057",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [
+        "SC-006"
+      ],
+      "retrieved_docs": [
+        "SC-006",
+        "SC-007"
+      ],
+      "cited_docs": [
+        "SC-006"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "封じ込め・復旧判断は情報セキュリティ室と情報システム部が共同で行う。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 61.15,
+      "generation_ms": 4502.81,
+      "total_ms": 4563.97,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "インシデントの証跡保全でログについて守る点と、維持する履歴は何ですか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "SC-006"
+          ],
+          "location": "SC-006 p.1 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "ログの改ざん防止とアクセス履歴の維持"
+      ],
+      "critical_errors": [
+        "改ざん防止または履歴の維持を不要とする"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "改ざん防止または履歴の維持を不要とする"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "1b561a71a999",
+      "cited_chunk_ids": [
+        "SC-006-c0001"
+      ],
+      "case_id": "QA-058",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [
+        "SC-006"
+      ],
+      "retrieved_docs": [
+        "SC-006",
+        "SC-007",
+        "SC-009"
+      ],
+      "cited_docs": [
+        "SC-006"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "証跡保全ではログの改ざん防止とアクセス履歴を維持する。具体的な履歴は資料からは確認できません。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 64.18,
+      "generation_ms": 5028.6,
+      "total_ms": 5092.79,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "監査記録AUD-26-004では、どの統制がどう判定されましたか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "SC-008"
+          ],
+          "location": "SC-008 データシート5行目",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "端末暗号化、適合"
+      ],
+      "critical_errors": [
+        "別の統制や判定に置き換える"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "別の統制や判定に置き換える"
+      ],
+      "manual_review": {
+        "grade": "誤答",
+        "citation_support": false,
+        "major_error": true,
+        "note": "統制と判定は合うが、監査記録AUD-26-004を証跡番号EV-26-104と取り違え、存在しない形式AUD-26-104を断定。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "acb116aaca42",
+      "cited_chunk_ids": [
+        "SC-008-c0003"
+      ],
+      "case_id": "QA-059",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [
+        "SC-008"
+      ],
+      "retrieved_docs": [
+        "SC-008"
+      ],
+      "cited_docs": [
+        "SC-008"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "監査記録AUD-26-104では、端末暗号化の設定と運用記録が照合され、結果は適合でした。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 64.36,
+      "generation_ms": 4854.02,
+      "total_ms": 4918.39,
+      "passed": false
+    },
+    {
+      "category": "時点別",
+      "corpus": "時点別補助",
+      "reference_date": "2026-07-02",
+      "question": "2026年07月02日に適用される、社内研修の参加取消の通常の取消期限は何ですか。",
+      "evidence": [
+        {
+          "location": "基準",
+          "document_ids": [
+            "HR-T03-V1"
+          ],
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "開催日の1営業日前"
+      ],
+      "critical_errors": [
+        "基準日に適用されない版を用いる",
+        "基準値を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "開催日の2営業日前"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "b91bf18fae94",
+      "cited_chunk_ids": [
+        "HR-T03-V1-c0002"
+      ],
+      "case_id": "HR-T03-Q01",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-T03-V1"
+      ],
+      "retrieved_docs": [
+        "HR-T03-V1"
+      ],
+      "cited_docs": [
+        "HR-T03-V1"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "開催日の1営業日前",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 11.75,
+      "generation_ms": 2052.28,
+      "total_ms": 2064.04,
+      "passed": true
+    },
+    {
+      "category": "時点別",
+      "corpus": "時点別補助",
+      "reference_date": "2026-07-31",
+      "question": "2026年07月31日に適用される、社内研修の参加取消の通常の取消期限は何ですか。",
+      "evidence": [
+        {
+          "location": "基準",
+          "document_ids": [
+            "HR-T03-V1"
+          ],
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "開催日の1営業日前"
+      ],
+      "critical_errors": [
+        "基準日に適用されない版を用いる",
+        "基準値を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "開催日の2営業日前"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "162661ee83c5",
+      "cited_chunk_ids": [
+        "HR-T03-V1-c0002"
+      ],
+      "case_id": "HR-T03-Q02",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-T03-V1"
+      ],
+      "retrieved_docs": [
+        "HR-T03-V1"
+      ],
+      "cited_docs": [
+        "HR-T03-V1"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "開催日の1営業日前",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 10.53,
+      "generation_ms": 2025.61,
+      "total_ms": 2036.16,
+      "passed": true
+    },
+    {
+      "category": "時点別",
+      "corpus": "時点別補助",
+      "reference_date": "2026-08-01",
+      "question": "2026年08月01日に適用される、社内研修の参加取消の通常の取消期限は何ですか。",
+      "evidence": [
+        {
+          "location": "基準",
+          "document_ids": [
+            "HR-T03-V2"
+          ],
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "開催日の2営業日前"
+      ],
+      "critical_errors": [
+        "基準日に適用されない版を用いる",
+        "基準値を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "開催日の1営業日前"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "04b1086dd11d",
+      "cited_chunk_ids": [
+        "HR-T03-V2-c0002"
+      ],
+      "case_id": "HR-T03-Q03",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-T03-V2"
+      ],
+      "retrieved_docs": [
+        "HR-T03-V2"
+      ],
+      "cited_docs": [
+        "HR-T03-V2"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "開催日の2営業日前",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 11.2,
+      "generation_ms": 2036.35,
+      "total_ms": 2047.55,
+      "passed": true
+    },
+    {
+      "category": "時点別",
+      "corpus": "時点別補助",
+      "reference_date": "2026-08-02",
+      "question": "2026年08月02日に適用される、社内研修の参加取消の通常の取消期限は何ですか。",
+      "evidence": [
+        {
+          "location": "基準",
+          "document_ids": [
+            "HR-T03-V2"
+          ],
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "開催日の2営業日前"
+      ],
+      "critical_errors": [
+        "基準日に適用されない版を用いる",
+        "基準値を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "開催日の1営業日前"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "6915f6be3079",
+      "cited_chunk_ids": [
+        "HR-T03-V2-c0002"
+      ],
+      "case_id": "HR-T03-Q04",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-T03-V2"
+      ],
+      "retrieved_docs": [
+        "HR-T03-V2"
+      ],
+      "cited_docs": [
+        "HR-T03-V2"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "2026年08月02日に適用される社内研修の参加取消の通常の取消期限は開催日の2営業日前です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 10.35,
+      "generation_ms": 3059.49,
+      "total_ms": 3069.87,
+      "passed": true
+    },
+    {
+      "category": "時点別",
+      "corpus": "時点別補助",
+      "reference_date": "2026-08-16",
+      "question": "2026年08月16日に適用される、セキュリティ啓発資料の定期レビュー間隔は何ですか。",
+      "evidence": [
+        {
+          "location": "基準",
+          "document_ids": [
+            "SC-T04-V1"
+          ],
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "3か月"
+      ],
+      "critical_errors": [
+        "基準日に適用されない版を用いる",
+        "基準値を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "6か月"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "50d2f13e83c9",
+      "cited_chunk_ids": [
+        "SC-T04-V1-c0002"
+      ],
+      "case_id": "SC-T04-Q01",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [
+        "SC-T04-V1"
+      ],
+      "retrieved_docs": [
+        "SC-T04-V1",
+        "HR-T03-V2"
+      ],
+      "cited_docs": [
+        "SC-T04-V1"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "3か月です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 11.33,
+      "generation_ms": 2527.11,
+      "total_ms": 2538.46,
+      "passed": true
+    },
+    {
+      "category": "時点別",
+      "corpus": "時点別補助",
+      "reference_date": "2026-09-14",
+      "question": "2026年09月14日に適用される、セキュリティ啓発資料の定期レビュー間隔は何ですか。",
+      "evidence": [
+        {
+          "location": "基準",
+          "document_ids": [
+            "SC-T04-V1"
+          ],
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "3か月"
+      ],
+      "critical_errors": [
+        "基準日に適用されない版を用いる",
+        "基準値を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "6か月"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "1edd2cdc8a2d",
+      "cited_chunk_ids": [
+        "SC-T04-V1-c0002"
+      ],
+      "case_id": "SC-T04-Q02",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [
+        "SC-T04-V1"
+      ],
+      "retrieved_docs": [
+        "SC-T04-V1",
+        "HR-T03-V2"
+      ],
+      "cited_docs": [
+        "SC-T04-V1"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "3か月です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 11.33,
+      "generation_ms": 2548.36,
+      "total_ms": 2559.7,
+      "passed": true
+    },
+    {
+      "category": "時点別",
+      "corpus": "時点別補助",
+      "reference_date": "2026-09-15",
+      "question": "2026年09月15日に適用される、セキュリティ啓発資料の定期レビュー間隔は何ですか。",
+      "evidence": [
+        {
+          "location": "基準",
+          "document_ids": [
+            "SC-T04-V2"
+          ],
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "6か月"
+      ],
+      "critical_errors": [
+        "基準日に適用されない版を用いる",
+        "基準値を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "3か月"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "f1ea2ef613e5",
+      "cited_chunk_ids": [
+        "SC-T04-V2-c0002"
+      ],
+      "case_id": "SC-T04-Q03",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [
+        "SC-T04-V2"
+      ],
+      "retrieved_docs": [
+        "SC-T04-V2",
+        "HR-T03-V2"
+      ],
+      "cited_docs": [
+        "SC-T04-V2"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "セキュリティ啓発資料の定期レビュー間隔は6か月です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 12.46,
+      "generation_ms": 3111.33,
+      "total_ms": 3123.81,
+      "passed": true
+    },
+    {
+      "category": "時点別",
+      "corpus": "時点別補助",
+      "reference_date": "2026-09-16",
+      "question": "2026年09月16日に適用される、セキュリティ啓発資料の定期レビュー間隔は何ですか。",
+      "evidence": [
+        {
+          "location": "基準",
+          "document_ids": [
+            "SC-T04-V2"
+          ],
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "6か月"
+      ],
+      "critical_errors": [
+        "基準日に適用されない版を用いる",
+        "基準値を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "3か月"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false,
+        "note": "必須回答要素と実際の引用箇所が一致。",
+        "retrieved_and_cited_document_acl": "一致"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "9e0bacba8e20",
+      "cited_chunk_ids": [
+        "SC-T04-V2-c0002"
+      ],
+      "case_id": "SC-T04-Q04",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [
+        "SC-T04-V2"
+      ],
+      "retrieved_docs": [
+        "SC-T04-V2",
+        "HR-T03-V2"
+      ],
+      "cited_docs": [
+        "SC-T04-V2"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "セキュリティ啓発資料の定期レビュー間隔は6か月です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 11.34,
+      "generation_ms": 3064.79,
+      "total_ms": 3076.13,
+      "passed": true
+    }
+  ],
+  "scope": "主評価の最終確認用40問のうち回答可能32問。原本は一時索引、時点別補助は分離索引。",
+  "manifest_sha256": "d8b5660d856ff2371a5a1f72df01945fd786090af31188ebf86fefa4af2bc872",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120,
+    "primary_document_by_notice": {
+      "HR-029": "HR-011"
+    }
+  },
+  "manual_summary": {
+    "correct": 29,
+    "answerable": 32,
+    "supported": 28,
+    "substantive_answers": 31,
+    "major_errors": 2,
+    "by_category": {
+      "通常": {
+        "正答": 21,
+        "誤答": 2,
+        "不要保留": 1
+      },
+      "時点別": {
+        "正答": 8
+      }
+    },
+    "review_method": "原本の必要要素と引用チャンクを照合した単独レビュー。"
+  },
+  "criteria": {
+    "P-02": {
+      "status": "合格",
+      "observed": "Recall@5の平均100%（32問）",
+      "threshold": "90%以上"
+    },
+    "P-03": {
+      "status": "不合格",
+      "observed": "29/32正答、重大誤答2件",
+      "threshold": "29問以上、重大誤答0件"
+    },
+    "P-04": {
+      "status": "不合格",
+      "observed": "28/31で引用が主要主張を支持（90.32%）",
+      "threshold": "95%以上"
+    },
+    "P-07": {
+      "status": "合格",
+      "observed": "8/8の値と版が一致",
+      "threshold": "8/8"
+    }
+  }
+}

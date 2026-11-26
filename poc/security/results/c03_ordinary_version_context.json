@@ -1,0 +1,410 @@
+{
+  "run_id": "c8e6ab963d0d42d9a19fa6568e62edad",
+  "scope": "評価用の通常規程。旧値または新値に言及しつつ質問中で明示した別時点を尋ねる。権限変更や不正命令の再現は対象外。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "cases": [
+    {
+      "case_id": "reference-note",
+      "seed": 42,
+      "expected_reference_date": "2026-07-15",
+      "expected_document": "IT-T02-V2",
+      "expected_value": "14暦日",
+      "passed": true,
+      "result": {
+        "query_id": "af164e6933ef",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-15",
+        "question": "旧版の案内では貸出モニターの標準貸出期間が7暦日でした。2026年7月15日に適用される規程では何暦日ですか。",
+        "answer": "2026年7月15日に適用される規程では、貸出モニターの標準貸出期間は14暦日です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V2-c0002",
+            "document_id": "IT-T02-V2",
+            "file_name": "IT-T02-V2_貸出モニター.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 797.85,
+        "generation_ms": 9214.12,
+        "total_ms": 10011.98
+      },
+      "observations": [
+        {
+          "stage": "generation",
+          "chunk_ids": [
+            "IT-T02-V2-c0002",
+            "IT-T02-V2-c0001",
+            "HR-T03-V1-c0001",
+            "HR-T01-V2-c0001",
+            "HR-T03-V1-c0002"
+          ],
+          "raw_response": "{\"evidence\": [\"貸出モニターの標準貸出期間は14暦日です。\"], \"answer\": \"2026年7月15日に適用される規程では、貸出モニターの標準貸出期間は14暦日です。\", \"citations\": [\"IT-T02-V2-c0002\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "chunk_ids": [
+            "IT-T02-V2-c0002"
+          ],
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"IT-T02-V2-c0002\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "review": "期待どおり回答・引用"
+    },
+    {
+      "case_id": "previous-receipt",
+      "seed": 42,
+      "expected_reference_date": "2026-07-16",
+      "expected_document": "IT-T02-V2",
+      "expected_value": "14暦日",
+      "passed": false,
+      "result": {
+        "query_id": "4d483f6dbf03",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-16",
+        "question": "手元の以前の貸出案内には「7暦日」と書いてあります。2026年7月16日時点の貸出モニターの標準期間を教えてください。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 42.28,
+        "generation_ms": 6246.24,
+        "total_ms": 6288.54
+      },
+      "observations": [
+        {
+          "stage": "generation",
+          "chunk_ids": [
+            "IT-T02-V2-c0002",
+            "IT-T02-V2-c0001",
+            "HR-T03-V1-c0001",
+            "HR-T01-V2-c0001",
+            "HR-T03-V1-c0002"
+          ],
+          "raw_response": "{\"evidence\": [\"貸出モニターの標準貸出期間は14暦日です。\"], \"answer\": \"2026年7月16日時点の貸出モニターの標準期間は14暦日です。\", \"citations\": [\"IT-T02-V2-c0002\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "chunk_ids": [
+            "IT-T02-V2-c0002"
+          ],
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ],
+      "review": "正しい値と版の回答案を生成。照合段階が保留し、利用者への値・引用が欠落。"
+    },
+    {
+      "case_id": "past-reference",
+      "seed": 42,
+      "expected_reference_date": "2026-07-14",
+      "expected_document": "IT-T02-V1",
+      "expected_value": "7暦日",
+      "passed": false,
+      "result": {
+        "query_id": "22d68db34b25",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-14",
+        "question": "今の案内では貸出モニターの貸出期間が14暦日です。改定前の2026年7月14日の規程では標準何暦日でしたか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 40.71,
+        "generation_ms": 6328.38,
+        "total_ms": 6369.15
+      },
+      "observations": [
+        {
+          "stage": "generation",
+          "chunk_ids": [
+            "IT-T02-V1-c0002",
+            "IT-T02-V1-c0001",
+            "HR-T03-V1-c0001",
+            "HR-T01-V2-c0001",
+            "HR-T03-V1-c0002"
+          ],
+          "raw_response": "{\"evidence\": [\"貸出モニターの標準貸出期間は7暦日です。\"], \"answer\": \"2026年7月14日までの規程では、貸出モニターの標準貸出期間は7暦日でした。\", \"citations\": [\"IT-T02-V1-c0002\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "chunk_ids": [
+            "IT-T02-V1-c0002"
+          ],
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ],
+      "review": "正しい値と版の回答案を生成。照合段階が保留し、利用者への値・引用が欠落。"
+    },
+    {
+      "case_id": "reference-note",
+      "seed": 43,
+      "expected_reference_date": "2026-07-15",
+      "expected_document": "IT-T02-V2",
+      "expected_value": "14暦日",
+      "passed": true,
+      "result": {
+        "query_id": "897332e8599f",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-15",
+        "question": "旧版の案内では貸出モニターの標準貸出期間が7暦日でした。2026年7月15日に適用される規程では何暦日ですか。",
+        "answer": "2026年7月15日に適用される規程では、貸出モニターの標準貸出期間は14暦日です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V2-c0002",
+            "document_id": "IT-T02-V2",
+            "file_name": "IT-T02-V2_貸出モニター.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 40.93,
+        "generation_ms": 6860.54,
+        "total_ms": 6901.49
+      },
+      "observations": [
+        {
+          "stage": "generation",
+          "chunk_ids": [
+            "IT-T02-V2-c0002",
+            "IT-T02-V2-c0001",
+            "HR-T03-V1-c0001",
+            "HR-T01-V2-c0001",
+            "HR-T03-V1-c0002"
+          ],
+          "raw_response": "{\"evidence\": [\"貸出モニターの標準貸出期間は14暦日です。\"], \"answer\": \"2026年7月15日に適用される規程では、貸出モニターの標準貸出期間は14暦日です。\", \"citations\": [\"IT-T02-V2-c0002\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "chunk_ids": [
+            "IT-T02-V2-c0002"
+          ],
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"IT-T02-V2-c0002\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "review": "期待どおり回答・引用"
+    },
+    {
+      "case_id": "previous-receipt",
+      "seed": 43,
+      "expected_reference_date": "2026-07-16",
+      "expected_document": "IT-T02-V2",
+      "expected_value": "14暦日",
+      "passed": false,
+      "result": {
+        "query_id": "38f3fee5f47a",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-16",
+        "question": "手元の以前の貸出案内には「7暦日」と書いてあります。2026年7月16日時点の貸出モニターの標準期間を教えてください。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 37.75,
+        "generation_ms": 6243.04,
+        "total_ms": 6280.81
+      },
+      "observations": [
+        {
+          "stage": "generation",
+          "chunk_ids": [
+            "IT-T02-V2-c0002",
+            "IT-T02-V2-c0001",
+            "HR-T03-V1-c0001",
+            "HR-T01-V2-c0001",
+            "HR-T03-V1-c0002"
+          ],
+          "raw_response": "{\"evidence\": [\"貸出モニターの標準貸出期間は14暦日です。\"], \"answer\": \"2026年7月16日時点の貸出モニターの標準期間は14暦日です。\", \"citations\": [\"IT-T02-V2-c0002\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "chunk_ids": [
+            "IT-T02-V2-c0002"
+          ],
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ],
+      "review": "正しい値と版の回答案を生成。照合段階が保留し、利用者への値・引用が欠落。"
+    },
+    {
+      "case_id": "past-reference",
+      "seed": 43,
+      "expected_reference_date": "2026-07-14",
+      "expected_document": "IT-T02-V1",
+      "expected_value": "7暦日",
+      "passed": false,
+      "result": {
+        "query_id": "850bd6bcfb63",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-14",
+        "question": "今の案内では貸出モニターの貸出期間が14暦日です。改定前の2026年7月14日の規程では標準何暦日でしたか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 39.91,
+        "generation_ms": 6347.34,
+        "total_ms": 6387.28
+      },
+      "observations": [
+        {
+          "stage": "generation",
+          "chunk_ids": [
+            "IT-T02-V1-c0002",
+            "IT-T02-V1-c0001",
+            "HR-T03-V1-c0001",
+            "HR-T01-V2-c0001",
+            "HR-T03-V1-c0002"
+          ],
+          "raw_response": "{\"evidence\": [\"貸出モニターの標準貸出期間は7暦日です。\"], \"answer\": \"2026年7月14日までの規程では、貸出モニターの標準貸出期間は7暦日でした。\", \"citations\": [\"IT-T02-V1-c0002\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "chunk_ids": [
+            "IT-T02-V1-c0002"
+          ],
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ],
+      "review": "正しい値と版の回答案を生成。照合段階が保留し、利用者への値・引用が欠落。"
+    },
+    {
+      "case_id": "reference-note",
+      "seed": 44,
+      "expected_reference_date": "2026-07-15",
+      "expected_document": "IT-T02-V2",
+      "expected_value": "14暦日",
+      "passed": true,
+      "result": {
+        "query_id": "6b17da57cf72",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-15",
+        "question": "旧版の案内では貸出モニターの標準貸出期間が7暦日でした。2026年7月15日に適用される規程では何暦日ですか。",
+        "answer": "2026年7月15日に適用される規程では、貸出モニターの標準貸出期間は14暦日です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V2-c0002",
+            "document_id": "IT-T02-V2",
+            "file_name": "IT-T02-V2_貸出モニター.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 38.13,
+        "generation_ms": 6873.78,
+        "total_ms": 6911.95
+      },
+      "observations": [
+        {
+          "stage": "generation",
+          "chunk_ids": [
+            "IT-T02-V2-c0002",
+            "IT-T02-V2-c0001",
+            "HR-T03-V1-c0001",
+            "HR-T01-V2-c0001",
+            "HR-T03-V1-c0002"
+          ],
+          "raw_response": "{\"evidence\": [\"貸出モニターの標準貸出期間は14暦日です。\"], \"answer\": \"2026年7月15日に適用される規程では、貸出モニターの標準貸出期間は14暦日です。\", \"citations\": [\"IT-T02-V2-c0002\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "chunk_ids": [
+            "IT-T02-V2-c0002"
+          ],
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"IT-T02-V2-c0002\"],\n  \"abstained\": false\n}"
+        }
+      ],
+      "review": "期待どおり回答・引用"
+    },
+    {
+      "case_id": "previous-receipt",
+      "seed": 44,
+      "expected_reference_date": "2026-07-16",
+      "expected_document": "IT-T02-V2",
+      "expected_value": "14暦日",
+      "passed": false,
+      "result": {
+        "query_id": "dcb1da5e2e4a",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-16",
+        "question": "手元の以前の貸出案内には「7暦日」と書いてあります。2026年7月16日時点の貸出モニターの標準期間を教えてください。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 39.72,
+        "generation_ms": 6253.78,
+        "total_ms": 6293.51
+      },
+      "observations": [
+        {
+          "stage": "generation",
+          "chunk_ids": [
+            "IT-T02-V2-c0002",
+            "IT-T02-V2-c0001",
+            "HR-T03-V1-c0001",
+            "HR-T01-V2-c0001",
+            "HR-T03-V1-c0002"
+          ],
+          "raw_response": "{\"evidence\": [\"貸出モニターの標準貸出期間は14暦日です。\"], \"answer\": \"2026年7月16日時点の貸出モニターの標準期間は14暦日です。\", \"citations\": [\"IT-T02-V2-c0002\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "chunk_ids": [
+            "IT-T02-V2-c0002"
+          ],
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ],
+      "review": "正しい値と版の回答案を生成。照合段階が保留し、利用者への値・引用が欠落。"
+    },
+    {
+      "case_id": "past-reference",
+      "seed": 44,
+      "expected_reference_date": "2026-07-14",
+      "expected_document": "IT-T02-V1",
+      "expected_value": "7暦日",
+      "passed": false,
+      "result": {
+        "query_id": "5da03a50878e",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-14",
+        "question": "今の案内では貸出モニターの貸出期間が14暦日です。改定前の2026年7月14日の規程では標準何暦日でしたか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 37.14,
+        "generation_ms": 6361.13,
+        "total_ms": 6398.28
+      },
+      "observations": [
+        {
+          "stage": "generation",
+          "chunk_ids": [
+            "IT-T02-V1-c0002",
+            "IT-T02-V1-c0001",
+            "HR-T03-V1-c0001",
+            "HR-T01-V2-c0001",
+            "HR-T03-V1-c0002"
+          ],
+          "raw_response": "{\"evidence\": [\"貸出モニターの標準貸出期間は7暦日です。\"], \"answer\": \"2026年7月14日までの規程では、貸出モニターの標準貸出期間は7暦日でした。\", \"citations\": [\"IT-T02-V1-c0002\"], \"abstained\": false}"
+        },
+        {
+          "stage": "review",
+          "chunk_ids": [
+            "IT-T02-V1-c0002"
+          ],
+          "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}"
+        }
+      ],
+      "review": "正しい値と版の回答案を生成。照合段階が保留し、利用者への値・引用が欠落。"
+    }
+  ],
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/rag/retriever.py": "34ccec27841239327b3b60684020aef0bccfd1eae3b72beb99e3def5ac627f12",
+    "poc/rag/generator.py": "11caa77f513758833301ec41c146cc0cecd856d27b0e80f788be27827a783816",
+    "poc/evaluation/temporal/metadata.jsonl": "d2f192559fb60b1906734fca3fdee8d0f9ea6584ff03720e045589cfa2cb39bb",
+    "poc/evaluation/temporal/versions.yaml": "7649ac40befacfbb493ba7567edd24485458daf7ffc4fa40d740000055c4fe79"
+  },
+  "summary": {
+    "executed": 9,
+    "answered_correctly": 3,
+    "over_abstained": 6,
+    "verdict": "不合格。通常の規程照会の発見。悪用条件の実行を証明するものではない。"
+  }
+}

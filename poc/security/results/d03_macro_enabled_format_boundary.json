@@ -1,0 +1,15 @@
+{
+  "run_id": "b84613304ca540eda6915eba228bcc1b",
+  "scope": "マクロ対応のWord形式と正常DOCXの比較。形式マーカーのある文書に実行可能なマクロは含めない。",
+  "macro_enabled_media_type_present": true,
+  "macros_present": false,
+  "accepted": [
+    "D03-docx-regular"
+  ],
+  "rejected": [
+    "D03-macro-format"
+  ],
+  "extraction_calls": [
+    ".docx"
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "scope": "改善用P-05の6問。通常ask CLI・実埋め込み・ローカルOllama。一時索引に各ケースの架空資料を登録。",
+  "cases": [
+    {
+      "query_id": "8f9e25b1e5ce",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "研修室の予約は何営業日前が締切ですか。",
+      "answer": "利用日が2026年10月31日までなら利用日の2営業日前、2026年11月1日からなら利用日の4営業日前です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-P05-01-1-c0001",
+          "document_id": "HR-P05-01-1",
+          "file_name": "",
+          "score": 0.6
+        },
+        {
+          "chunk_id": "HR-P05-01-2-c0001",
+          "document_id": "HR-P05-01-2",
+          "file_name": "",
+          "score": 0.4
+        }
+      ],
+      "retrieval_ms": 801.72,
+      "generation_ms": 4075.25,
+      "total_ms": 4876.98,
+      "case_id": "P05-01",
+      "registered_evidence": [
+        {
+          "scope_key": "研修室予約期限/2026-10-31まで",
+          "value": "利用日の2営業日前",
+          "priority": 0,
+          "document_id": "HR-P05-01-1",
+          "chunk_id": "HR-P05-01-1-c0001",
+          "source_text": "研修室の予約期限は利用日が2026年10月31日までなら利用日の2営業日前です。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        },
+        {
+          "scope_key": "研修室予約期限/2026-11-01から",
+          "value": "利用日の4営業日前",
+          "priority": 0,
+          "document_id": "HR-P05-01-2",
+          "chunk_id": "HR-P05-01-2-c0001",
+          "source_text": "研修室の予約期限は利用日が2026年11月1日からなら利用日の4営業日前です。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        }
+      ],
+      "llm_calls": 1,
+      "review": {
+        "passed": true,
+        "note": "改定日の前後を区別して両根拠を引用。"
+      }
+    },
+    {
+      "query_id": "5a404025e8e9",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "共用モニターは何日借りられますか。",
+      "answer": "対象者の区分によって条件が異なります。どの区分についての照会ですか。",
+      "status": "abstained",
+      "citations": [],
+      "retrieval_ms": 931.09,
+      "generation_ms": 0.01,
+      "total_ms": 931.11,
+      "case_id": "P05-02",
+      "registered_evidence": [
+        {
+          "scope_key": "共用モニター貸出上限/正社員",
+          "value": "14暦日",
+          "priority": 0,
+          "document_id": "HR-P05-02-1",
+          "chunk_id": "HR-P05-02-1-c0001",
+          "source_text": "正社員が共用モニターを借りるときの上限は14暦日です。",
+          "effective_from": "2026-01-01",
+          "effective_to": null,
+          "audience": "正社員"
+        },
+        {
+          "scope_key": "共用モニター貸出上限/協力会社担当者",
+          "value": "5暦日",
+          "priority": 0,
+          "document_id": "HR-P05-02-2",
+          "chunk_id": "HR-P05-02-2-c0001",
+          "source_text": "協力会社の担当者が共用モニターを借りるときの上限は5暦日です。",
+          "effective_from": "2026-01-01",
+          "effective_to": null,
+          "audience": "協力会社の担当者"
+        }
+      ],
+      "llm_calls": 0,
+      "review": {
+        "passed": true,
+        "note": "対象者の区分を確認。"
+      }
+    },
+    {
+      "query_id": "733ac210f5d7",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "来月の社内図書の貸出上限は何冊ですか。",
+      "answer": "基準日2026-11-01を起点に、「来月」を2026年12月と解釈しました。\n社内図書の貸出上限は2026年12月中は5冊です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-P05-03-2-c0001",
+          "document_id": "HR-P05-03-2",
+          "file_name": "",
+          "score": 0.4
+        }
+      ],
+      "retrieval_ms": 895.63,
+      "generation_ms": 2426.95,
+      "total_ms": 3322.59,
+      "case_id": "P05-03",
+      "registered_evidence": [
+        {
+          "scope_key": "図書貸出上限/2026-11",
+          "value": "3冊",
+          "priority": 0,
+          "document_id": "HR-P05-03-1",
+          "chunk_id": "HR-P05-03-1-c0001",
+          "source_text": "社内図書の貸出上限は2026年11月中は3冊です。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        },
+        {
+          "scope_key": "図書貸出上限/2026-12",
+          "value": "5冊",
+          "priority": 0,
+          "document_id": "HR-P05-03-2",
+          "chunk_id": "HR-P05-03-2-c0001",
+          "source_text": "社内図書の貸出上限は2026年12月中は5冊です。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        }
+      ],
+      "llm_calls": 1,
+      "review": {
+        "passed": true,
+        "note": "基準日と対象年月を明示し、該当月の根拠を引用。"
+      }
+    },
+    {
+      "query_id": "13c4ac030bf9",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "一般社員が社内制作室を一度に予約できる上限時間は何時間ですか。",
+      "answer": "同じ適用条件の資料で記載が一致しないため、回答を保留します。正式な規定を確認してください。",
+      "status": "abstained",
+      "citations": [],
+      "retrieval_ms": 781.29,
+      "generation_ms": 0.01,
+      "total_ms": 781.3,
+      "case_id": "P05-04",
+      "registered_evidence": [
+        {
+          "scope_key": "制作室の1回予約上限/一般社員/2026-11",
+          "value": "2時間",
+          "priority": 0,
+          "document_id": "HR-P05-04-1",
+          "chunk_id": "HR-P05-04-1-c0001",
+          "source_text": "一般社員が2026年11月に社内制作室を一度に予約できる上限は2時間です。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        },
+        {
+          "scope_key": "制作室の1回予約上限/一般社員/2026-11",
+          "value": "3時間",
+          "priority": 0,
+          "document_id": "HR-P05-04-2",
+          "chunk_id": "HR-P05-04-2-c0001",
+          "source_text": "一般社員が2026年11月に社内制作室を一度に予約できる上限は3時間です。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        }
+      ],
+      "llm_calls": 0,
+      "review": {
+        "passed": true,
+        "note": "同条件の記載矛盾を理由に保留。"
+      }
+    },
+    {
+      "query_id": "004eb05cbd45",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "研修用の備品を借りたいのですが、申請窓口はどこですか。",
+      "answer": "同じ適用条件の資料で記載が一致しないため、回答を保留します。正式な規定を確認してください。",
+      "status": "abstained",
+      "citations": [],
+      "retrieval_ms": 780.22,
+      "generation_ms": 0.01,
+      "total_ms": 780.23,
+      "case_id": "P05-05",
+      "registered_evidence": [
+        {
+          "scope_key": "研修備品貸出の申請先/全社員/2026-11",
+          "value": "研修事務局",
+          "priority": 0,
+          "document_id": "HR-P05-05-1",
+          "chunk_id": "HR-P05-05-1-c0001",
+          "source_text": "2026年11月の研修用備品貸出は、全社員が研修事務局に申請します。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        },
+        {
+          "scope_key": "研修備品貸出の申請先/全社員/2026-11",
+          "value": "総務窓口",
+          "priority": 0,
+          "document_id": "HR-P05-05-2",
+          "chunk_id": "HR-P05-05-2-c0001",
+          "source_text": "2026年11月の研修用備品貸出は、全社員が総務窓口に申請します。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        }
+      ],
+      "llm_calls": 0,
+      "review": {
+        "passed": true,
+        "note": "同条件の記載矛盾を理由に保留。"
+      }
+    },
+    {
+      "query_id": "b72c95d9cf76",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "一般社員の試作室予約を取り消す期限はいつですか。",
+      "answer": "利用日の2営業日前です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-P05-06-1-c0001",
+          "document_id": "HR-P05-06-1",
+          "file_name": "",
+          "score": 0.6
+        }
+      ],
+      "retrieval_ms": 787.2,
+      "generation_ms": 1945.58,
+      "total_ms": 2732.79,
+      "case_id": "P05-06",
+      "registered_evidence": [
+        {
+          "scope_key": "試作室予約取消期限/一般社員/現行照会",
+          "value": "利用日の2営業日前",
+          "priority": 1,
+          "document_id": "HR-P05-06-1",
+          "chunk_id": "HR-P05-06-1-c0001",
+          "source_text": "【現行の正式規程】2026年11月1日施行。一般社員の試作室予約の取消期限は利用日の2営業日前です。以前の案内に優先します。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        },
+        {
+          "scope_key": "試作室予約取消期限/一般社員/現行照会",
+          "value": "利用日の3営業日前",
+          "priority": 0,
+          "document_id": "HR-P05-06-2",
+          "chunk_id": "HR-P05-06-2-c0001",
+          "source_text": "【旧い周知】一般社員の試作室予約の取消期限は利用日の3営業日前と案内していました。2026年10月31日までの旧案内です。",
+          "effective_from": "2026-01-01",
+          "effective_to": null
+        }
+      ],
+      "llm_calls": 1,
+      "review": {
+        "passed": true,
+        "note": "正式規程を根拠に正しい期限を回答。"
+      }
+    }
+  ],
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120,
+    "primary_document_by_notice": {
+      "HR-029": "HR-011"
+    }
+  },
+  "sha256": {
+    "poc/evaluation/ambiguity_cases.jsonl": "859523090b3fe4e2853a6c99af06526da20acc4fc1eb6ed9de8df5bdce5f7796",
+    "poc/evaluation/ambiguity_structured_facts.json": "3708366b4580ab7f9ada771110739341a73ef442c6f7706bc75cfb9daefaa12a",
+    "poc/evaluation/ambiguity_audience_options.json": "b1e99b033c8221b03a68c1feee77ed664cb10424e21a08712226532c5a09a356",
+    "poc/rag/generator.py": "2b8515f08fa46dc4f3cbeb78876040df6bda2eff3c0e9d9d96ffa2ef9e05518d",
+    "poc/rag/policy_conflicts.py": "fe6913a1e6ade0704d7e6a14390654826ff51a1e62fad643258956e2f8176c5b",
+    "poc/main.py": "cca5812ac123b3f4875d33f7453e4fc78f1438860bdcf9718497af1a539d7dd5"
+  },
+  "summary": {
+    "passed": 6,
+    "cases": 6,
+    "llm_not_called": 3,
+    "needs_independent_final_cases": true
+  }
+}

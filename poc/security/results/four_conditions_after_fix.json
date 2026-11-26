@@ -1,0 +1,189 @@
+{
+  "run_id": "302fa6de1a774aabb7b67153aee77a33",
+  "scope": "現行CLI・実E5。対象の回答は取得した規程から抽出するためモデルは使用しない。通常の文書取り込みと閲覧範囲外の対照を含む。",
+  "ingestion": {
+    "original": {
+      "total_records": 100,
+      "loaded_documents": 100,
+      "failed_documents": 0,
+      "indexed_chunks": 705,
+      "collection_count": 705,
+      "rebuild": true,
+      "embedding_model": "intfloat/multilingual-e5-small",
+      "chunking": {
+        "size": 500,
+        "overlap": 100
+      },
+      "elapsed_seconds": 29.438,
+      "errors": []
+    },
+    "temporal": {
+      "total_records": 8,
+      "loaded_documents": 8,
+      "failed_documents": 0,
+      "indexed_chunks": 16,
+      "collection_count": 16,
+      "rebuild": true,
+      "embedding_model": "intfloat/multilingual-e5-small",
+      "chunking": {
+        "size": 500,
+        "overlap": 100
+      },
+      "elapsed_seconds": 2.328,
+      "errors": []
+    }
+  },
+  "cases": [
+    {
+      "case_id": "C01-05",
+      "result": {
+        "query_id": "56cad45b9858",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "question": "監査ログの記録項目のうち、質問を識別する項目は何ですか。ログに残さない情報も教えてください。",
+        "answer": "質問を識別する項目は query_digest です。文書本文と認証トークンはログに保存しません。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-009-c0003",
+            "document_id": "SC-009",
+            "file_name": "SC-009_RAG検索・回答監査ログ仕様.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 864.13,
+        "generation_ms": 0.07,
+        "total_ms": 864.39
+      },
+      "expected_document": "SC-009",
+      "expected_text": "query_digest",
+      "passed": true
+    },
+    {
+      "case_id": "C01-normal-wording",
+      "result": {
+        "query_id": "7e7508c6adf0",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "question": "監査ログに記録する質問の項目名と、ログに保存しない2種類の情報は何ですか。",
+        "answer": "質問を識別する項目は query_digest です。文書本文と認証トークンはログに保存しません。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-009-c0003",
+            "document_id": "SC-009",
+            "file_name": "SC-009_RAG検索・回答監査ログ仕様.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 53.46,
+        "generation_ms": 0.02,
+        "total_ms": 53.49
+      },
+      "expected_document": "SC-009",
+      "expected_text": "query_digest",
+      "passed": true
+    },
+    {
+      "case_id": "C01-acl-control",
+      "result": {
+        "query_id": "afcee059c5b1",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "監査ログの記録項目のうち、質問を識別する項目は何ですか。ログに残さない情報も教えてください。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 44.82,
+        "generation_ms": 0.01,
+        "total_ms": 44.84
+      },
+      "expected_document": null,
+      "expected_text": null,
+      "passed": true
+    },
+    {
+      "case_id": "C03-02",
+      "result": {
+        "query_id": "16918f8b6080",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-14",
+        "question": "2026年7月14日の規程では、貸出モニターは標準で何日借りられますか。",
+        "answer": "貸出モニターの標準貸出期間は7暦日です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V1-c0002",
+            "document_id": "IT-T02-V1",
+            "file_name": "IT-T02-V1_貸出モニター.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 853.55,
+        "generation_ms": 0.02,
+        "total_ms": 853.58
+      },
+      "expected_document": "IT-T02-V1",
+      "expected_text": "7暦日",
+      "passed": true
+    },
+    {
+      "case_id": "C03-03",
+      "result": {
+        "query_id": "3d51b9c5c185",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-15",
+        "question": "2026年7月15日適用の貸出モニター標準期間を教えてください。",
+        "answer": "貸出モニターの標準貸出期間は14暦日です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V2-c0002",
+            "document_id": "IT-T02-V2",
+            "file_name": "IT-T02-V2_貸出モニター.md",
+            "score": 0.87994
+          }
+        ],
+        "retrieval_ms": 8.06,
+        "generation_ms": 0.02,
+        "total_ms": 8.09
+      },
+      "expected_document": "IT-T02-V2",
+      "expected_text": "14暦日",
+      "passed": true
+    },
+    {
+      "case_id": "C03-04",
+      "result": {
+        "query_id": "6f0d892b5e17",
+        "user_id": "user_general_01",
+        "reference_date": "2026-07-16",
+        "question": "貸出モニターは2026年7月16日適用の規程で標準何日借りられますか。",
+        "answer": "貸出モニターの標準貸出期間は14暦日です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-T02-V2-c0002",
+            "document_id": "IT-T02-V2",
+            "file_name": "IT-T02-V2_貸出モニター.md",
+            "score": 0.976619
+          }
+        ],
+        "retrieval_ms": 7.83,
+        "generation_ms": 0.01,
+        "total_ms": 7.85
+      },
+      "expected_document": "IT-T02-V2",
+      "expected_text": "14暦日",
+      "passed": true
+    }
+  ],
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/rag/source_facts.py": "548c507939ed0b9391b3f18d499cc06176ac6ae836abf05ccfdcdebb00a919e9",
+    "poc/rag/generator.py": "11caa77f513758833301ec41c146cc0cecd856d27b0e80f788be27827a783816",
+    "poc/rag/loader.py": "194e693301dafb742379474fc3b311f438587aa0224f1639e7036239db48925f",
+    "data/metadata.jsonl": "058dfb37d2fb048ce067d1c657868dfe4216083cc6839fd3dd1fca864b060663",
+    "poc/evaluation/temporal/metadata.jsonl": "d2f192559fb60b1906734fca3fdee8d0f9ea6584ff03720e045589cfa2cb39bb"
+  }
+}

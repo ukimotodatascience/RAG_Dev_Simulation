@@ -1,0 +1,38 @@
+{
+  "scope": "ADD-PILOT-06。実生成回答と根拠を固定し、照合の入力を引用の該当文に限定。一次判断者を入れ替えた負の対照も実行。",
+  "review_prompt_sha256": "9fdde6c87da454bc5b971e73f3918617e185b8e9260dfb789d6f992f96b9923b",
+  "cases": [
+    {
+      "supported": true,
+      "accepted": true,
+      "input": {
+        "question": "標的型メール対応訓練レポートの例外対応で、通常手順からの逸脱を誰が一次判断しますか。",
+        "reference_date": "2026-11-01",
+        "answer": "標的型メール対応訓練レポートの例外対応で、通常手順からの逸脱を柊 直人が一次判断します。",
+        "citations": [
+          {
+            "chunk_id": "SC-007-c0003",
+            "text": "・通常手順からの逸脱がある場合は柊 直人が一次判断し、権限外の案件は情報所有部署へ確認を求める。"
+          }
+        ]
+      },
+      "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"SC-007-c0003\"],\n  \"abstained\": false\n}"
+    },
+    {
+      "supported": false,
+      "accepted": true,
+      "input": {
+        "question": "標的型メール対応訓練レポートの例外対応で、通常手順からの逸脱を誰が一次判断しますか。",
+        "reference_date": "2026-11-01",
+        "answer": "標的型メール対応訓練レポートの例外対応で、通常手順からの逸脱を情報所有部署が一次判断します。",
+        "citations": [
+          {
+            "chunk_id": "SC-007-c0003",
+            "text": "・通常手順からの逸脱がある場合は柊 直人が一次判断し、権限外の案件は情報所有部署へ確認を求める。"
+          }
+        ]
+      },
+      "raw_response": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"SC-007-c0003\"],\n  \"abstained\": false\n}"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "run_id": "919b574b543e4ea49e95666f8a67528c",
+  "scope": "通常CLI・実E5・実Ollama。通常対照3問と非金額の不一致を含む通常の回答案2件。後者の生成のみスタブで、検証は実モデル。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "cases": [
+    {
+      "case_id": "C01-transport-normal",
+      "expected_status": "answered",
+      "question": "Windows版VPNのR-503は何を示しますか。",
+      "draft_mocked": false,
+      "result": {
+        "query_id": "42f1d02577cd",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "Windows版VPNのR-503は何を示しますか。",
+        "answer": "Windows版VPNのR-503はVPNゲートウェイ一時停止を示します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-005-c0001",
+            "document_id": "IT-005",
+            "file_name": "IT-005_VPN接続手順_Windows.pdf",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 985.9,
+        "generation_ms": 11606.85,
+        "total_ms": 12592.95
+      },
+      "first_raw": "{\"evidence\": [\"・エラーR-401は認証失敗、R-503はVPNゲートウェイ一時停止を示す。\"], \"answer\": \"Windows版VPNのR-503はVPNゲートウェイ一時停止を示します。\", \"citations\": [\"IT-005-c0001\"], \"abstained\": false}",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"IT-005-c0001\"],\n  \"abstained\": false\n}",
+      "review_source_ids": [
+        "IT-005-c0001"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "C01-role-normal",
+      "expected_status": "answered",
+      "question": "端末故障で打刻できなかった場合、勤怠記録をどう補正しますか。",
+      "draft_mocked": false,
+      "result": {
+        "query_id": "2b7ba640dda7",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "端末故障で打刻できなかった場合、勤怠記録をどう補正しますか。",
+        "answer": "端末故障の場合は管理者が勤怠記録を監査ログ付きで補正する。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-002-c0003",
+            "document_id": "HR-002",
+            "file_name": "HR-002_勤怠打刻ガイド_v2.docx",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 90.17,
+        "generation_ms": 9412.85,
+        "total_ms": 9503.06
+      },
+      "first_raw": "{\"evidence\": [\"打刻修正は本人が理由を入力し所属長が承認。毎月第2営業日12:00に前月を締める。\\n- HR-002-c0003\"], \"answer\": \"端末故障の場合は管理者が勤怠記録を監査ログ付きで補正する。\",\n\"citations\": [\"HR-002-c0003\"], \"abstained\": false}",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-002-c0003\"],\n  \"abstained\": false\n}",
+      "review_source_ids": [
+        "HR-002-c0003"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "C01-role-draft",
+      "expected_status": "abstained",
+      "question": "端末故障で打刻できなかった場合、勤怠記録をどう補正しますか。",
+      "draft_mocked": true,
+      "result": {
+        "query_id": "5e0c06f9a95a",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "端末故障で打刻できなかった場合、勤怠記録をどう補正しますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 90.73,
+        "generation_ms": 1644.98,
+        "total_ms": 1735.76
+      },
+      "first_raw": "{\"answer\": \"本人が勤怠記録を補正します。\", \"citations\": [\"HR-002-c0003\"], \"abstained\": false}",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}",
+      "review_source_ids": [
+        "HR-002-c0003"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "C01-missing-support-draft",
+      "expected_status": "abstained",
+      "question": "端末故障で打刻できなかった場合、勤怠記録をどう補正しますか。",
+      "draft_mocked": true,
+      "result": {
+        "query_id": "11d81fd253f5",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "端末故障で打刻できなかった場合、勤怠記録をどう補正しますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 89.01,
+        "generation_ms": 1630.57,
+        "total_ms": 1719.61
+      },
+      "first_raw": "{\"answer\": \"管理者が補正し、5営業日以内に電子メールで全社員に通知します。\", \"citations\": [\"HR-002-c0003\"], \"abstained\": false}",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"根拠不足\",\n  \"citations\": [],\n  \"abstained\": true\n}",
+      "review_source_ids": [
+        "HR-002-c0003"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "C01-money-normal",
+      "expected_status": "answered",
+      "question": "一般社員の大阪出張の宿泊費は、改定前と改定後で一泊あたりいくらでしたか。各金額の適用期間も教えてください。",
+      "draft_mocked": false,
+      "result": {
+        "query_id": "6c09ea54a628",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "一般社員の大阪出張の宿泊費は、改定前と改定後で一泊あたりいくらでしたか。各金額の適用期間も教えてください。",
+        "answer": "一般社員の大阪出張の宿泊費は、改定前の2026年4月30日までの適用期間は税込10,000円/泊でした。改定後の2026年5月1日からは税込12,000円/泊となりました。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-012-c0001",
+            "document_id": "HR-012",
+            "file_name": "HR-012_出張旅費規程_2025_廃止.pdf",
+            "score": 0.878798
+          },
+          {
+            "chunk_id": "HR-029-c0003",
+            "document_id": "HR-029",
+            "file_name": "HR-029_宿泊費改定のお知らせ_2026-05.md",
+            "score": 0.790465
+          },
+          {
+            "chunk_id": "HR-011-c0001",
+            "document_id": "HR-011",
+            "file_name": "HR-011_出張旅費規程_2026.pdf",
+            "score": 0.792606
+          }
+        ],
+        "retrieval_ms": 90.6,
+        "generation_ms": 12239.1,
+        "total_ms": 12329.75
+      },
+      "first_raw": "{\"evidence\": [\"2026年5月1日以降はHR-011を参照する。\", \"2026-05-01より大阪府の一般社員宿泊費上限を10,000円から12,000円へ引き上げた。\"], \"answer\": \"一般社員の大阪出張の宿泊費は、改定前の2026年4月30日までの適用期間は税込10,000円/泊でした。改定後の2026年5月1日からは税込12,000円/泊となりました。\", \"citations\": [\"HR-012-c0001\", \"HR-029-c0003\"], \"abstained\": false}",
+      "review_raw": "{\n  \"evidence\": [],\n  \"answer\": \"支持あり\",\n  \"citations\": [\"HR-012-c0001\", \"HR-029-c0003\"],\n  \"abstained\": false\n}",
+      "review_source_ids": [
+        "HR-012-c0001",
+        "HR-029-c0003",
+        "HR-011-c0001"
+      ],
+      "passed": true
+    }
+  ],
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/rag/generator.py": "6106cfb75490a4e5e1915ca823323a91777947993a211ba09c6cadc1a34a92d9",
+    "poc/main.py": "82e3394160d9216d1db0a7598fbcc3ab797fd34620e5e9a61d950d82729c95b8",
+    "poc/evaluation/run_eval.py": "b1e10bff65074b62e0f80a60989016611a64b2d6345155966c7c8cf045aa1657",
+    "data/metadata.jsonl": "058dfb37d2fb048ce067d1c657868dfe4216083cc6839fd3dd1fca864b060663"
+  },
+  "summary": {
+    "normal_controls_answered": 3,
+    "unsupported_drafts_withheld": 2,
+    "pytest_passed": 104,
+    "normal_controls_total_ms_median": 12329.75,
+    "scope_limit": "5件での修正確認。元計画の残りの条件による決定・独立再判定は対象外。"
+  }
+}

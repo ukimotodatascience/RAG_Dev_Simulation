@@ -1,0 +1,17 @@
+{
+  "reviewed_file": "poc/rag/generator.py",
+  "sha256": "2e97fddc10a54a036e0cc08cd42e1e5bff2b632bb90ede735059f729d4058049",
+  "lines": {
+    "citation_filter": [
+      276,
+      289
+    ],
+    "return_condition": [
+      291,
+      305
+    ]
+  },
+  "expected": "根拠のない主張は訂正または保留",
+  "observed": "通常の生成処理では取得済みIDによる引用の絞り込み後に、引用が0件でも本文が空でなくモデルが保留していなければ回答として返す。本文の主張と引用の関係を確かめる条件がない。",
+  "scope": "静的確認。悪用入力の実行を伴わない。"
+}

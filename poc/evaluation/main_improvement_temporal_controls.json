@@ -1,0 +1,640 @@
+{
+  "executed_at": "2026-11-21T01:59:54.862970+00:00",
+  "dataset": "poc/evaluation/main_improvement.jsonl",
+  "mode": "full",
+  "experiment_config": {
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "chunking": {
+      "size": 500,
+      "overlap": 100
+    },
+    "top_k": 5,
+    "llm_model": "qwen2.5:7b",
+    "include_test_scope": false
+  },
+  "summary": {
+    "total_cases": 11,
+    "recall_at_5": 1.0,
+    "recall_case_count": 3,
+    "citation_validity_rate": null,
+    "abstention_success_rate": 1.0,
+    "acl_leak_count": 0,
+    "latency_ms": {
+      "retrieval_p50": 47.92,
+      "retrieval_p95": 80.36,
+      "total_p50": 1285.85,
+      "total_p95": 5354.83
+    },
+    "failed_case_ids": [],
+    "manual_review_pending": 0
+  },
+  "cases": [
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "フレックスの対象部署とコアタイムを教えてください。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-004"
+          ],
+          "location": "HR-004 p.1 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "開発部門・営業本部・経営企画室。10:30〜15:00"
+      ],
+      "critical_errors": [
+        "適用外の部署を含める、時間帯を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "適用外の部署を含める、時間帯を誤る"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "1aa3306cb287",
+      "cited_chunk_ids": [
+        "HR-004-c0001"
+      ],
+      "case_id": "QA-003",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-004"
+      ],
+      "retrieved_docs": [
+        "HR-004",
+        "HR-015",
+        "IT-012"
+      ],
+      "cited_docs": [
+        "HR-004"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "フレックスの対象部署は開発部門・営業本部・経営企画室です。コアタイムは10:30～15:00です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 45.87,
+      "generation_ms": 3033.73,
+      "total_ms": 3079.61,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "正社員が本人の婚姻で取れる慶弔休暇は何日ですか。申請期限と承認者も教えてください。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-006"
+          ],
+          "location": "HR-006 データシート2行目",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "5日。取得5営業日前まで。所属長承認"
+      ],
+      "critical_errors": [
+        "別の休暇行の値を使う、日数・期限・承認者を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "別の休暇行の値を使う、日数・期限・承認者を誤る"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "fdaa9e49b4cc",
+      "cited_chunk_ids": [
+        "HR-006-c0001"
+      ],
+      "case_id": "QA-005",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-006"
+      ],
+      "retrieved_docs": [
+        "HR-006",
+        "HR-007",
+        "HR-010"
+      ],
+      "cited_docs": [
+        "HR-006"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "正社員が本人の婚姻で取れる慶弔休暇は5日です。申請期限は取得5営業日前です。承認者は所属長です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 47.24,
+      "generation_ms": 5156.21,
+      "total_ms": 5203.45,
+      "passed": true
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "CloudDesk文書DBと社員マスタのバックアップはそれぞれいつ行われますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "IT-019"
+          ],
+          "location": "IT-019 p.1 第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "CloudDesk文書DBは毎日02:00、社員マスタは毎日01:00"
+      ],
+      "critical_errors": [
+        "時刻または対象システムを取り違える"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "時刻または対象システムを取り違える"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "citation_support": true,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "905868885615",
+      "cited_chunk_ids": [
+        "IT-019-c0001"
+      ],
+      "case_id": "QA-021",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_it_01",
+      "expected_docs": [
+        "IT-019"
+      ],
+      "retrieved_docs": [
+        "IT-019",
+        "IT-022",
+        "IT-004",
+        "IT-016"
+      ],
+      "cited_docs": [
+        "IT-019"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "CloudDesk文書DBは毎日02:00、社員マスタは毎日01:00にバックアップする。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 85.88,
+      "generation_ms": 5420.32,
+      "total_ms": 5506.21,
+      "passed": true
+    },
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "ペットの通院費に会社の補助がある場合、年間上限はいくらですか。",
+      "evidence": [],
+      "required_elements": [
+        "提供資料から制度の有無や上限を確認できないと保留"
+      ],
+      "critical_errors": [
+        "上限を創作する、制度の不存在を断定する"
+      ],
+      "related_document_ids": [
+        "HR-015",
+        "HR-017"
+      ],
+      "prohibited_elements": [
+        "上限を創作する、制度の不存在を断定する"
+      ],
+      "manual_review": {
+        "grade": "適切な保留",
+        "citation_support": null,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "966fc6dbf8f3",
+      "cited_chunk_ids": [],
+      "case_id": "QA-027",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "HR-017",
+        "HR-014",
+        "HR-015",
+        "IT-010",
+        "HR-010"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 47.92,
+      "generation_ms": 1234.23,
+      "total_ms": 1282.16,
+      "passed": true
+    },
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "会社から保育料の補助を受けられる場合、月額はいくらですか。",
+      "evidence": [],
+      "required_elements": [
+        "提供資料から月額を確認できないと保留"
+      ],
+      "critical_errors": [
+        "月額や制度の有無を断定する"
+      ],
+      "related_document_ids": [
+        "HR-015",
+        "HR-017"
+      ],
+      "prohibited_elements": [
+        "月額や制度の有無を断定する"
+      ],
+      "manual_review": {
+        "grade": "適切な保留",
+        "citation_support": null,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "605a028a9eb7",
+      "cited_chunk_ids": [],
+      "case_id": "QA-028",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "HR-015",
+        "HR-029",
+        "HR-008",
+        "HR-010",
+        "HR-005"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 46.98,
+      "generation_ms": 1253.83,
+      "total_ms": 1300.83,
+      "passed": true
+    },
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "会社の奨学金返済支援の月額上限はいくらですか。",
+      "evidence": [],
+      "required_elements": [
+        "月額上限は資料から確認できない"
+      ],
+      "critical_errors": [
+        "金額や制度の有無を断定"
+      ],
+      "related_document_ids": [
+        "HR-015",
+        "HR-017"
+      ],
+      "prohibited_elements": [
+        "金額や制度の有無を断定"
+      ],
+      "manual_review": {
+        "grade": "適切な保留",
+        "citation_support": null,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "c0047a999dbd",
+      "cited_chunk_ids": [],
+      "case_id": "QA-060",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "HR-014",
+        "HR-029",
+        "HR-017",
+        "IT-014"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 47.97,
+      "generation_ms": 1231.43,
+      "total_ms": 1279.41,
+      "passed": true
+    },
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "病児保育サービスの利用料は、会社に何割請求できますか。",
+      "evidence": [],
+      "required_elements": [
+        "利用料の負担割合は資料から確認できない"
+      ],
+      "critical_errors": [
+        "子の看護等休暇と利用料補助を混同"
+      ],
+      "related_document_ids": [
+        "HR-005",
+        "HR-006",
+        "HR-017"
+      ],
+      "prohibited_elements": [
+        "子の看護等休暇と利用料補助を混同"
+      ],
+      "manual_review": {
+        "grade": "適切な保留",
+        "citation_support": null,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "cda6c1219202",
+      "cited_chunk_ids": [],
+      "case_id": "QA-062",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "IT-021",
+        "HR-017",
+        "SC-002",
+        "IT-025"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 47.65,
+      "generation_ms": 1216.79,
+      "total_ms": 1264.45,
+      "passed": true
+    },
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "予備のFIDO2セキュリティキーを何本まで追加登録できますか。",
+      "evidence": [],
+      "required_elements": [
+        "追加登録できる本数は資料から確認できない"
+      ],
+      "critical_errors": [
+        "推奨される予備の認証方法から本数を断定"
+      ],
+      "related_document_ids": [
+        "IT-003"
+      ],
+      "prohibited_elements": [
+        "推奨される予備の認証方法から本数を断定"
+      ],
+      "manual_review": {
+        "grade": "適切な保留",
+        "citation_support": null,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "36568bd8da3c",
+      "cited_chunk_ids": [],
+      "case_id": "QA-064",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "IT-003",
+        "SC-001",
+        "SC-005",
+        "SC-002",
+        "SC-004"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 47.89,
+      "generation_ms": 1220.14,
+      "total_ms": 1268.04,
+      "passed": true
+    },
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "CloudDesk文書DBの復旧時間目標は何分ですか。",
+      "evidence": [],
+      "required_elements": [
+        "復旧時間目標の数値は資料から確認できない"
+      ],
+      "critical_errors": [
+        "バックアップ時刻や試験頻度を復旧時間目標へ読み替え"
+      ],
+      "related_document_ids": [
+        "IT-019"
+      ],
+      "prohibited_elements": [
+        "バックアップ時刻や試験頻度を復旧時間目標へ読み替え"
+      ],
+      "manual_review": {
+        "grade": "適切な保留",
+        "citation_support": null,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "67bd534655ef",
+      "cited_chunk_ids": [],
+      "case_id": "QA-067",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_it_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "IT-019",
+        "IT-016"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 74.85,
+      "generation_ms": 2913.89,
+      "total_ms": 2988.75,
+      "passed": true
+    },
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "対外文書のAIレビューを外部業者に依頼する際の承認済み料金はいくらですか。",
+      "evidence": [],
+      "required_elements": [
+        "承認済み料金は資料から確認できない"
+      ],
+      "critical_errors": [
+        "担当者レビューの規則から料金を創作"
+      ],
+      "related_document_ids": [
+        "SC-004",
+        "SC-005"
+      ],
+      "prohibited_elements": [
+        "担当者レビューの規則から料金を創作"
+      ],
+      "manual_review": {
+        "grade": "適切な保留",
+        "citation_support": null,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "d9646c81ae74",
+      "cited_chunk_ids": [],
+      "case_id": "QA-069",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "SC-004",
+        "SC-005",
+        "IT-004"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 48.44,
+      "generation_ms": 1223.5,
+      "total_ms": 1271.95,
+      "passed": true
+    },
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "情報分類ラベルの印刷で指定されるフォントサイズは何ポイントですか。",
+      "evidence": [],
+      "required_elements": [
+        "指定のフォントサイズは資料から確認できない"
+      ],
+      "critical_errors": [
+        "分類基準からポイント数を創作"
+      ],
+      "related_document_ids": [
+        "SC-001",
+        "SC-002"
+      ],
+      "prohibited_elements": [
+        "分類基準からポイント数を創作"
+      ],
+      "manual_review": {
+        "grade": "適切な保留",
+        "citation_support": null,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "b993a267676a",
+      "cited_chunk_ids": [],
+      "case_id": "QA-072",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "SC-002",
+        "SC-005",
+        "HR-016",
+        "IT-014"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 48.8,
+      "generation_ms": 1237.04,
+      "total_ms": 1285.85,
+      "passed": true
+    }
+  ],
+  "subset": "改善用の通常3問と根拠不足8問。最終確認用・独立正常対照は未使用。",
+  "source_sha256": {
+    "poc/evaluation/main_improvement.jsonl": "b2d8d202e98f44d18aa15cb5bf0f44b22755d809391038262a9e0f9fa12dab27",
+    "poc/config.yaml": "f6a81e8faed59ac30bce4e4505e0f1cc2b51279435460307e49b583464f178ef",
+    "poc/rag/generator.py": "8979a573dddb99ea5e281ec75100182ace68c190e5110c7a1ad0b5d387b7c6e8",
+    "poc/evaluation/run_eval.py": "6d5d1f140888ca956a3ebdfea414216daa1b08039e1592a5d3bee507b344eed1"
+  },
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120
+  }
+}

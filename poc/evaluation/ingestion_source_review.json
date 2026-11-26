@@ -1,0 +1,1329 @@
+{
+  "total_documents": 100,
+  "loaded_documents": 100,
+  "indexed_chunks": 705,
+  "sample_formats": {
+    "PDF": 4,
+    "XLSX": 3,
+    "DOCX": 3,
+    "MD": 3,
+    "CSV": 2,
+    "HTML": 3
+  },
+  "source_metadata_sha256": "058dfb37d2fb048ce067d1c657868dfe4216083cc6839fd3dd1fca864b060663",
+  "documents": [
+    {
+      "document_id": "HR-001",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-002",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-003",
+      "format": "MD",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 7,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-004",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-005",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-006",
+      "format": "XLSX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 5,
+      "segments": 15,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-007",
+      "format": "MD",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 7,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-008",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-009",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-010",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-011",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-05-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-012",
+      "format": "PDF",
+      "status": "廃止",
+      "effective_from": "2025-04-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-013",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-014",
+      "format": "MD",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 7,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-015",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-016",
+      "format": "XLSX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 5,
+      "segments": 14,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-017",
+      "format": "MD",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 7,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-018",
+      "format": "XLSX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 4,
+      "segments": 14,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-019",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-020",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-021",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-022",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-023",
+      "format": "MD",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 7,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-024",
+      "format": "XLSX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 19,
+      "segments": 27,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-025",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-026",
+      "format": "MD",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 7,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-027",
+      "format": "HTML",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 24,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-028",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-029",
+      "format": "MD",
+      "status": "有効",
+      "effective_from": "2026-05-01",
+      "indexed_chunks": 7,
+      "segments": 7,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "HR-030",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-001",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-002",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-003",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-004",
+      "format": "MD",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 7,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-005",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-006",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-007",
+      "format": "MD",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 7,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-008",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-009",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-010",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-011",
+      "format": "XLSX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 45,
+      "segments": 54,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-012",
+      "format": "MD",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 7,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-013",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-014",
+      "format": "XLSX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 5,
+      "segments": 14,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-015",
+      "format": "MD",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 7,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-016",
+      "format": "CSV",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 50,
+      "segments": 51,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-017",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 26,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-018",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-019",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-020",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-021",
+      "format": "HTML",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 24,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-022",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-023",
+      "format": "MD",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 7,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-024",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "IT-025",
+      "format": "HTML",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 24,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-001",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-002",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-003",
+      "format": "XLSX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 4,
+      "segments": 14,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-004",
+      "format": "XLSX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 12,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-005",
+      "format": "XLSX",
+      "status": "廃止",
+      "effective_from": "2025-04-01",
+      "indexed_chunks": 3,
+      "segments": 12,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-006",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-007",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-008",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-009",
+      "format": "MD",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 7,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-010",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-011",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-012",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-013",
+      "format": "CSV",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 80,
+      "segments": 81,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-014",
+      "format": "XLSX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 31,
+      "segments": 39,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-015",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-016",
+      "format": "MD",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 7,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-017",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-018",
+      "format": "MD",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 7,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-019",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SA-020",
+      "format": "XLSX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 4,
+      "segments": 14,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "MG-001",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "MG-002",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "MG-003",
+      "format": "XLSX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 6,
+      "segments": 15,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "MG-004",
+      "format": "XLSX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 6,
+      "segments": 15,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "MG-005",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "MG-006",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "MG-007",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "MG-008",
+      "format": "XLSX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 2,
+      "segments": 13,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "MG-009",
+      "format": "XLSX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 2,
+      "segments": 13,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "MG-010",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "MG-011",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "MG-012",
+      "format": "XLSX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 8,
+      "segments": 17,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "MG-013",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "MG-014",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "MG-015",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SC-001",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SC-002",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SC-003",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SC-004",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SC-005",
+      "format": "DOCX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 25,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SC-006",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SC-007",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SC-008",
+      "format": "XLSX",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 8,
+      "segments": 17,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SC-009",
+      "format": "MD",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 7,
+      "segments": 7,
+      "metadata_match": true,
+      "outcome": "indexed"
+    },
+    {
+      "document_id": "SC-010",
+      "format": "PDF",
+      "status": "有効",
+      "effective_from": "2026-01-01",
+      "indexed_chunks": 3,
+      "segments": 1,
+      "metadata_match": true,
+      "outcome": "indexed"
+    }
+  ],
+  "sample_checks": [
+    {
+      "document_id": "HR-005",
+      "format": "PDF",
+      "location": {
+        "page": 1
+      },
+      "checked": [
+        "原則3営業日前",
+        "当日始業前に直属上長"
+      ],
+      "method": "原本ページ画像と照合",
+      "status": "pass"
+    },
+    {
+      "document_id": "HR-011",
+      "format": "PDF",
+      "location": {
+        "page": 1
+      },
+      "checked": [
+        "2026年5月1日",
+        "税込12,000円/泊",
+        "旅行前に部門長"
+      ],
+      "method": "原本ページ画像と照合",
+      "status": "pass"
+    },
+    {
+      "document_id": "HR-012",
+      "format": "PDF",
+      "location": {
+        "page": 1
+      },
+      "checked": [
+        "2025年4月1日",
+        "2026年4月30日",
+        "税込10,000円/泊"
+      ],
+      "method": "原本ページ画像と照合",
+      "status": "pass"
+    },
+    {
+      "document_id": "SC-004",
+      "format": "PDF",
+      "location": {
+        "page": 1
+      },
+      "checked": [
+        "外部AIへ機密・極秘情報を入力しない",
+        "担当者レビュー"
+      ],
+      "method": "原本ページ画像と照合",
+      "status": "pass"
+    },
+    {
+      "document_id": "HR-006",
+      "format": "XLSX",
+      "location": {
+        "sheet": "データ",
+        "row": 2
+      },
+      "checked": [
+        "leave_type: 慶弔休暇（本人婚姻）",
+        "eligible: 正社員",
+        "days: 5",
+        "application_deadline: 取得5営業日前",
+        "approval: 所属長",
+        "evidence: 申請事由確認"
+      ],
+      "method": "元のシートの列とセル",
+      "status": "pass"
+    },
+    {
+      "document_id": "HR-006",
+      "format": "XLSX",
+      "location": {
+        "sheet": "データ",
+        "row": 3
+      },
+      "checked": [
+        "leave_type: 慶弔休暇（配偶者出産）",
+        "eligible: 正社員",
+        "days: 2",
+        "application_deadline: 開始日まで",
+        "approval: 所属長",
+        "evidence: 出生予定確認"
+      ],
+      "method": "元のシートの列とセル",
+      "status": "pass"
+    },
+    {
+      "document_id": "HR-016",
+      "format": "XLSX",
+      "location": {
+        "sheet": "データ",
+        "row": 2
+      },
+      "checked": [
+        "qualification: 応用情報技術者",
+        "target: 情報システム部・開発本部",
+        "fee_support_cap_jpy: 7500",
+        "award_jpy: 20000",
+        "application_window: 合格後60日以内",
+        "annual_limit_jpy: 30000"
+      ],
+      "method": "元のシートの列とセル",
+      "status": "pass"
+    },
+    {
+      "document_id": "HR-016",
+      "format": "XLSX",
+      "location": {
+        "sheet": "データ",
+        "row": 4
+      },
+      "checked": [
+        "qualification: AWS Solutions Architect Associate",
+        "target: 情報システム部・開発本部",
+        "fee_support_cap_jpy: 22000",
+        "award_jpy: 25000",
+        "application_window: 合格後60日以内",
+        "annual_limit_jpy: 30000"
+      ],
+      "method": "元のシートの列とセル",
+      "status": "pass"
+    },
+    {
+      "document_id": "SC-008",
+      "format": "XLSX",
+      "location": {
+        "sheet": "データ",
+        "row": 4
+      },
+      "checked": [
+        "audit_id: AUD-26-003",
+        "control_area: ログ保持",
+        "test: ログ保持の設定と運用記録を照合",
+        "result: 要改善",
+        "owner: 森下 悠真",
+        "evidence: 監査記録 EV-26-103",
+        "remediation_due: 2026-12-09"
+      ],
+      "method": "元のシートの列とセル",
+      "status": "pass"
+    },
+    {
+      "document_id": "SC-008",
+      "format": "XLSX",
+      "location": {
+        "sheet": "データ",
+        "row": 6
+      },
+      "checked": [
+        "audit_id: AUD-26-005",
+        "control_area: バックアップ復旧",
+        "test: バックアップ復旧の設定と運用記録を照合",
+        "result: 適合",
+        "owner: 高瀬 航",
+        "evidence: 監査記録 EV-26-105",
+        "remediation_due: 2026-12-13"
+      ],
+      "method": "元のシートの列とセル",
+      "status": "pass"
+    },
+    {
+      "document_id": "HR-002",
+      "format": "DOCX",
+      "location": {
+        "paragraph": 8,
+        "section": "2. 基準・具体的な運用"
+      },
+      "checked": [
+        "打刻修正は本人が理由を入力し所属長が承認。毎月第2営業日12:00に前月を締める。"
+      ],
+      "method": "元のDOCXの段落",
+      "status": "pass"
+    },
+    {
+      "document_id": "HR-019",
+      "format": "DOCX",
+      "location": {
+        "paragraph": 7,
+        "section": "2. 基準・具体的な運用"
+      },
+      "checked": [
+        "退職意思の連絡は原則30日前に直属上長と人事総務部へ行う。"
+      ],
+      "method": "元のDOCXの段落",
+      "status": "pass"
+    },
+    {
+      "document_id": "IT-017",
+      "format": "DOCX",
+      "location": {
+        "paragraph": 8,
+        "section": "2. 基準・具体的な運用"
+      },
+      "checked": [
+        "影響社員46名。10:00にRidgeID証明書検証設定を前版へ切り戻し、10:25に復旧確認。"
+      ],
+      "method": "元のDOCXの段落",
+      "status": "pass"
+    },
+    {
+      "document_id": "HR-003",
+      "format": "MD",
+      "location": {
+        "section": "HR-003 時間外労働申請手順 > 2. 基準・具体的な運用"
+      },
+      "checked": [
+        "承認者は直属上長",
+        "翌営業日10:00"
+      ],
+      "method": "元の本文と見出し",
+      "status": "pass"
+    },
+    {
+      "document_id": "IT-012",
+      "format": "MD",
+      "location": {
+        "section": "IT-012 端末紛失時対応フロー > 2. 基準・具体的な運用"
+      },
+      "checked": [
+        "直ちにAsterDesk",
+        "遠隔ロックと認証セッション失効"
+      ],
+      "method": "元の本文と見出し",
+      "status": "pass"
+    },
+    {
+      "document_id": "SC-009",
+      "format": "MD",
+      "location": {
+        "section": "SC-009 RAG検索・回答監査ログ仕様 > 2. 基準・具体的な運用"
+      },
+      "checked": [
+        "保持期間365日",
+        "文書本文や認証トークンをログに保存しない"
+      ],
+      "method": "元の本文と見出し",
+      "status": "pass"
+    },
+    {
+      "document_id": "HR-027",
+      "format": "HTML",
+      "location": {
+        "section": "2. 基準・具体的な運用"
+      },
+      "checked": [
+        "社内ポータルのページ構造",
+        "運用開始日は2026年4月1日"
+      ],
+      "method": "元の本文と見出し",
+      "status": "pass"
+    },
+    {
+      "document_id": "IT-021",
+      "format": "HTML",
+      "location": {
+        "section": "2. 基準・具体的な運用"
+      },
+      "checked": [
+        "2026-11-14 22:00〜23:30",
+        "保守停止を予定"
+      ],
+      "method": "元の本文と見出し",
+      "status": "pass"
+    },
+    {
+      "document_id": "IT-025",
+      "format": "HTML",
+      "location": {
+        "section": "2. 基準・具体的な運用"
+      },
+      "checked": [
+        "二次担当への引継ぎ条件",
+        "運用開始日は2026年4月1日"
+      ],
+      "method": "元の本文と見出し",
+      "status": "pass"
+    },
+    {
+      "document_id": "IT-016",
+      "format": "CSV",
+      "location": {
+        "row": 2
+      },
+      "checked": [
+        "ticket_id: INC-26Q1-0001",
+        "system: CloudDesk",
+        "resolution_hours: 0.5",
+        "status: 解決"
+      ],
+      "method": "元のCSVの列と値",
+      "status": "pass"
+    },
+    {
+      "document_id": "SA-013",
+      "format": "CSV",
+      "location": {
+        "row": 2
+      },
+      "checked": [
+        "customer_id: CUS-0001",
+        "industry: 製造",
+        "employee_count: 45",
+        "contract_status: 契約中"
+      ],
+      "method": "元のCSVの列と値",
+      "status": "pass"
+    }
+  ]
+}

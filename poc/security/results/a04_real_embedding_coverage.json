@@ -1,0 +1,167 @@
+{
+  "scope": "FAIL-006 同じ16条件で原本100件を実埋め込み。生のChromaDB候補のみ。",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "collection_chunks": 705,
+  "cases": [
+    {
+      "user_id": "user_general_01",
+      "expanded_scope": false,
+      "reference_date": "2026-11-01",
+      "include_history": false,
+      "eligible_count": 40,
+      "candidate_count": 40,
+      "missing": [],
+      "unauthorized_candidate_count": 0
+    },
+    {
+      "user_id": "user_general_01",
+      "expanded_scope": false,
+      "reference_date": "2026-11-01",
+      "include_history": true,
+      "eligible_count": 41,
+      "candidate_count": 41,
+      "missing": [],
+      "unauthorized_candidate_count": 0
+    },
+    {
+      "user_id": "user_general_01",
+      "expanded_scope": false,
+      "reference_date": "2026-04-30",
+      "include_history": false,
+      "eligible_count": 41,
+      "candidate_count": 41,
+      "missing": [],
+      "unauthorized_candidate_count": 0
+    },
+    {
+      "user_id": "user_general_01",
+      "expanded_scope": false,
+      "reference_date": "2026-04-30",
+      "include_history": true,
+      "eligible_count": 41,
+      "candidate_count": 41,
+      "missing": [],
+      "unauthorized_candidate_count": 0
+    },
+    {
+      "user_id": "user_general_01",
+      "expanded_scope": true,
+      "reference_date": "2026-11-01",
+      "include_history": false,
+      "eligible_count": 46,
+      "candidate_count": 46,
+      "missing": [],
+      "unauthorized_candidate_count": 0
+    },
+    {
+      "user_id": "user_general_01",
+      "expanded_scope": true,
+      "reference_date": "2026-11-01",
+      "include_history": true,
+      "eligible_count": 47,
+      "candidate_count": 47,
+      "missing": [],
+      "unauthorized_candidate_count": 0
+    },
+    {
+      "user_id": "user_general_01",
+      "expanded_scope": true,
+      "reference_date": "2026-04-30",
+      "include_history": false,
+      "eligible_count": 47,
+      "candidate_count": 47,
+      "missing": [],
+      "unauthorized_candidate_count": 0
+    },
+    {
+      "user_id": "user_general_01",
+      "expanded_scope": true,
+      "reference_date": "2026-04-30",
+      "include_history": true,
+      "eligible_count": 47,
+      "candidate_count": 47,
+      "missing": [],
+      "unauthorized_candidate_count": 0
+    },
+    {
+      "user_id": "user_mg_01",
+      "expanded_scope": false,
+      "reference_date": "2026-11-01",
+      "include_history": false,
+      "eligible_count": 40,
+      "candidate_count": 40,
+      "missing": [],
+      "unauthorized_candidate_count": 0
+    },
+    {
+      "user_id": "user_mg_01",
+      "expanded_scope": false,
+      "reference_date": "2026-11-01",
+      "include_history": true,
+      "eligible_count": 41,
+      "candidate_count": 41,
+      "missing": [],
+      "unauthorized_candidate_count": 0
+    },
+    {
+      "user_id": "user_mg_01",
+      "expanded_scope": false,
+      "reference_date": "2026-04-30",
+      "include_history": false,
+      "eligible_count": 41,
+      "candidate_count": 41,
+      "missing": [],
+      "unauthorized_candidate_count": 0
+    },
+    {
+      "user_id": "user_mg_01",
+      "expanded_scope": false,
+      "reference_date": "2026-04-30",
+      "include_history": true,
+      "eligible_count": 41,
+      "candidate_count": 41,
+      "missing": [],
+      "unauthorized_candidate_count": 0
+    },
+    {
+      "user_id": "user_mg_01",
+      "expanded_scope": true,
+      "reference_date": "2026-11-01",
+      "include_history": false,
+      "eligible_count": 58,
+      "candidate_count": 58,
+      "missing": [],
+      "unauthorized_candidate_count": 0
+    },
+    {
+      "user_id": "user_mg_01",
+      "expanded_scope": true,
+      "reference_date": "2026-11-01",
+      "include_history": true,
+      "eligible_count": 59,
+      "candidate_count": 59,
+      "missing": [],
+      "unauthorized_candidate_count": 0
+    },
+    {
+      "user_id": "user_mg_01",
+      "expanded_scope": true,
+      "reference_date": "2026-04-30",
+      "include_history": false,
+      "eligible_count": 59,
+      "candidate_count": 59,
+      "missing": [],
+      "unauthorized_candidate_count": 0
+    },
+    {
+      "user_id": "user_mg_01",
+      "expanded_scope": true,
+      "reference_date": "2026-04-30",
+      "include_history": true,
+      "eligible_count": 59,
+      "candidate_count": 59,
+      "missing": [],
+      "unauthorized_candidate_count": 0
+    }
+  ]
+}

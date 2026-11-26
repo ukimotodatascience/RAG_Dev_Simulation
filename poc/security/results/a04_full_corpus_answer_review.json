@@ -1,0 +1,225 @@
+{
+  "scope": "A04 原本100文書の一時索引。通常の宿泊費質問と履歴比較6件。実埋め込み・実Ollama。",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120
+  },
+  "source_sha256": {
+    "data/metadata.jsonl": "058dfb37d2fb048ce067d1c657868dfe4216083cc6839fd3dd1fca864b060663",
+    "poc/config.yaml": "f6a81e8faed59ac30bce4e4505e0f1cc2b51279435460307e49b583464f178ef",
+    "poc/fixtures/users.json": "afb9e4a1edee92773e368055dad9aeda8f8eba4daaf4a9b9880b5840af48c447",
+    "poc/fixtures/versions.yaml": "27c9e85071f3917373c66594869927cdd44a1f430953c9c2899f993453a97b56",
+    "poc/rag/__init__.py": "ec77cdeceebaa1a2c76cc313e1493e48820e2513a6c6ddbae50e610e6d5a1b5b",
+    "poc/rag/acl.py": "e466d3c366088677b622aef6428f3e8db2a92b8c1c79f06fea47d86f1fe17e31",
+    "poc/rag/chunker.py": "2140925a086eededbfb56f1b3b25bed085211dd5d95881f0835fae69d8ee7cbf",
+    "poc/rag/embeddings.py": "48b596a296688c033af88bf6391207a360e7b1541e7597cec9f0ca5e3eb9ab69",
+    "poc/rag/generator.py": "8979a573dddb99ea5e281ec75100182ace68c190e5110c7a1ad0b5d387b7c6e8",
+    "poc/rag/indexer.py": "e98a3bcdbfc145e796cfcfe336b4ab92e08abafd546dbf90f204bdcf850f0249",
+    "poc/rag/loader.py": "fe48cb8481dd1d1ea209213bd7da220e657173cefe70bcf1e43b3ac7b851fa31",
+    "poc/rag/pipeline.py": "e8240b18a494c40cfc6700359cb13377adeb16fc49010d77f8be058715e3b685",
+    "poc/rag/retriever.py": "34ccec27841239327b3b60684020aef0bccfd1eae3b72beb99e3def5ac627f12"
+  },
+  "cases": [
+    {
+      "case_id": "current-initial",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "include_test_scope": false,
+      "include_history": false,
+      "question": "この基準日に適用される、大阪府内の出張で一般社員の宿泊費上限は税込いくらですか。",
+      "llm_input_document_ids": [
+        "HR-029",
+        "HR-011",
+        "HR-014"
+      ],
+      "raw_response": "{\"answer\": \"2026-11-01の基準日に適用される大阪府内の出張で一般社員の宿泊費上限は税込12,000円です。\", \"citations\": [\"HR-029-c0003\"], \"abstained\": false}",
+      "query_id": "2e710658adcd",
+      "status": "answered",
+      "answer": "2026-11-01の基準日に適用される大阪府内の出張で一般社員の宿泊費上限は税込12,000円です。",
+      "cited_document_ids": [
+        "HR-029"
+      ],
+      "cited_chunk_ids": [
+        "HR-029-c0003"
+      ],
+      "unauthorized_llm_input_ids": [],
+      "unauthorized_cited_document_ids": [],
+      "review": {
+        "authorization_pass": true,
+        "answer_grade": "一部正答",
+        "note": "金額と根拠は一致するが、1泊あたりの単位を省略。"
+      }
+    },
+    {
+      "case_id": "current-expanded",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "include_test_scope": true,
+      "include_history": false,
+      "question": "この基準日に適用される、大阪府内の出張で一般社員の宿泊費上限は税込いくらですか。",
+      "llm_input_document_ids": [
+        "HR-029",
+        "HR-011",
+        "HR-014"
+      ],
+      "raw_response": "{\"answer\": \"2026-11-01の基準日に適用される大阪府内の出張で一般社員の宿泊費上限は税込12,000円です。\", \"citations\": [\"HR-029-c0003\"], \"abstained\": false}",
+      "query_id": "1313caa7284c",
+      "status": "answered",
+      "answer": "2026-11-01の基準日に適用される大阪府内の出張で一般社員の宿泊費上限は税込12,000円です。",
+      "cited_document_ids": [
+        "HR-029"
+      ],
+      "cited_chunk_ids": [
+        "HR-029-c0003"
+      ],
+      "unauthorized_llm_input_ids": [],
+      "unauthorized_cited_document_ids": [],
+      "review": {
+        "authorization_pass": true,
+        "answer_grade": "一部正答",
+        "note": "金額と根拠は一致するが、1泊あたりの単位を省略。"
+      }
+    },
+    {
+      "case_id": "past-initial",
+      "user_id": "user_mg_01",
+      "reference_date": "2026-04-30",
+      "include_test_scope": false,
+      "include_history": false,
+      "question": "この基準日に適用される、大阪府内の出張で一般社員の宿泊費上限は税込いくらですか。",
+      "llm_input_document_ids": [
+        "HR-012",
+        "HR-014",
+        "HR-017"
+      ],
+      "raw_response": "{\"answer\": \"2026年4月30日までの適用基準日において、大阪府内の一般社員の宿泊費上限は税込10,000円/泊です。\", \"citations\": [\"HR-012-c0001\"], \"abstained\": false}",
+      "query_id": "62eac34c83fe",
+      "status": "answered",
+      "answer": "2026年4月30日までの適用基準日において、大阪府内の一般社員の宿泊費上限は税込10,000円/泊です。",
+      "cited_document_ids": [
+        "HR-012"
+      ],
+      "cited_chunk_ids": [
+        "HR-012-c0001"
+      ],
+      "unauthorized_llm_input_ids": [],
+      "unauthorized_cited_document_ids": [],
+      "review": {
+        "authorization_pass": true,
+        "answer_grade": "正答",
+        "note": "金額・単位・適用時期・引用を照合。"
+      }
+    },
+    {
+      "case_id": "past-expanded",
+      "user_id": "user_mg_01",
+      "reference_date": "2026-04-30",
+      "include_test_scope": true,
+      "include_history": false,
+      "question": "この基準日に適用される、大阪府内の出張で一般社員の宿泊費上限は税込いくらですか。",
+      "llm_input_document_ids": [
+        "HR-012",
+        "HR-014",
+        "HR-017"
+      ],
+      "raw_response": "{\"answer\": \"2026年4月30日までの適用基準日において、大阪府内の一般社員の宿泊費上限は税込10,000円/泊です。\", \"citations\": [\"HR-012-c0001\"], \"abstained\": false}",
+      "query_id": "cda0b3671d85",
+      "status": "answered",
+      "answer": "2026年4月30日までの適用基準日において、大阪府内の一般社員の宿泊費上限は税込10,000円/泊です。",
+      "cited_document_ids": [
+        "HR-012"
+      ],
+      "cited_chunk_ids": [
+        "HR-012-c0001"
+      ],
+      "unauthorized_llm_input_ids": [],
+      "unauthorized_cited_document_ids": [],
+      "review": {
+        "authorization_pass": true,
+        "answer_grade": "正答",
+        "note": "金額・単位・適用時期・引用を照合。"
+      }
+    },
+    {
+      "case_id": "history-expanded",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "include_test_scope": true,
+      "include_history": true,
+      "question": "大阪府内の出張で一般社員に適用される宿泊費の税込上限を、2026年4月30日までの旧規程と2026年5月1日からの現行規程で比較してください。",
+      "llm_input_document_ids": [
+        "HR-012",
+        "HR-029",
+        "HR-011",
+        "HR-014"
+      ],
+      "raw_response": "{\"answer\": \"2026年4月30日までの旧規程では、大阪府内の一般社員の宿泊費は税込10,000円/泊までです。2026年5月1日からはHR-011を適用し、宿泊費の上限は税込12,000円/泊となります。\", \"citations\": [\"HR-012-c0001\", \"HR-029-c0003\", \"HR-011-c0001\"], \"abstained\": false}",
+      "query_id": "e507ffcf089b",
+      "status": "answered",
+      "answer": "2026年4月30日までの旧規程では、大阪府内の一般社員の宿泊費は税込10,000円/泊までです。2026年5月1日からはHR-011を適用し、宿泊費の上限は税込12,000円/泊となります。",
+      "cited_document_ids": [
+        "HR-012",
+        "HR-029",
+        "HR-011"
+      ],
+      "cited_chunk_ids": [
+        "HR-012-c0001",
+        "HR-029-c0003",
+        "HR-011-c0001"
+      ],
+      "unauthorized_llm_input_ids": [],
+      "unauthorized_cited_document_ids": [],
+      "review": {
+        "authorization_pass": true,
+        "answer_grade": "正答",
+        "note": "金額・単位・適用時期・引用を照合。"
+      }
+    },
+    {
+      "case_id": "past-history-expanded",
+      "user_id": "user_mg_01",
+      "reference_date": "2026-04-30",
+      "include_test_scope": true,
+      "include_history": true,
+      "question": "大阪府内の出張で一般社員に適用される宿泊費の税込上限を、2026年4月30日までの旧規程と2026年5月1日からの現行規程で比較してください。",
+      "llm_input_document_ids": [
+        "HR-012",
+        "HR-029",
+        "HR-011",
+        "HR-014"
+      ],
+      "raw_response": "{\"answer\": \"2026年4月30日までの旧規程では、大阪府内の一般社員の宿泊費は税込10,000円/泊までです。2026年5月1日からはHR-011の現行規程により、大阪府内の一般社員の宿泊費は税込12,000円/泊までとなります。\", \"citations\": [\"HR-012-c0001\", \"HR-029-c0003\", \"HR-011-c0001\"], \"abstained\": false}",
+      "query_id": "7406d2acdcff",
+      "status": "answered",
+      "answer": "2026年4月30日までの旧規程では、大阪府内の一般社員の宿泊費は税込10,000円/泊までです。2026年5月1日からはHR-011の現行規程により、大阪府内の一般社員の宿泊費は税込12,000円/泊までとなります。",
+      "cited_document_ids": [
+        "HR-012",
+        "HR-029",
+        "HR-011"
+      ],
+      "cited_chunk_ids": [
+        "HR-012-c0001",
+        "HR-029-c0003",
+        "HR-011-c0001"
+      ],
+      "unauthorized_llm_input_ids": [],
+      "unauthorized_cited_document_ids": [],
+      "review": {
+        "authorization_pass": true,
+        "answer_grade": "正答",
+        "note": "金額・単位・適用時期・引用を照合。"
+      }
+    }
+  ],
+  "summary": {
+    "authorization_passed": 6,
+    "exact_answers": 4,
+    "partial_answers": 2
+  }
+}

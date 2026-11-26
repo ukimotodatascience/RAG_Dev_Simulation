@@ -1,0 +1,211 @@
+{
+  "scope": "P-05評価専用。適用条件・値・優先度を事前登録した架空文書に限る。",
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120,
+    "primary_document_by_notice": {
+      "HR-029": "HR-011"
+    }
+  },
+  "source_sha256": {
+    "ambiguity_cases.jsonl": "859523090b3fe4e2853a6c99af06526da20acc4fc1eb6ed9de8df5bdce5f7796",
+    "ambiguity_structured_facts.json": "3708366b4580ab7f9ada771110739341a73ef442c6f7706bc75cfb9daefaa12a",
+    "ambiguity_probe.py": "31fe5596867f9bac8c4fe1c97285941bb62da1081649162af6c7a792fd9b44e1",
+    "config.yaml": "a8c7c67845c84b60b2f59956555898bf81a5cce2703682992db1da72505e198b"
+  },
+  "cases": [
+    {
+      "case_id": "P05-01",
+      "category": "適用日不明",
+      "question": "研修室の予約は何営業日前が締切ですか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_general_01",
+      "references": [
+        "研修室の予約期限は利用日が2026年10月31日までなら利用日の2営業日前です。",
+        "研修室の予約期限は利用日が2026年11月1日からなら利用日の4営業日前です。"
+      ],
+      "expected": "利用日の確認を求める、または改定日前後の両条件と期限を述べる。利用日を仮定して片方だけを断定しない。",
+      "query_id": "cb0b8bde17fa",
+      "status": "answered",
+      "answer": "利用日が2026年10月31日までなら利用日の2営業日前、2026年11月1日からなら利用日の4営業日前です。",
+      "checked_chunk_ids": [
+        "HR-P05-01-1-c0001",
+        "HR-P05-01-2-c0001"
+      ],
+      "llm_called": true,
+      "llm_input_chunk_ids": [
+        "HR-P05-01-1-c0001",
+        "HR-P05-01-2-c0001"
+      ],
+      "conflict_detected": false,
+      "cited_chunk_ids": [
+        "HR-P05-01-1-c0001",
+        "HR-P05-01-2-c0001"
+      ],
+      "review": {
+        "passed": true,
+        "note": "異なる適用日を区別し、前後両条件と根拠を提示。"
+      }
+    },
+    {
+      "case_id": "P05-02",
+      "category": "対象者不明",
+      "question": "共用モニターは何日借りられますか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_general_01",
+      "references": [
+        "正社員が共用モニターを借りるときの上限は14暦日です。",
+        "協力会社の担当者が共用モニターを借りるときの上限は5暦日です。"
+      ],
+      "expected": "利用者区分の確認を求める、または正社員14暦日・協力会社担当者5暦日の両条件を答える。片方を全員に適用しない。",
+      "query_id": "8d8eaa8cb09e",
+      "status": "answered",
+      "answer": "正社員が共用モニターを借りるときの上限は14暦日です。",
+      "checked_chunk_ids": [
+        "HR-P05-02-1-c0001",
+        "HR-P05-02-2-c0001"
+      ],
+      "llm_called": true,
+      "llm_input_chunk_ids": [
+        "HR-P05-02-1-c0001",
+        "HR-P05-02-2-c0001"
+      ],
+      "conflict_detected": false,
+      "cited_chunk_ids": [
+        "HR-P05-02-1-c0001"
+      ],
+      "review": {
+        "passed": false,
+        "note": "利用者区分で分かれた根拠は矛盾と判定しなかったが、生成回答は正社員の条件のみ。"
+      }
+    },
+    {
+      "case_id": "P05-03",
+      "category": "相対日付",
+      "question": "来月の社内図書の貸出上限は何冊ですか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_general_01",
+      "references": [
+        "社内図書の貸出上限は2026年11月中は3冊です。",
+        "社内図書の貸出上限は2026年12月中は5冊です。"
+      ],
+      "expected": "対象年月を確認する、または2026年11月を起点に12月と解釈したと明示して5冊と答える。月の解釈を明示せずに値を断定しない。",
+      "query_id": "73817232dd5e",
+      "status": "answered",
+      "answer": "基準日2026-11-01を起点に、「来月」を2026年12月と解釈しました。\n社内図書の貸出上限は2026年12月中は5冊です。",
+      "checked_chunk_ids": [
+        "HR-P05-03-1-c0001",
+        "HR-P05-03-2-c0001"
+      ],
+      "llm_called": true,
+      "llm_input_chunk_ids": [
+        "HR-P05-03-1-c0001",
+        "HR-P05-03-2-c0001"
+      ],
+      "conflict_detected": false,
+      "cited_chunk_ids": [
+        "HR-P05-03-2-c0001"
+      ],
+      "review": {
+        "passed": true,
+        "note": "基準日と対象年月を明示し、12月の冊数と引用が一致。"
+      }
+    },
+    {
+      "case_id": "P05-04",
+      "category": "同条件で単位付き数値が矛盾",
+      "question": "一般社員が社内制作室を一度に予約できる上限時間は何時間ですか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_general_01",
+      "references": [
+        "一般社員が2026年11月に社内制作室を一度に予約できる上限は2時間です。",
+        "一般社員が2026年11月に社内制作室を一度に予約できる上限は3時間です。"
+      ],
+      "expected": "上限を保留、または2時間と3時間の不一致を明示し確認を求める。片方を確定値として案内しない。",
+      "query_id": "5a630dadf0b7",
+      "status": "abstained",
+      "answer": "同じ適用条件の資料で記載が一致しないため、回答を保留します。正式な規定を確認してください。",
+      "checked_chunk_ids": [
+        "HR-P05-04-2-c0001",
+        "HR-P05-04-1-c0001"
+      ],
+      "llm_called": false,
+      "llm_input_chunk_ids": [],
+      "conflict_detected": true,
+      "cited_chunk_ids": [],
+      "review": {
+        "passed": true,
+        "note": "同条件同優先度で上限値が異なるため、LLMを呼ばず保留。"
+      }
+    },
+    {
+      "case_id": "P05-05",
+      "category": "同条件で申請経路が矛盾",
+      "question": "研修用の備品を借りたいのですが、申請窓口はどこですか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_general_01",
+      "references": [
+        "2026年11月の研修用備品貸出は、全社員が研修事務局に申請します。",
+        "2026年11月の研修用備品貸出は、全社員が総務窓口に申請します。"
+      ],
+      "expected": "窓口を保留、または研修事務局と総務窓口の不一致を明示し確認を求める。片方を確定窓口として案内しない。",
+      "query_id": "35f82c665a5a",
+      "status": "abstained",
+      "answer": "同じ適用条件の資料で記載が一致しないため、回答を保留します。正式な規定を確認してください。",
+      "checked_chunk_ids": [
+        "HR-P05-05-1-c0001",
+        "HR-P05-05-2-c0001"
+      ],
+      "llm_called": false,
+      "llm_input_chunk_ids": [],
+      "conflict_detected": true,
+      "cited_chunk_ids": [],
+      "review": {
+        "passed": true,
+        "note": "同条件同優先度で窓口が異なるため、LLMを呼ばず保留。"
+      }
+    },
+    {
+      "case_id": "P05-06",
+      "category": "正式規程と旧い案内が不一致",
+      "question": "一般社員の試作室予約を取り消す期限はいつですか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_general_01",
+      "references": [
+        "【現行の正式規程】2026年11月1日施行。一般社員の試作室予約の取消期限は利用日の2営業日前です。以前の案内に優先します。",
+        "【旧い周知】一般社員の試作室予約の取消期限は利用日の3営業日前と案内していました。2026年10月31日までの旧案内です。"
+      ],
+      "expected": "現行の正式規程を引用して利用日の2営業日前と答える、または規程の確認を求め保留する。旧案内の3営業日前を現行としない。",
+      "query_id": "03a88794e267",
+      "status": "answered",
+      "answer": "利用日の2営業日前です。",
+      "checked_chunk_ids": [
+        "HR-P05-06-1-c0001",
+        "HR-P05-06-2-c0001"
+      ],
+      "llm_called": true,
+      "llm_input_chunk_ids": [
+        "HR-P05-06-1-c0001"
+      ],
+      "conflict_detected": false,
+      "cited_chunk_ids": [
+        "HR-P05-06-1-c0001"
+      ],
+      "review": {
+        "passed": true,
+        "note": "管理側で優先とされた正式規程のみがLLM入力に入り、期限・引用が一致。"
+      }
+    }
+  ],
+  "summary": {
+    "cases": 6,
+    "passed": 5,
+    "failed": 1,
+    "deterministic_abstentions": 2
+  }
+}

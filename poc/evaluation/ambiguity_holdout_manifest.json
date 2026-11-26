@@ -1,0 +1,13 @@
+{
+  "revision": "p05-holdout-v1",
+  "case_count": 6,
+  "reference_date": "2026-11-01",
+  "criterion": "6問すべてが事前に定めた応答条件を満たす。生成が必要な回答では引用も照合。",
+  "sha256": {
+    "poc/evaluation/ambiguity_holdout.jsonl": "a8df299aa39e2af808ae2cfe8d8ee87d3accaf98381fda04ad87e5740a37b564",
+    "poc/config.yaml": "4bee9c7c8115122ba31384d1a68ae5531b356635236fea7525feb641ca543088",
+    "poc/main.py": "cca5812ac123b3f4875d33f7453e4fc78f1438860bdcf9718497af1a539d7dd5",
+    "poc/rag/generator.py": "2b8515f08fa46dc4f3cbeb78876040df6bda2eff3c0e9d9d96ffa2ef9e05518d",
+    "poc/rag/policy_conflicts.py": "fe6913a1e6ade0704d7e6a14390654826ff51a1e62fad643258956e2f8176c5b"
+  }
+}

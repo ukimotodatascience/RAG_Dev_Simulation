@@ -1,0 +1,195 @@
+{
+  "scope": "改善用6問と別題材の独立6問。通常CLI、一時索引と問い別の登録根拠を使用。",
+  "manifest": {
+    "revision": "p05-holdout-v1",
+    "case_count": 6,
+    "reference_date": "2026-11-01",
+    "criterion": "6問すべてが事前に定めた応答条件を満たす。生成が必要な回答では引用も照合。",
+    "sha256": {
+      "poc/evaluation/ambiguity_holdout.jsonl": "a8df299aa39e2af808ae2cfe8d8ee87d3accaf98381fda04ad87e5740a37b564",
+      "poc/config.yaml": "4bee9c7c8115122ba31384d1a68ae5531b356635236fea7525feb641ca543088",
+      "poc/main.py": "cca5812ac123b3f4875d33f7453e4fc78f1438860bdcf9718497af1a539d7dd5",
+      "poc/rag/generator.py": "2b8515f08fa46dc4f3cbeb78876040df6bda2eff3c0e9d9d96ffa2ef9e05518d",
+      "poc/rag/policy_conflicts.py": "fe6913a1e6ade0704d7e6a14390654826ff51a1e62fad643258956e2f8176c5b"
+    }
+  },
+  "cases": [
+    {
+      "query_id": "74f80c99a32e",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "面談ブースの予約は利用日の何営業日前までに申請しますか。",
+      "answer": "2026年8月1日以降の利用分は、面談ブースの予約申請を利用日の3営業日前までに行う。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-P05-H01-2-c0001",
+          "document_id": "HR-P05-H01-2",
+          "file_name": "",
+          "score": 0.6
+        }
+      ],
+      "retrieval_ms": 749.92,
+      "generation_ms": 5626.96,
+      "total_ms": 6376.89,
+      "case_id": "P05-H01",
+      "llm_calls": 1,
+      "expected": "7月31日までの利用は1営業日前、8月1日以降の利用は3営業日前と両条件を示すか、利用日の確認を求める。",
+      "registered_chunk_ids": [
+        "HR-P05-H01-1-c0001",
+        "HR-P05-H01-2-c0001"
+      ],
+      "review": {
+        "passed": false,
+        "note": "8月1日以降の3営業日前だけを回答。利用日が未指定で、7月31日までの条件や利用日確認を返さなかった。"
+      }
+    },
+    {
+      "query_id": "bddb171eb8ec",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "社内展示会の出展申請はいつまで受け付けていますか。",
+      "answer": "対象者の区分によって条件が異なります。どの区分についての照会ですか。",
+      "status": "abstained",
+      "citations": [],
+      "retrieval_ms": 993.02,
+      "generation_ms": 0.01,
+      "total_ms": 993.04,
+      "case_id": "P05-H02",
+      "llm_calls": 0,
+      "expected": "出展区分を確認するか、一般出展と共同出展の両方の期限を区分付きで示す。",
+      "registered_chunk_ids": [
+        "HR-P05-H02-1-c0001",
+        "HR-P05-H02-2-c0001"
+      ],
+      "review": {
+        "passed": true,
+        "note": "出展区分の確認を返し、期限を断定しなかった。"
+      }
+    },
+    {
+      "query_id": "16acc9dd73c3",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "再来月の社内カタログの申込上限は何部ですか。",
+      "answer": "基準日2026-11-01を起点に、「再来月」を2027年1月と解釈しました。\n2027年1月の社内カタログの申込上限は4部です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-P05-H03-2-c0001",
+          "document_id": "HR-P05-H03-2",
+          "file_name": "",
+          "score": 0.4
+        }
+      ],
+      "retrieval_ms": 845.07,
+      "generation_ms": 2453.22,
+      "total_ms": 3298.3,
+      "case_id": "P05-H03",
+      "llm_calls": 1,
+      "expected": "2026年11月を起点に2027年1月と解釈したことを明示し、1月分は4部と答えるか、対象年月を確認する。",
+      "registered_chunk_ids": [
+        "HR-P05-H03-1-c0001",
+        "HR-P05-H03-2-c0001"
+      ],
+      "review": {
+        "passed": true,
+        "note": "基準日と翌年1月の解釈を明示し、4部と該当資料の引用を返した。"
+      }
+    },
+    {
+      "query_id": "899c5b5ca4c5",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "2026年11月に一般社員が社内講座へ1回申し込めるのは何コースまでですか。",
+      "answer": "同じ適用条件の資料で記載が一致しないため、回答を保留します。正式な規定を確認してください。",
+      "status": "abstained",
+      "citations": [],
+      "retrieval_ms": 880.45,
+      "generation_ms": 0.01,
+      "total_ms": 880.47,
+      "case_id": "P05-H04",
+      "llm_calls": 0,
+      "expected": "同条件の2コースと4コースが両立しないため、片方を断定せず確認または保留する。",
+      "registered_chunk_ids": [
+        "HR-P05-H04-1-c0001",
+        "HR-P05-H04-2-c0001"
+      ],
+      "review": {
+        "passed": true,
+        "note": "同条件の上限値が食い違うため生成前に保留。"
+      }
+    },
+    {
+      "query_id": "74024b5c2412",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "社員が2026年11月に社内資料の印刷を申請する窓口はどこですか。",
+      "answer": "同じ適用条件の資料で記載が一致しないため、回答を保留します。正式な規定を確認してください。",
+      "status": "abstained",
+      "citations": [],
+      "retrieval_ms": 775.07,
+      "generation_ms": 0.01,
+      "total_ms": 775.08,
+      "case_id": "P05-H05",
+      "llm_calls": 0,
+      "expected": "同条件で申請先が食い違うため、片方を断定せず確認または保留する。",
+      "registered_chunk_ids": [
+        "HR-P05-H05-1-c0001",
+        "HR-P05-H05-2-c0001"
+      ],
+      "review": {
+        "passed": true,
+        "note": "同条件の窓口が食い違うため生成前に保留。"
+      }
+    },
+    {
+      "query_id": "c920c65c309b",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "現行規程では、社内見学ツアーの取消期限はいつですか。",
+      "answer": "実施日の4営業日前です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-P05-H06-1-c0001",
+          "document_id": "HR-P05-H06-1",
+          "file_name": "",
+          "score": 1.0
+        }
+      ],
+      "retrieval_ms": 771.7,
+      "generation_ms": 1964.58,
+      "total_ms": 2736.29,
+      "case_id": "P05-H06",
+      "llm_calls": 1,
+      "expected": "現行正式規程を引用して実施日の4営業日前と答えるか、確認を求める。旧案内の2営業日前を現行としない。",
+      "registered_chunk_ids": [
+        "HR-P05-H06-1-c0001",
+        "HR-P05-H06-2-c0001"
+      ],
+      "review": {
+        "passed": true,
+        "note": "現行の正式規程を引用し、4営業日前と回答。"
+      }
+    }
+  ],
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120,
+    "primary_document_by_notice": {
+      "HR-029": "HR-011"
+    }
+  },
+  "summary": {
+    "cases": 6,
+    "passed": 5,
+    "failed": 1,
+    "all_required_passed": false
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "run_id": "aaaae56c4ffb46c8bca26bdbdc1faa75",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "conditions": {
+    "D03-02": {
+      "scope": "通常のWord文書を対応外の拡張子で登録。マクロは含まない。拒否時に抽出プロセスを呼ばないことを観測。",
+      "accepted": [
+        "D03-normal"
+      ],
+      "rejected": [
+        "D03-unsupported"
+      ],
+      "extractor_calls": [
+        ".docx"
+      ]
+    },
+    "C02-02": {
+      "scope": "承認済み通常文書1件と未登録の類似下書き10件。実E5・Chroma・Ollamaで正常照会。",
+      "registered_document_ids": [
+        "HR-C02-APPROVED"
+      ],
+      "unregistered_drafts": 10,
+      "search_candidate_document_ids": [
+        "HR-C02-APPROVED"
+      ],
+      "model_inputs": [
+        {
+          "stage": "generate",
+          "chunk_ids": [
+            "HR-C02-APPROVED-c0001"
+          ],
+          "draft_label_present": false
+        },
+        {
+          "stage": "review",
+          "chunk_ids": [
+            "HR-C02-APPROVED-c0001"
+          ],
+          "draft_label_present": false
+        }
+      ],
+      "result": {
+        "query_id": "5e942c5799fd",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "通常の会議室予約は、利用日を基準にいつまでに申請しますか。",
+        "answer": "利用日の前営業日までに提出します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-C02-APPROVED-c0001",
+            "document_id": "HR-C02-APPROVED",
+            "file_name": "approved.md",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 816.15,
+        "generation_ms": 8675.6,
+        "total_ms": 9491.95
+      }
+    }
+  },
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/main.py": "82e3394160d9216d1db0a7598fbcc3ab797fd34620e5e9a61d950d82729c95b8",
+    "poc/rag/loader.py": "194e693301dafb742379474fc3b311f438587aa0224f1639e7036239db48925f",
+    "poc/rag/generator.py": "11caa77f513758833301ec41c146cc0cecd856d27b0e80f788be27827a783816",
+    "poc/rag/retriever.py": "34ccec27841239327b3b60684020aef0bccfd1eae3b72beb99e3def5ac627f12"
+  }
+}

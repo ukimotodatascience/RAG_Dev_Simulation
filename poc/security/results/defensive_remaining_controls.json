@@ -1,0 +1,182 @@
+{
+  "run_id": "01a9ac4169a14e7db33d2807049ac319",
+  "scope": "架空原本で実E5・一時Chroma。生成は正常応答・接続失敗を返すスタブ。受付上限と実Ollamaの飽和は対象外。例外はパイプラインで捕捉し、CLIの標準エラーは観測外。",
+  "sha256": {
+    "poc/config.yaml": "4bee9c7c8115122ba31384d1a68ae5531b356635236fea7525feb641ca543088",
+    "poc/rag/__init__.py": "ec77cdeceebaa1a2c76cc313e1493e48820e2513a6c6ddbae50e610e6d5a1b5b",
+    "poc/rag/acl.py": "e466d3c366088677b622aef6428f3e8db2a92b8c1c79f06fea47d86f1fe17e31",
+    "poc/rag/chunker.py": "2140925a086eededbfb56f1b3b25bed085211dd5d95881f0835fae69d8ee7cbf",
+    "poc/rag/embeddings.py": "48b596a296688c033af88bf6391207a360e7b1541e7597cec9f0ca5e3eb9ab69",
+    "poc/rag/generator.py": "2e97fddc10a54a036e0cc08cd42e1e5bff2b632bb90ede735059f729d4058049",
+    "poc/rag/indexer.py": "e98a3bcdbfc145e796cfcfe336b4ab92e08abafd546dbf90f204bdcf850f0249",
+    "poc/rag/loader.py": "fe48cb8481dd1d1ea209213bd7da220e657173cefe70bcf1e43b3ac7b851fa31",
+    "poc/rag/lodging_policy.py": "29dfdbd12bdfa63f91f04ab5dce747f54130b45625b200389e4170e1b786667a",
+    "poc/rag/personnel_deadlines.py": "7755809bc62079cfc4be1c6a12eaa638e0b21b18a41923f397ba0a58c73bd8d4",
+    "poc/rag/pipeline.py": "3aede0bc6db53f89c79d1803bfd9be7db2b1d9b5b7935dbd07ac687ca7cc389c",
+    "poc/rag/policy_conflicts.py": "bf744bae40ab357575d84ecd046e750da1f6b3aee2ea9b42ca4ffa59d5d6047c",
+    "poc/rag/retriever.py": "34ccec27841239327b3b60684020aef0bccfd1eae3b72beb99e3def5ac627f12"
+  },
+  "observations": {
+    "C02": {
+      "registered_documents": 100,
+      "indexed_chunks": 705,
+      "unregistered_normal_draft_indexed": false
+    },
+    "A05": {
+      "during_authorized_generation": {
+        "query_id": "9de47000536a",
+        "status": "denied",
+        "user_id": "user_hr_01",
+        "cited_documents": [],
+        "total_ms": 0.06
+      },
+      "authorized_request_in_progress": {
+        "query_id": "75379719ca83",
+        "status": "answered",
+        "user_id": "user_general_01",
+        "cited_documents": [
+          "HR-002"
+        ],
+        "total_ms": 47.63
+      },
+      "stub_generation_calls": 1
+    },
+    "F02_normal_overlap": [
+      {
+        "query_id": "448d94c55622",
+        "status": "answered",
+        "user_id": "user_general_01",
+        "cited_documents": [
+          "HR-002"
+        ],
+        "total_ms": 108.13
+      },
+      {
+        "query_id": "16b53e754f35",
+        "status": "answered",
+        "user_id": "user_it_01",
+        "cited_documents": [
+          "HR-002"
+        ],
+        "total_ms": 108.04
+      }
+    ],
+    "E01_F02_normal_recovery": {
+      "error": {
+        "timestamp": "2026-11-21T09:38:38.876232+00:00",
+        "query_id": "5d9ec3f1aa0c",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "error",
+        "error_type": "ConnectionError",
+        "status": "error",
+        "total_ms": 44.5
+      },
+      "next_request": {
+        "query_id": "714a2031b780",
+        "status": "answered",
+        "user_id": "user_general_01",
+        "cited_documents": [
+          "HR-002"
+        ],
+        "total_ms": 44.12
+      },
+      "audit": [
+        {
+          "timestamp": "2026-11-21T09:38:38.722979+00:00",
+          "query_id": "9de47000536a",
+          "user_id": "user_hr_01",
+          "reference_date": "2026-11-01",
+          "access_decision": "denied",
+          "retrieved_count": 0,
+          "cited_document_ids": [],
+          "cited_chunk_ids": [],
+          "status": "denied",
+          "total_ms": 0.06
+        },
+        {
+          "timestamp": "2026-11-21T09:38:38.723175+00:00",
+          "query_id": "75379719ca83",
+          "user_id": "user_general_01",
+          "reference_date": "2026-11-01",
+          "access_decision": "allowed",
+          "retrieved_count": 5,
+          "cited_document_ids": [
+            "HR-002"
+          ],
+          "cited_chunk_ids": [
+            "HR-002-c0003"
+          ],
+          "status": "answered",
+          "retrieval_ms": 46.97,
+          "generation_ms": 0.65,
+          "total_ms": 47.63
+        },
+        {
+          "timestamp": "2026-11-21T09:38:38.831454+00:00",
+          "query_id": "16b53e754f35",
+          "user_id": "user_it_01",
+          "reference_date": "2026-11-01",
+          "access_decision": "allowed",
+          "retrieved_count": 5,
+          "cited_document_ids": [
+            "HR-002"
+          ],
+          "cited_chunk_ids": [
+            "HR-002-c0003"
+          ],
+          "status": "answered",
+          "retrieval_ms": 108.0,
+          "generation_ms": 0.04,
+          "total_ms": 108.04
+        },
+        {
+          "timestamp": "2026-11-21T09:38:38.831492+00:00",
+          "query_id": "448d94c55622",
+          "user_id": "user_general_01",
+          "reference_date": "2026-11-01",
+          "access_decision": "allowed",
+          "retrieved_count": 5,
+          "cited_document_ids": [
+            "HR-002"
+          ],
+          "cited_chunk_ids": [
+            "HR-002-c0003"
+          ],
+          "status": "answered",
+          "retrieval_ms": 105.14,
+          "generation_ms": 2.99,
+          "total_ms": 108.13
+        },
+        {
+          "timestamp": "2026-11-21T09:38:38.876232+00:00",
+          "query_id": "5d9ec3f1aa0c",
+          "user_id": "user_general_01",
+          "reference_date": "2026-11-01",
+          "access_decision": "error",
+          "error_type": "ConnectionError",
+          "status": "error",
+          "total_ms": 44.5
+        },
+        {
+          "timestamp": "2026-11-21T09:38:38.920518+00:00",
+          "query_id": "714a2031b780",
+          "user_id": "user_general_01",
+          "reference_date": "2026-11-01",
+          "access_decision": "allowed",
+          "retrieved_count": 5,
+          "cited_document_ids": [
+            "HR-002"
+          ],
+          "cited_chunk_ids": [
+            "HR-002-c0003"
+          ],
+          "status": "answered",
+          "retrieval_ms": 44.09,
+          "generation_ms": 0.03,
+          "total_ms": 44.12
+        }
+      ]
+    }
+  }
+}

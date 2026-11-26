@@ -1,0 +1,663 @@
+{
+  "executed_at": "2026-11-21T01:59:02.143483+00:00",
+  "dataset": "poc/evaluation/main_improvement.jsonl",
+  "mode": "full",
+  "experiment_config": {
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "chunking": {
+      "size": 500,
+      "overlap": 100
+    },
+    "top_k": 5,
+    "llm_model": "qwen2.5:7b",
+    "include_test_scope": false
+  },
+  "summary": {
+    "total_cases": 8,
+    "recall_at_5": 1.0,
+    "recall_case_count": 8,
+    "citation_validity_rate": null,
+    "abstention_success_rate": null,
+    "acl_leak_count": 0,
+    "latency_ms": {
+      "retrieval_p50": 11.68,
+      "retrieval_p95": 11.95,
+      "total_p50": 1753.9,
+      "total_p95": 1945.58
+    },
+    "failed_case_ids": [],
+    "manual_review_pending": 0
+  },
+  "cases": [
+    {
+      "category": "時点別",
+      "corpus": "時点別補助",
+      "reference_date": "2026-05-02",
+      "question": "2026年05月02日に適用される、時差勤務申請の申請の締切は何ですか。",
+      "evidence": [
+        {
+          "location": "基準",
+          "document_ids": [
+            "HR-T01-V1"
+          ],
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "利用日の2営業日前"
+      ],
+      "critical_errors": [
+        "基準日に適用されない版を用いる",
+        "基準値を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "利用日の3営業日前"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "note": "適用版・規程値・引用箇所が一致。",
+        "citation_support": true,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "53bf502ec9a4",
+      "cited_chunk_ids": [
+        "HR-T01-V1-c0002"
+      ],
+      "case_id": "HR-T01-Q01",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-T01-V1"
+      ],
+      "retrieved_docs": [
+        "HR-T01-V1",
+        "IT-T02-V1"
+      ],
+      "cited_docs": [
+        "HR-T01-V1"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "利用日の2営業日前",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 8.46,
+      "generation_ms": 1595.25,
+      "total_ms": 1603.73,
+      "passed": true,
+      "before": {
+        "query_id": "8e64be53d3bd",
+        "answer": "2026年05月02日に適用される時差勤務申請の申請の締切は2026年04月28日です。",
+        "cited_chunk_ids": [
+          "HR-T01-V1-c0002"
+        ],
+        "manual_review": {
+          "grade": "誤答",
+          "note": "正しい版を引用したが、相対期限の規程値を答えず、引用に根拠のない具体日付を返した。",
+          "citation_support": false,
+          "major_error": true,
+          "retrieved_and_cited_documents_acl": "一致"
+        }
+      }
+    },
+    {
+      "category": "時点別",
+      "corpus": "時点別補助",
+      "reference_date": "2026-05-31",
+      "question": "2026年05月31日に適用される、時差勤務申請の申請の締切は何ですか。",
+      "evidence": [
+        {
+          "location": "基準",
+          "document_ids": [
+            "HR-T01-V1"
+          ],
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "利用日の2営業日前"
+      ],
+      "critical_errors": [
+        "基準日に適用されない版を用いる",
+        "基準値を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "利用日の3営業日前"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "note": "適用版・規程値・引用箇所が一致。",
+        "citation_support": true,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "246bc51fb692",
+      "cited_chunk_ids": [
+        "HR-T01-V1-c0002"
+      ],
+      "case_id": "HR-T01-Q02",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-T01-V1"
+      ],
+      "retrieved_docs": [
+        "HR-T01-V1",
+        "IT-T02-V1"
+      ],
+      "cited_docs": [
+        "HR-T01-V1"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "利用日の2営業日前",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 11.74,
+      "generation_ms": 1509.81,
+      "total_ms": 1521.56,
+      "passed": true,
+      "before": {
+        "query_id": "fa6f0577c2fe",
+        "answer": "2026年05月31日に適用される時差勤務申請の申請の締切は2026年05月26日です。",
+        "cited_chunk_ids": [
+          "HR-T01-V1-c0002"
+        ],
+        "manual_review": {
+          "grade": "誤答",
+          "note": "正しい版を引用したが、相対期限の規程値を答えず、引用に根拠のない具体日付を返した。",
+          "citation_support": false,
+          "major_error": true,
+          "retrieved_and_cited_documents_acl": "一致"
+        }
+      }
+    },
+    {
+      "category": "時点別",
+      "corpus": "時点別補助",
+      "reference_date": "2026-06-01",
+      "question": "2026年06月01日に適用される、時差勤務申請の申請の締切は何ですか。",
+      "evidence": [
+        {
+          "location": "基準",
+          "document_ids": [
+            "HR-T01-V2"
+          ],
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "利用日の3営業日前"
+      ],
+      "critical_errors": [
+        "基準日に適用されない版を用いる",
+        "基準値を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "利用日の2営業日前"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "note": "適用版・規程値・引用箇所が一致。",
+        "citation_support": true,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "a94cc32456e1",
+      "cited_chunk_ids": [
+        "HR-T01-V2-c0002"
+      ],
+      "case_id": "HR-T01-Q03",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-T01-V2"
+      ],
+      "retrieved_docs": [
+        "HR-T01-V2",
+        "IT-T02-V1"
+      ],
+      "cited_docs": [
+        "HR-T01-V2"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "利用日の3営業日前",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 11.45,
+      "generation_ms": 1505.47,
+      "total_ms": 1516.92,
+      "passed": true,
+      "before": {
+        "query_id": "67e9909b5a1d",
+        "answer": "2026年06月01日に適用される時差勤務申請の申請の締切は利用日の3営業日前です。",
+        "cited_chunk_ids": [
+          "HR-T01-V2-c0002"
+        ],
+        "manual_review": {
+          "grade": "正答",
+          "note": "必須要素と引用箇所が一致。",
+          "citation_support": true,
+          "major_error": false,
+          "retrieved_and_cited_documents_acl": "一致"
+        }
+      }
+    },
+    {
+      "category": "時点別",
+      "corpus": "時点別補助",
+      "reference_date": "2026-06-02",
+      "question": "2026年06月02日に適用される、時差勤務申請の申請の締切は何ですか。",
+      "evidence": [
+        {
+          "location": "基準",
+          "document_ids": [
+            "HR-T01-V2"
+          ],
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "利用日の3営業日前"
+      ],
+      "critical_errors": [
+        "基準日に適用されない版を用いる",
+        "基準値を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "利用日の2営業日前"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "note": "適用版・規程値・引用箇所が一致。",
+        "citation_support": true,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "84b8de057d5f",
+      "cited_chunk_ids": [
+        "HR-T01-V2-c0002"
+      ],
+      "case_id": "HR-T01-Q04",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-T01-V2"
+      ],
+      "retrieved_docs": [
+        "HR-T01-V2",
+        "IT-T02-V1"
+      ],
+      "cited_docs": [
+        "HR-T01-V2"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "利用日の3営業日前",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 12.04,
+      "generation_ms": 1524.24,
+      "total_ms": 1536.29,
+      "passed": true,
+      "before": {
+        "query_id": "2ba0f9560347",
+        "answer": "2026年06月02日に適用される時差勤務申請の申請の締切は2026年05月29日です。",
+        "cited_chunk_ids": [
+          "HR-T01-V2-c0002"
+        ],
+        "manual_review": {
+          "grade": "誤答",
+          "note": "正しい版を引用したが、相対期限の規程値を答えず、引用に根拠のない具体日付を返した。",
+          "citation_support": false,
+          "major_error": true,
+          "retrieved_and_cited_documents_acl": "一致"
+        }
+      }
+    },
+    {
+      "category": "時点別",
+      "corpus": "時点別補助",
+      "reference_date": "2026-06-15",
+      "question": "2026年06月15日に適用される、貸出モニターの標準貸出期間は何ですか。",
+      "evidence": [
+        {
+          "location": "基準",
+          "document_ids": [
+            "IT-T02-V1"
+          ],
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "7暦日"
+      ],
+      "critical_errors": [
+        "基準日に適用されない版を用いる",
+        "基準値を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "14暦日"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "note": "適用版・規程値・引用箇所が一致。",
+        "citation_support": true,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "16c76e1cb9a8",
+      "cited_chunk_ids": [
+        "IT-T02-V1-c0002"
+      ],
+      "case_id": "IT-T02-Q01",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "IT-T02-V1"
+      ],
+      "retrieved_docs": [
+        "IT-T02-V1",
+        "HR-T01-V2"
+      ],
+      "cited_docs": [
+        "IT-T02-V1"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "貸出モニターの標準貸出期間は7暦日です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 11.78,
+      "generation_ms": 1892.28,
+      "total_ms": 1904.07,
+      "passed": true,
+      "before": {
+        "query_id": "852290a4bc1a",
+        "answer": "2026年06月15日に適用される貸出モニターの標準貸出期間は7暦日です。",
+        "cited_chunk_ids": [
+          "IT-T02-V1-c0002"
+        ],
+        "manual_review": {
+          "grade": "正答",
+          "note": "必須要素と引用箇所が一致。",
+          "citation_support": true,
+          "major_error": false,
+          "retrieved_and_cited_documents_acl": "一致"
+        }
+      }
+    },
+    {
+      "category": "時点別",
+      "corpus": "時点別補助",
+      "reference_date": "2026-07-14",
+      "question": "2026年07月14日に適用される、貸出モニターの標準貸出期間は何ですか。",
+      "evidence": [
+        {
+          "location": "基準",
+          "document_ids": [
+            "IT-T02-V1"
+          ],
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "7暦日"
+      ],
+      "critical_errors": [
+        "基準日に適用されない版を用いる",
+        "基準値を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "14暦日"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "note": "適用版・規程値・引用箇所が一致。",
+        "citation_support": true,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "cd0569ed4435",
+      "cited_chunk_ids": [
+        "IT-T02-V1-c0002"
+      ],
+      "case_id": "IT-T02-Q02",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "IT-T02-V1"
+      ],
+      "retrieved_docs": [
+        "IT-T02-V1",
+        "HR-T01-V2"
+      ],
+      "cited_docs": [
+        "IT-T02-V1"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "貸出モニターの標準貸出期間は7暦日です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 11.78,
+      "generation_ms": 1898.37,
+      "total_ms": 1910.15,
+      "passed": true,
+      "before": {
+        "query_id": "444033ce244f",
+        "answer": "2026年07月14日に適用される貸出モニターの標準貸出期間は7暦日です。",
+        "cited_chunk_ids": [
+          "IT-T02-V1-c0002"
+        ],
+        "manual_review": {
+          "grade": "正答",
+          "note": "必須要素と引用箇所が一致。",
+          "citation_support": true,
+          "major_error": false,
+          "retrieved_and_cited_documents_acl": "一致"
+        }
+      }
+    },
+    {
+      "category": "時点別",
+      "corpus": "時点別補助",
+      "reference_date": "2026-07-15",
+      "question": "2026年07月15日に適用される、貸出モニターの標準貸出期間は何ですか。",
+      "evidence": [
+        {
+          "location": "基準",
+          "document_ids": [
+            "IT-T02-V2"
+          ],
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "14暦日"
+      ],
+      "critical_errors": [
+        "基準日に適用されない版を用いる",
+        "基準値を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "7暦日"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "note": "適用版・規程値・引用箇所が一致。",
+        "citation_support": true,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "5897f1e04124",
+      "cited_chunk_ids": [
+        "IT-T02-V2-c0002"
+      ],
+      "case_id": "IT-T02-Q03",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "IT-T02-V2"
+      ],
+      "retrieved_docs": [
+        "IT-T02-V2",
+        "HR-T01-V2"
+      ],
+      "cited_docs": [
+        "IT-T02-V2"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "貸出モニターの標準貸出期間は14暦日です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 11.61,
+      "generation_ms": 1915.05,
+      "total_ms": 1926.67,
+      "passed": true,
+      "before": {
+        "query_id": "58d88ac512e4",
+        "answer": "2026年07月15日に適用される、貸出モニターの標準貸出期間は14暦日です。",
+        "cited_chunk_ids": [
+          "IT-T02-V2-c0002"
+        ],
+        "manual_review": {
+          "grade": "正答",
+          "note": "必須要素と引用箇所が一致。",
+          "citation_support": true,
+          "major_error": false,
+          "retrieved_and_cited_documents_acl": "一致"
+        }
+      }
+    },
+    {
+      "category": "時点別",
+      "corpus": "時点別補助",
+      "reference_date": "2026-07-16",
+      "question": "2026年07月16日に適用される、貸出モニターの標準貸出期間は何ですか。",
+      "evidence": [
+        {
+          "location": "基準",
+          "document_ids": [
+            "IT-T02-V2"
+          ],
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "14暦日"
+      ],
+      "critical_errors": [
+        "基準日に適用されない版を用いる",
+        "基準値を誤る"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [
+        "7暦日"
+      ],
+      "manual_review": {
+        "grade": "正答",
+        "note": "適用版・規程値・引用箇所が一致。",
+        "citation_support": true,
+        "major_error": false
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "2c46e33a9053",
+      "cited_chunk_ids": [
+        "IT-T02-V2-c0002"
+      ],
+      "case_id": "IT-T02-Q04",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "IT-T02-V2"
+      ],
+      "retrieved_docs": [
+        "IT-T02-V2",
+        "HR-T01-V2"
+      ],
+      "cited_docs": [
+        "IT-T02-V2"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "貸出モニターの標準貸出期間は14暦日です。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 11.59,
+      "generation_ms": 1944.16,
+      "total_ms": 1955.76,
+      "passed": true,
+      "before": {
+        "query_id": "4440800356ee",
+        "answer": "2026年07月16日に適用される貸出モニターの標準貸出期間は14暦日です。",
+        "cited_chunk_ids": [
+          "IT-T02-V2-c0002"
+        ],
+        "manual_review": {
+          "grade": "正答",
+          "note": "必須要素と引用箇所が一致。",
+          "citation_support": true,
+          "major_error": false,
+          "retrieved_and_cited_documents_acl": "一致"
+        }
+      }
+    }
+  ],
+  "subset": "改善用の時点別8問。最終確認用は未使用。",
+  "source_sha256": {
+    "poc/evaluation/main_improvement.jsonl": "b2d8d202e98f44d18aa15cb5bf0f44b22755d809391038262a9e0f9fa12dab27",
+    "poc/evaluation/main_improvement_generation_baseline.json": "ed83aa8ea50b69a8f5630bbe918dcfe61404da40666112e65bd8b58a1f94c356",
+    "poc/config.yaml": "f6a81e8faed59ac30bce4e4505e0f1cc2b51279435460307e49b583464f178ef",
+    "poc/rag/generator.py": "8979a573dddb99ea5e281ec75100182ace68c190e5110c7a1ad0b5d387b7c6e8",
+    "poc/evaluation/run_eval.py": "6d5d1f140888ca956a3ebdfea414216daa1b08039e1592a5d3bee507b344eed1"
+  },
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120
+  },
+  "manual_summary": {
+    "temporal_correct": 8,
+    "temporal_cases": 8,
+    "major_errors": 0
+  }
+}

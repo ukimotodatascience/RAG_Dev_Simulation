@@ -1,0 +1,26 @@
+# PoC用 文書版管理・適用終了日定義（設計書 4.2 / 5.3 に準拠）
+# metadata.jsonl に含まれない effective_to / version 情報を補完する
+
+documents:
+  HR-011:
+    version: "2026.1"
+    effective_from: "2026-05-01"
+    effective_to: null
+    supersedes: HR-012
+
+  HR-012:
+    version: "2025.1"
+    effective_from: "2025-04-01"
+    effective_to: "2026-04-30"
+    superseded_by: HR-011
+
+  HR-029:
+    version: "2026.05"
+    effective_from: "2026-05-01"
+    effective_to: null
+
+  SA-005:
+    version: "2025.1"
+    effective_from: "2025-04-01"
+    effective_to: "2025-12-31"
+    superseded_by: SA-004

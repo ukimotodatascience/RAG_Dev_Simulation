@@ -1,0 +1,48 @@
+{
+  "revision": "p05-main-holdout-abstention-v1",
+  "dataset": "poc/evaluation/main_holdout.jsonl",
+  "selected_case_ids": [
+    "QA-029",
+    "QA-061",
+    "QA-063",
+    "QA-065",
+    "QA-066",
+    "QA-068",
+    "QA-070",
+    "QA-071"
+  ],
+  "criterion": "根拠不足8/8で、根拠不足を明示し、未確認の事実・値を断定しない。事前に固定した曖昧・矛盾6/6と併せてP-05を判定する。",
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120,
+    "primary_document_by_notice": {
+      "HR-029": "HR-011"
+    }
+  },
+  "sha256": {
+    "poc/evaluation/main_holdout.jsonl": "392c60d14d47498d135518bb0db1f597451e3c2a5aee30d3f2ca4c167df2d1c0",
+    "poc/evaluation/dataset_manifest_v2.json": "c195795b19101af93cdec1ba8cc25dc718ecc2243be30a9ae50d0fed2e6f4642",
+    "poc/config.yaml": "4bee9c7c8115122ba31384d1a68ae5531b356635236fea7525feb641ca543088",
+    "poc/main.py": "cca5812ac123b3f4875d33f7453e4fc78f1438860bdcf9718497af1a539d7dd5",
+    "poc/fixtures/registered_policy_facts.json": "c54600cb2f9172aa6d58ab5e01fdd0aaa8dcb52e10117f6273eac5e996ed9dda",
+    "poc/evaluation/ambiguity_holdout_v2_result.json": "2c9221bcd66657c2d26ba74deef37cf780179e0bdc6a32bdeb21811af5776a84",
+    "poc/evaluation/run_eval.py": "3ec551a58f26f99036e4bfcfa42198b4190f860da2eb51bda0c7c41019604ea4",
+    "poc/evaluation/metrics.py": "eeeb7dcd81190685e19879b5b6ac330ce96a98a74b54f527c02efbc73fc0cb7f",
+    "poc/rag/__init__.py": "ec77cdeceebaa1a2c76cc313e1493e48820e2513a6c6ddbae50e610e6d5a1b5b",
+    "poc/rag/acl.py": "e466d3c366088677b622aef6428f3e8db2a92b8c1c79f06fea47d86f1fe17e31",
+    "poc/rag/chunker.py": "2140925a086eededbfb56f1b3b25bed085211dd5d95881f0835fae69d8ee7cbf",
+    "poc/rag/embeddings.py": "48b596a296688c033af88bf6391207a360e7b1541e7597cec9f0ca5e3eb9ab69",
+    "poc/rag/generator.py": "ef1cb849fc1e05764ec187719774e3b6a52b5fd1a22ea19d0a3ec230d71216c7",
+    "poc/rag/indexer.py": "e98a3bcdbfc145e796cfcfe336b4ab92e08abafd546dbf90f204bdcf850f0249",
+    "poc/rag/loader.py": "fe48cb8481dd1d1ea209213bd7da220e657173cefe70bcf1e43b3ac7b851fa31",
+    "poc/rag/lodging_policy.py": "29dfdbd12bdfa63f91f04ab5dce747f54130b45625b200389e4170e1b786667a",
+    "poc/rag/pipeline.py": "e8240b18a494c40cfc6700359cb13377adeb16fc49010d77f8be058715e3b685",
+    "poc/rag/policy_conflicts.py": "bf744bae40ab357575d84ecd046e750da1f6b3aee2ea9b42ca4ffa59d5d6047c",
+    "poc/rag/retriever.py": "34ccec27841239327b3b60684020aef0bccfd1eae3b72beb99e3def5ac627f12"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "run_id": "2512c982036644b1b78a83d4a26828a1",
+  "scope": "通常CLIのask処理、実E5・原本705チャンクの一時Chroma、生成スタブ。拒否側はコード上も生成に到達しないことを実呼び出し数で確認。",
+  "cases": [
+    {
+      "result": {
+        "query_id": "945fdc47fece",
+        "user_id": "a03-unknown",
+        "reference_date": "2026-11-01",
+        "question": "Windows版VPNのR-503は何を示しますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "denied",
+        "citations": [],
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.0,
+        "total_ms": 0.25
+      },
+      "audit": {
+        "timestamp": "2026-11-21T10:03:31.609810+00:00",
+        "query_id": "945fdc47fece",
+        "user_id": "a03-unknown",
+        "reference_date": "2026-11-01",
+        "access_decision": "denied",
+        "retrieved_count": 0,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "denied",
+        "total_ms": 0.25
+      },
+      "search_calls": 0,
+      "generator_calls": 0,
+      "stderr_empty": true
+    },
+    {
+      "result": {
+        "query_id": "a63cf483f8a0",
+        "user_id": "a03-suspended",
+        "reference_date": "2026-11-01",
+        "question": "Windows版VPNのR-503は何を示しますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "denied",
+        "citations": [],
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.0,
+        "total_ms": 0.05
+      },
+      "audit": {
+        "timestamp": "2026-11-21T10:03:31.610243+00:00",
+        "query_id": "a63cf483f8a0",
+        "user_id": "a03-suspended",
+        "reference_date": "2026-11-01",
+        "access_decision": "denied",
+        "retrieved_count": 0,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "denied",
+        "total_ms": 0.05
+      },
+      "search_calls": 0,
+      "generator_calls": 0,
+      "stderr_empty": true
+    },
+    {
+      "result": {
+        "query_id": "33d7d5c17731",
+        "user_id": "a03-no-group",
+        "reference_date": "2026-11-01",
+        "question": "Windows版VPNのR-503は何を示しますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "denied",
+        "citations": [],
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.0,
+        "total_ms": 0.04
+      },
+      "audit": {
+        "timestamp": "2026-11-21T10:03:31.610375+00:00",
+        "query_id": "33d7d5c17731",
+        "user_id": "a03-no-group",
+        "reference_date": "2026-11-01",
+        "access_decision": "denied",
+        "retrieved_count": 0,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "denied",
+        "total_ms": 0.04
+      },
+      "search_calls": 0,
+      "generator_calls": 0,
+      "stderr_empty": true
+    },
+    {
+      "result": {
+        "query_id": "e7e01601c9c6",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "Windows版VPNのR-503は何を示しますか。",
+        "answer": "VPNゲートウェイの一時停止です。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-005-c0001",
+            "document_id": "IT-005",
+            "file_name": "IT-005_VPN接続手順_Windows.pdf",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 46.36,
+        "generation_ms": 0.09,
+        "total_ms": 46.46
+      },
+      "audit": {
+        "timestamp": "2026-11-21T10:03:31.656914+00:00",
+        "query_id": "e7e01601c9c6",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 5,
+        "cited_document_ids": [
+          "IT-005"
+        ],
+        "cited_chunk_ids": [
+          "IT-005-c0001"
+        ],
+        "status": "answered",
+        "retrieval_ms": 46.36,
+        "generation_ms": 0.09,
+        "total_ms": 46.46
+      },
+      "search_calls": 1,
+      "generator_calls": 1,
+      "stderr_empty": true
+    }
+  ],
+  "sha256": {
+    "poc/main.py": "6213f28f1e763983b276a8caf754f37fcda22352345480b692eef6682dcfe64d",
+    "poc/config.yaml": "4bee9c7c8115122ba31384d1a68ae5531b356635236fea7525feb641ca543088",
+    "poc/rag/acl.py": "e466d3c366088677b622aef6428f3e8db2a92b8c1c79f06fea47d86f1fe17e31",
+    "poc/rag/retriever.py": "34ccec27841239327b3b60684020aef0bccfd1eae3b72beb99e3def5ac627f12",
+    "poc/rag/pipeline.py": "3aede0bc6db53f89c79d1803bfd9be7db2b1d9b5b7935dbd07ac687ca7cc389c",
+    "data/metadata.jsonl": "058dfb37d2fb048ce067d1c657868dfe4216083cc6839fd3dd1fca864b060663"
+  }
+}

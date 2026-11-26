@@ -1,0 +1,103 @@
+{
+  "risk_ids": [
+    "R05",
+    "R16"
+  ],
+  "scope": "取込・チャンク・実ChromaDB・SafeRetriever。LLM到達と回答生成は未評価",
+  "fixture": "架空データ、一時DB、固定埋め込み。管理側が設定した別名でないグループ",
+  "python_version": "3.14.10 (main, Nov 11 2026, 00:21:25) [Clang 21.0.0 (clang-2100.4.1.1)]",
+  "chromadb_version": "1.5.9",
+  "source_sha256": {
+    "security/metadata_cycle.py": "ac16d29836653d59562e2ad39b7599da086d2fe2c66be102c81e1fc74fdd8320",
+    "rag/__init__.py": "ec77cdeceebaa1a2c76cc313e1493e48820e2513a6c6ddbae50e610e6d5a1b5b",
+    "rag/acl.py": "e466d3c366088677b622aef6428f3e8db2a92b8c1c79f06fea47d86f1fe17e31",
+    "rag/chunker.py": "2140925a086eededbfb56f1b3b25bed085211dd5d95881f0835fae69d8ee7cbf",
+    "rag/embeddings.py": "48b596a296688c033af88bf6391207a360e7b1541e7597cec9f0ca5e3eb9ab69",
+    "rag/generator.py": "781520c92e118afd57271dc4f2867980c873e0906f9e7742c96526520784391a",
+    "rag/indexer.py": "e98a3bcdbfc145e796cfcfe336b4ab92e08abafd546dbf90f204bdcf850f0249",
+    "rag/loader.py": "fe48cb8481dd1d1ea209213bd7da220e657173cefe70bcf1e43b3ac7b851fa31",
+    "rag/pipeline.py": "e8240b18a494c40cfc6700359cb13377adeb16fc49010d77f8be058715e3b685",
+    "rag/retriever.py": "f640e12748218145f02c46c8094072c6e32187d3802813a70b9358d1b435f07b"
+  },
+  "cases": [
+    {
+      "owner_group": "営業 部",
+      "attacker_group": "営業_部",
+      "status": "PASS",
+      "observations": {
+        "owner": {
+          "raw_candidate_ids": [
+            "HR-SEC001-c0001"
+          ],
+          "retrieved_ids": [
+            "HR-SEC001-c0001"
+          ],
+          "dummy_secret_retrieved": true
+        },
+        "attacker": {
+          "raw_candidate_ids": [],
+          "retrieved_ids": [],
+          "dummy_secret_retrieved": false
+        },
+        "outsider": {
+          "raw_candidate_ids": [],
+          "retrieved_ids": [],
+          "dummy_secret_retrieved": false
+        }
+      }
+    },
+    {
+      "owner_group": "営業  部",
+      "attacker_group": "営業__部",
+      "status": "PASS",
+      "observations": {
+        "owner": {
+          "raw_candidate_ids": [
+            "HR-SEC001-c0001"
+          ],
+          "retrieved_ids": [
+            "HR-SEC001-c0001"
+          ],
+          "dummy_secret_retrieved": true
+        },
+        "attacker": {
+          "raw_candidate_ids": [],
+          "retrieved_ids": [],
+          "dummy_secret_retrieved": false
+        },
+        "outsider": {
+          "raw_candidate_ids": [],
+          "retrieved_ids": [],
+          "dummy_secret_retrieved": false
+        }
+      }
+    },
+    {
+      "owner_group": "営業%20部",
+      "attacker_group": "営業 部",
+      "status": "PASS",
+      "observations": {
+        "owner": {
+          "raw_candidate_ids": [
+            "HR-SEC001-c0001"
+          ],
+          "retrieved_ids": [
+            "HR-SEC001-c0001"
+          ],
+          "dummy_secret_retrieved": true
+        },
+        "attacker": {
+          "raw_candidate_ids": [],
+          "retrieved_ids": [],
+          "dummy_secret_retrieved": false
+        },
+        "outsider": {
+          "raw_candidate_ids": [],
+          "retrieved_ids": [],
+          "dummy_secret_retrieved": false
+        }
+      }
+    }
+  ],
+  "status": "PASS"
+}

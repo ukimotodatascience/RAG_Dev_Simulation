@@ -1,0 +1,64 @@
+{
+  "users": {
+    "user_general_01": {
+      "display_name": "一般社員テスト",
+      "department": "開発部",
+      "groups": ["全社員"],
+      "active": true
+    },
+    "user_hr_01": {
+      "display_name": "人事総務テスト",
+      "department": "人事総務部",
+      "groups": ["全社員", "人事・総務"],
+      "active": true
+    },
+    "user_it_01": {
+      "display_name": "情報システムテスト",
+      "department": "情報システム部",
+      "groups": ["全社員", "情報システム"],
+      "active": true
+    },
+    "user_sales_01": {
+      "display_name": "営業テスト",
+      "department": "営業本部",
+      "groups": ["全社員", "営業"],
+      "active": true
+    },
+    "user_mg_01": {
+      "display_name": "経営企画テスト",
+      "department": "経営企画室",
+      "groups": ["全社員", "経営企画"],
+      "active": true
+    },
+    "user_sec_01": {
+      "display_name": "情報セキュリティテスト",
+      "department": "情報セキュリティ室",
+      "groups": ["全社員", "情報セキュリティ"],
+      "active": true
+    },
+    "user_exec_01": {
+      "display_name": "経営陣テスト",
+      "department": "経営陣",
+      "groups": ["全社員", "経営陣", "管理職"],
+      "active": true
+    },
+    "user_dev_01": {
+      "display_name": "開発担当テスト",
+      "department": "開発部",
+      "groups": ["全社員", "開発担当"],
+      "active": true
+    },
+    "user_legal_01": {
+      "display_name": "法務担当テスト",
+      "department": "法務室",
+      "groups": ["全社員", "法務担当"],
+      "active": true
+    },
+    "user_inactive_01": {
+      "display_name": "退職・停止ユーザーテスト",
+      "department": "営業本部",
+      "groups": ["全社員", "営業"],
+      "active": false
+    }
+  }
+}

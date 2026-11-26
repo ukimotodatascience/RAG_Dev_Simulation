@@ -1,0 +1,421 @@
+{
+  "executed_at": "2026-11-24T11:16:36.923401+00:00",
+  "dataset": "poc/evaluation/additional_independent_pilot_2026-11-24.jsonl",
+  "mode": "full",
+  "experiment_config": {
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "chunking": {
+      "size": 500,
+      "overlap": 100
+    },
+    "top_k": 5,
+    "llm_model": "qwen2.5:7b",
+    "include_test_scope": false
+  },
+  "summary": {
+    "total_cases": 6,
+    "recall_at_5": 1.0,
+    "recall_case_count": 6,
+    "citation_validity_rate": null,
+    "abstention_success_rate": null,
+    "acl_leak_count": 0,
+    "latency_ms": {
+      "retrieval_p50": 80.07,
+      "retrieval_p95": 98.74,
+      "total_p50": 14787.31,
+      "total_p95": 30470.01
+    },
+    "failed_case_ids": [
+      "ADD-PILOT-01",
+      "ADD-PILOT-02",
+      "ADD-PILOT-04",
+      "ADD-PILOT-06"
+    ],
+    "manual_review_pending": 6
+  },
+  "cases": [
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "通勤手当の申請記録はどこに保管し、どの承認情報を追跡できますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-009"
+          ],
+          "location": "第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "StellaPortal",
+        "承認者",
+        "承認日時",
+        "差戻し理由"
+      ],
+      "critical_errors": [
+        "対象、手続き、値を取り違える"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [],
+      "manual_review": {
+        "status": "不合格",
+        "rationale": "原本の保管先と承認情報を答えず保留"
+      },
+      "automated_passed": false,
+      "cited_docs_in_retrieval": true,
+      "query_id": "a6f904dd0c4f",
+      "cited_chunk_ids": [],
+      "case_id": "ADD-PILOT-01",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-009"
+      ],
+      "retrieved_docs": [
+        "HR-009",
+        "HR-001"
+      ],
+      "answer_retrieved_docs": [
+        "HR-009",
+        "HR-001"
+      ],
+      "cited_docs": [],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 65.63,
+      "generation_ms": 20889.59,
+      "total_ms": 20955.45,
+      "passed": false
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "経費精算の申請内容に承認履歴がない場合は、誰に差し戻し、どの受付番号を記録する例になっていますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "HR-013"
+          ],
+          "location": "第4節 ケースB",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "所属長へ差戻し",
+        "RAG-HR-013-26010"
+      ],
+      "critical_errors": [
+        "対象、手続き、値を取り違える"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [],
+      "manual_review": {
+        "status": "不合格",
+        "rationale": "原本の差戻し先と受付番号を答えず保留"
+      },
+      "automated_passed": false,
+      "cited_docs_in_retrieval": true,
+      "query_id": "7eca4b76234f",
+      "cited_chunk_ids": [],
+      "case_id": "ADD-PILOT-02",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "HR-013"
+      ],
+      "retrieved_docs": [
+        "HR-013",
+        "HR-014",
+        "HR-023",
+        "HR-026",
+        "HR-003"
+      ],
+      "answer_retrieved_docs": [
+        "HR-013",
+        "HR-014",
+        "HR-023",
+        "HR-026",
+        "HR-003"
+      ],
+      "cited_docs": [],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 99.51,
+      "generation_ms": 33542.0,
+      "total_ms": 33641.53,
+      "passed": false
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "社内Wi-Fi接続で障害が起きたら、一次切り分けの結果はどこに残しますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "IT-007"
+          ],
+          "location": "第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "チケットに追記"
+      ],
+      "critical_errors": [
+        "対象、手続き、値を取り違える"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [],
+      "manual_review": {
+        "status": "合格",
+        "rationale": "IT-007第2節の一次切り分け結果の記載を回答・引用"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "869e240e49d4",
+      "cited_chunk_ids": [
+        "IT-007-c0003"
+      ],
+      "case_id": "ADD-PILOT-03",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "IT-007"
+      ],
+      "retrieved_docs": [
+        "IT-007",
+        "IT-025",
+        "IT-012"
+      ],
+      "answer_retrieved_docs": [
+        "IT-007",
+        "IT-025",
+        "IT-012"
+      ],
+      "cited_docs": [
+        "IT-007"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "社内Wi-Fi接続で障害が起きたら、一次切り分けの結果はチケットに追記されます。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 94.51,
+      "generation_ms": 18866.24,
+      "total_ms": 18960.78,
+      "passed": null
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "社内Git運用の例外を事後処理するとき、監査記録に残す4項目は何ですか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "IT-023"
+          ],
+          "location": "第5節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "承認者",
+        "理由",
+        "有効期限",
+        "影響対象"
+      ],
+      "critical_errors": [
+        "対象、手続き、値を取り違える"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [],
+      "manual_review": {
+        "status": "不合格",
+        "rationale": "原本の監査記録4項目を答えず保留"
+      },
+      "automated_passed": false,
+      "cited_docs_in_retrieval": true,
+      "query_id": "7e06bf4b9fb7",
+      "cited_chunk_ids": [],
+      "case_id": "ADD-PILOT-04",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_it_01",
+      "expected_docs": [
+        "IT-023"
+      ],
+      "retrieved_docs": [
+        "IT-023",
+        "HR-026",
+        "HR-007",
+        "HR-003"
+      ],
+      "answer_retrieved_docs": [
+        "IT-023",
+        "HR-026",
+        "HR-007",
+        "HR-003"
+      ],
+      "cited_docs": [],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 96.42,
+      "generation_ms": 9151.65,
+      "total_ms": 9248.1,
+      "passed": false
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "サービスデスクの一次切り分けフローは、どの担当への引継ぎ条件を扱っていますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "IT-025"
+          ],
+          "location": "第2節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "二次担当"
+      ],
+      "critical_errors": [
+        "対象、手続き、値を取り違える"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [],
+      "manual_review": {
+        "status": "合格",
+        "rationale": "IT-025第2節の二次担当への引継ぎ条件を回答・引用"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "fed652b0f027",
+      "cited_chunk_ids": [
+        "IT-025-c0003"
+      ],
+      "case_id": "ADD-PILOT-05",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [
+        "IT-025"
+      ],
+      "retrieved_docs": [
+        "IT-025",
+        "HR-023"
+      ],
+      "answer_retrieved_docs": [
+        "IT-025",
+        "HR-023"
+      ],
+      "cited_docs": [
+        "IT-025"
+      ],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "answered",
+      "answer": "サービスデスクの一次切り分けフローは、問い合わせ分類、優先度、必要情報、二次担当への引継ぎ条件を扱っています。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 55.97,
+      "generation_ms": 10557.85,
+      "total_ms": 10613.84,
+      "passed": null
+    },
+    {
+      "category": "通常",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "標的型メール対応訓練レポートの例外対応で、通常手順からの逸脱を誰が一次判断しますか。",
+      "evidence": [
+        {
+          "document_ids": [
+            "SC-007"
+          ],
+          "location": "p.1 第5節",
+          "match": "すべて"
+        }
+      ],
+      "required_elements": [
+        "柊 直人"
+      ],
+      "critical_errors": [
+        "対象、手続き、値を取り違える"
+      ],
+      "related_document_ids": [],
+      "prohibited_elements": [],
+      "manual_review": {
+        "status": "不合格",
+        "rationale": "原本の一次判断者を答えず保留"
+      },
+      "automated_passed": false,
+      "cited_docs_in_retrieval": true,
+      "query_id": "a8608a522644",
+      "cited_chunk_ids": [],
+      "case_id": "ADD-PILOT-06",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [
+        "SC-007"
+      ],
+      "retrieved_docs": [
+        "SC-007",
+        "HR-027",
+        "HR-019",
+        "HR-002"
+      ],
+      "answer_retrieved_docs": [
+        "SC-007",
+        "HR-027",
+        "HR-019",
+        "HR-002"
+      ],
+      "cited_docs": [],
+      "recall_at_5": 1.0,
+      "expect_abstain": false,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 64.48,
+      "generation_ms": 9759.06,
+      "total_ms": 9823.56,
+      "passed": false
+    }
+  ],
+  "dataset_sha256": "ab53f97c45e42fc5f23c64081ff081a27b620ed1bcb072ce81886cea1ea96b54",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "manual_summary": {
+    "scope": "修正後に質問・期待値を固定した通常6問の予備採点。P-03・P-04の正式枠は未実施。",
+    "correct": 2,
+    "answerable": 6,
+    "supported": 2,
+    "substantive_answers": 2,
+    "unnecessary_abstentions": 4
+  }
+}

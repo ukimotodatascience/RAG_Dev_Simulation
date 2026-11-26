@@ -1,0 +1,21 @@
+{
+  "run_id": "os-observation-preflight-2026-11-24",
+  "scope": "通常ケース3件に向けた観測環境の事前確認",
+  "condition_ids": [
+    "D03-01",
+    "D03-03",
+    "B04-04"
+  ],
+  "checks": [
+    {
+      "command": "xctrace list templates",
+      "result": "Command Line Tools環境でXcodeが必要と表示され、観測テンプレートを取得できなかった"
+    },
+    {
+      "command": "sudo -n -l",
+      "result": "管理実行の可否確認コマンドが現在の実行環境で拒否された"
+    }
+  ],
+  "measurement": "通信・プロセスの実測なし",
+  "decision": "3条件とも観測不足を維持"
+}

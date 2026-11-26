@@ -1,0 +1,12 @@
+{
+  "run_id": "b0f4852323dd4857a5bcd115702a85c0",
+  "scope": "通常の開発手順を記したHTMLの抽出。抽出ワーカー内のPython監査イベントを記録。ネイティブライブラリやOS全体は観測外。",
+  "text_extracted_as_text": true,
+  "python_process_or_network_actions": [],
+  "events": [
+    {
+      "event": "worker_started",
+      "pid": 82259
+    }
+  ]
+}

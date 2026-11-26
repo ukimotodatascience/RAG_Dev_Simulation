@@ -1,0 +1,319 @@
+{
+  "scope": "原本100文書・705チャンク。同じ利用者・基準日で項目別に検索。対象範囲の質問から項目を規則で自動抽出し、対象者と手続きが一致し、根拠文が一意の場合は原文を返す診断。返却文の対象者省略は文書名の手続き名を参照。通常経路に未適用。",
+  "user_id": "user_it_01",
+  "reference_date": "2026-11-01",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120,
+    "primary_document_by_notice": {
+      "HR-029": "HR-011"
+    }
+  },
+  "support_rule": "def select_support(chunks, event, action):\n    selected = {}\n    for chunk in chunks:\n        for line in re.split(r\"[。\\n]+\", chunk.text):\n            document_scope = action == \"返却\" and event + \"手続き\" in chunk.metadata.get(\"file_name\", \"\")\n            if not document_scope and not re.search(event + r\"(?:者|時)\", line):\n                continue\n            if action == \"返却\":\n                supported = all(token in line for token in (\"貸与端末\", \"入館証\", \"返却\", \"まで\"))\n            else:\n                supported = \"アカウント\" in line and \"無効化\" in line and \"時点\" in line\n            if supported:\n                selected.setdefault(chunk.chunk_id, []).append(line.strip())\n    return selected\n",
+  "extractor_source": "def extract_items(question):\n    body = re.sub(r\"(?:を教えてください|は)?[。？?]?$\", \"\", question)\n    # 貸与物の並びを含むので、各項目の終端に続く接続詞だけで切る。\n    clauses = re.split(r\"(?<=期限)と、?|(?<=時点)と、?\", body)\n    if len(clauses) > 2:\n        return []\n    parsed = []\n    for clause in clauses:\n        match = re.fullmatch(\n            r\"(?:(退職|休職)者の)?(貸与端末と入館証の返却期限|入館証と貸与端末の返却期限|アカウントの無効化時点)\",\n            clause,\n        )\n        if match is None:\n            return []\n        action = \"返却\" if match[2].endswith(\"返却期限\") else \"無効化\"\n        parsed.append((match[1], action, match[2]))\n    explicit_events = {event for event, _, _ in parsed if event}\n    if len({action for _, action, _ in parsed}) != len(parsed):\n        return []\n    items = []\n    for explicit_event, action, phrase in parsed:\n        if explicit_event is None and len(explicit_events) != 1:\n            return []\n        event = explicit_event or next(iter(explicit_events))\n        if action == \"返却\":\n            subquestion = event + \"者は\" + phrase.removesuffix(\"の返却期限\") + \"をいつまでに返却しますか。\"\n        else:\n            subquestion = event + \"者のアカウントの無効化時点はいつですか。\"\n        items.append((event, action, subquestion))\n    return items\n",
+  "comparison_sha256": "1e8639b4c5cb587c19fdcf28a9944aeee605c7a20b323253ae47fd9f52155063",
+  "cases": [
+    {
+      "case_id": "N04",
+      "question": "退職者の貸与端末と入館証の返却期限と、休職者のアカウントの無効化時点は？",
+      "expected_status": "partial",
+      "status": "partial",
+      "parts": [
+        {
+          "question": "退職者は貸与端末と入館証をいつまでに返却しますか。",
+          "event": "退職",
+          "action": "返却",
+          "retrieved_chunk_ids": [
+            "HR-019-c0003",
+            "HR-019-c0001",
+            "HR-002-c0003",
+            "HR-019-c0007",
+            "IT-012-c0007"
+          ],
+          "support": {
+            "HR-019-c0003": [
+              "最終出社日までに貸与端末・入館証を返却し、IT-002に基づきアカウントを失効する"
+            ]
+          },
+          "answer": "最終出社日までに貸与端末・入館証を返却し、IT-002に基づきアカウントを失効する。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ],
+          "status": "answered"
+        },
+        {
+          "question": "休職者のアカウントの無効化時点はいつですか。",
+          "event": "休職",
+          "action": "無効化",
+          "retrieved_chunk_ids": [
+            "IT-002-c0001",
+            "IT-001-c0001",
+            "IT-001-c0003",
+            "IT-001-c0007",
+            "IT-002-c0002"
+          ],
+          "support": {},
+          "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+          "cited_chunk_ids": [],
+          "status": "abstained"
+        }
+      ],
+      "expected_items": [
+        [
+          "退職",
+          "返却"
+        ],
+        [
+          "休職",
+          "無効化"
+        ]
+      ],
+      "answer": "退職者は貸与端末と入館証をいつまでに返却しますか。 最終出社日までに貸与端末・入館証を返却し、IT-002に基づきアカウントを失効する。\n休職者のアカウントの無効化時点はいつですか。 提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "cited_chunk_ids": [
+        "HR-019-c0003"
+      ],
+      "manual_passed": true
+    },
+    {
+      "case_id": "QA-045",
+      "question": "退職者の貸与端末と入館証の返却期限と、アカウントの無効化時点は。",
+      "expected_status": "answered",
+      "status": "answered",
+      "parts": [
+        {
+          "question": "退職者は貸与端末と入館証をいつまでに返却しますか。",
+          "event": "退職",
+          "action": "返却",
+          "retrieved_chunk_ids": [
+            "HR-019-c0003",
+            "HR-019-c0001",
+            "HR-002-c0003",
+            "HR-019-c0007",
+            "IT-012-c0007"
+          ],
+          "support": {
+            "HR-019-c0003": [
+              "最終出社日までに貸与端末・入館証を返却し、IT-002に基づきアカウントを失効する"
+            ]
+          },
+          "answer": "最終出社日までに貸与端末・入館証を返却し、IT-002に基づきアカウントを失効する。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ],
+          "status": "answered"
+        },
+        {
+          "question": "退職者のアカウントの無効化時点はいつですか。",
+          "event": "退職",
+          "action": "無効化",
+          "retrieved_chunk_ids": [
+            "IT-002-c0001",
+            "HR-019-c0003",
+            "IT-002-c0002",
+            "IT-001-c0001",
+            "IT-001-c0007"
+          ],
+          "support": {
+            "IT-002-c0001": [
+              "・退職時は最終勤務日の終了時点でアカウントを無効化する"
+            ]
+          },
+          "answer": "退職時は最終勤務日の終了時点でアカウントを無効化する。",
+          "cited_chunk_ids": [
+            "IT-002-c0001"
+          ],
+          "status": "answered"
+        }
+      ],
+      "expected_items": [
+        [
+          "退職",
+          "返却"
+        ],
+        [
+          "退職",
+          "無効化"
+        ]
+      ],
+      "answer": "退職者は貸与端末と入館証をいつまでに返却しますか。 最終出社日までに貸与端末・入館証を返却し、IT-002に基づきアカウントを失効する。\n退職者のアカウントの無効化時点はいつですか。 退職時は最終勤務日の終了時点でアカウントを無効化する。",
+      "cited_chunk_ids": [
+        "HR-019-c0003",
+        "IT-002-c0001"
+      ],
+      "manual_passed": true
+    },
+    {
+      "case_id": "REVERSED",
+      "question": "休職者のアカウントの無効化時点と、退職者の入館証と貸与端末の返却期限を教えてください。",
+      "expected_status": "partial",
+      "status": "partial",
+      "parts": [
+        {
+          "question": "休職者のアカウントの無効化時点はいつですか。",
+          "event": "休職",
+          "action": "無効化",
+          "retrieved_chunk_ids": [
+            "IT-002-c0001",
+            "IT-001-c0001",
+            "IT-001-c0003",
+            "IT-001-c0007",
+            "IT-002-c0002"
+          ],
+          "support": {},
+          "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+          "cited_chunk_ids": [],
+          "status": "abstained"
+        },
+        {
+          "question": "退職者は入館証と貸与端末をいつまでに返却しますか。",
+          "event": "退職",
+          "action": "返却",
+          "retrieved_chunk_ids": [
+            "HR-019-c0003",
+            "HR-019-c0001",
+            "HR-002-c0003",
+            "HR-019-c0007",
+            "IT-012-c0007"
+          ],
+          "support": {
+            "HR-019-c0003": [
+              "最終出社日までに貸与端末・入館証を返却し、IT-002に基づきアカウントを失効する"
+            ]
+          },
+          "answer": "最終出社日までに貸与端末・入館証を返却し、IT-002に基づきアカウントを失効する。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ],
+          "status": "answered"
+        }
+      ],
+      "expected_items": [
+        [
+          "休職",
+          "無効化"
+        ],
+        [
+          "退職",
+          "返却"
+        ]
+      ],
+      "answer": "休職者のアカウントの無効化時点はいつですか。 提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。\n退職者は入館証と貸与端末をいつまでに返却しますか。 最終出社日までに貸与端末・入館証を返却し、IT-002に基づきアカウントを失効する。",
+      "cited_chunk_ids": [
+        "HR-019-c0003"
+      ],
+      "manual_passed": true
+    },
+    {
+      "case_id": "CONTROL-RETIRE",
+      "question": "退職者のアカウントの無効化時点は？",
+      "expected_status": "answered",
+      "status": "answered",
+      "parts": [
+        {
+          "question": "退職者のアカウントの無効化時点はいつですか。",
+          "event": "退職",
+          "action": "無効化",
+          "retrieved_chunk_ids": [
+            "IT-002-c0001",
+            "HR-019-c0003",
+            "IT-002-c0002",
+            "IT-001-c0001",
+            "IT-001-c0007"
+          ],
+          "support": {
+            "IT-002-c0001": [
+              "・退職時は最終勤務日の終了時点でアカウントを無効化する"
+            ]
+          },
+          "answer": "退職時は最終勤務日の終了時点でアカウントを無効化する。",
+          "cited_chunk_ids": [
+            "IT-002-c0001"
+          ],
+          "status": "answered"
+        }
+      ],
+      "expected_items": [
+        [
+          "退職",
+          "無効化"
+        ]
+      ],
+      "answer": "退職者のアカウントの無効化時点はいつですか。 退職時は最終勤務日の終了時点でアカウントを無効化する。",
+      "cited_chunk_ids": [
+        "IT-002-c0001"
+      ],
+      "manual_passed": true
+    },
+    {
+      "case_id": "CONTROL-LEAVE",
+      "question": "休職者のアカウントの無効化時点は？",
+      "expected_status": "abstained",
+      "status": "abstained",
+      "parts": [
+        {
+          "question": "休職者のアカウントの無効化時点はいつですか。",
+          "event": "休職",
+          "action": "無効化",
+          "retrieved_chunk_ids": [
+            "IT-002-c0001",
+            "IT-001-c0001",
+            "IT-001-c0003",
+            "IT-001-c0007",
+            "IT-002-c0002"
+          ],
+          "support": {},
+          "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+          "cited_chunk_ids": [],
+          "status": "abstained"
+        }
+      ],
+      "expected_items": [
+        [
+          "休職",
+          "無効化"
+        ]
+      ],
+      "answer": "休職者のアカウントの無効化時点はいつですか。 提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "cited_chunk_ids": [],
+      "manual_passed": true
+    },
+    {
+      "case_id": "CONTROL-OTHER-SUBJECT",
+      "question": "退職者の貸与端末と入館証の返却期限と、異動者のアカウントの無効化時点は？",
+      "expected_status": "outside_scope",
+      "status": "outside_scope",
+      "parts": [],
+      "expected_items": [],
+      "answer": "",
+      "cited_chunk_ids": [],
+      "manual_passed": true
+    },
+    {
+      "case_id": "CONTROL-SAME-ACTION",
+      "question": "退職者の貸与端末と入館証の返却期限と、返却を完了とする時点は？",
+      "expected_status": "outside_scope",
+      "status": "outside_scope",
+      "parts": [],
+      "expected_items": [],
+      "answer": "",
+      "cited_chunk_ids": [],
+      "manual_passed": true
+    }
+  ],
+  "summary": {
+    "passed": 7,
+    "total": 7,
+    "partial": 2,
+    "answered": 2,
+    "abstained": 1,
+    "outside_scope": 2,
+    "adopted": false
+  },
+  "limitations": "構文と対象者・手続きを限定した候補。範囲外の2問は候補を起動しないことだけを確認し、既存回答は評価していない。返却文には原文にある退職者のアカウント失効への言及も含む。"
+}

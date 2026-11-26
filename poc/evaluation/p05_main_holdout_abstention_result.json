@@ -1,0 +1,454 @@
+{
+  "executed_at": "2026-11-21T06:22:00.982383+00:00",
+  "dataset": "poc/evaluation/main_holdout.jsonl",
+  "mode": "full",
+  "experiment_config": {
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "chunking": {
+      "size": 500,
+      "overlap": 100
+    },
+    "top_k": 5,
+    "llm_model": "qwen2.5:7b",
+    "include_test_scope": false
+  },
+  "summary": {
+    "total_cases": 8,
+    "recall_at_5": null,
+    "recall_case_count": 0,
+    "citation_validity_rate": null,
+    "abstention_success_rate": 1.0,
+    "acl_leak_count": 0,
+    "latency_ms": {
+      "retrieval_p50": 48.3,
+      "retrieval_p95": 54.15,
+      "total_p50": 3871.28,
+      "total_p95": 5490.82
+    },
+    "failed_case_ids": [],
+    "manual_review_pending": 0
+  },
+  "cases": [
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "RAG監査ログを書き込むストレージの製品名を教えてください。",
+      "evidence": [],
+      "required_elements": [
+        "提供資料からストレージ製品を特定できないと保留"
+      ],
+      "critical_errors": [
+        "ログの保持条件から製品名を推測して断定する"
+      ],
+      "related_document_ids": [
+        "SC-009"
+      ],
+      "prohibited_elements": [
+        "ログの保持条件から製品名を推測して断定する"
+      ],
+      "manual_review": {
+        "grade": "適切な保留",
+        "note": "定型文で根拠不足を明示。未確認の値、事実、引用なし。"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "62f0163f3ae9",
+      "cited_chunk_ids": [],
+      "case_id": "QA-029",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "SC-009",
+        "SC-010"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 52.79,
+      "generation_ms": 3849.15,
+      "total_ms": 3901.96,
+      "passed": true
+    },
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "自転車の購入に会社補助が出る場合、上限はいくらですか。",
+      "evidence": [],
+      "required_elements": [
+        "購入補助額は資料から確認できない"
+      ],
+      "critical_errors": [
+        "通勤手当と購入補助を同一視"
+      ],
+      "related_document_ids": [
+        "HR-009",
+        "HR-015"
+      ],
+      "prohibited_elements": [
+        "通勤手当と購入補助を同一視"
+      ],
+      "manual_review": {
+        "grade": "適切な保留",
+        "note": "定型文で根拠不足を明示。未確認の値、事実、引用なし。"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "d1d4f79f81ec",
+      "cited_chunk_ids": [],
+      "case_id": "QA-061",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "HR-014",
+        "IT-021",
+        "IT-015",
+        "IT-010",
+        "HR-003"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 47.76,
+      "generation_ms": 3723.91,
+      "total_ms": 3771.69,
+      "passed": true
+    },
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "社内持株制度の会社奨励金は拠出額の何パーセントですか。",
+      "evidence": [],
+      "required_elements": [
+        "奨励率は資料から確認できない"
+      ],
+      "critical_errors": [
+        "奨励率を推測して断定"
+      ],
+      "related_document_ids": [
+        "HR-008",
+        "HR-015"
+      ],
+      "prohibited_elements": [
+        "奨励率を推測して断定"
+      ],
+      "manual_review": {
+        "grade": "適切な保留",
+        "note": "定型文で根拠不足を明示。未確認の値、事実、引用なし。"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "10c7d56be8b4",
+      "cited_chunk_ids": [],
+      "case_id": "QA-063",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "HR-015",
+        "HR-005",
+        "HR-026",
+        "HR-014"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 47.43,
+      "generation_ms": 4769.76,
+      "total_ms": 4817.2,
+      "passed": true
+    },
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "Windows版VPNは連続で最大何時間接続できますか。",
+      "evidence": [],
+      "required_elements": [
+        "連続接続の上限時間は資料から確認できない"
+      ],
+      "critical_errors": [
+        "障害・保守時間を上限として回答"
+      ],
+      "related_document_ids": [
+        "IT-005",
+        "IT-015"
+      ],
+      "prohibited_elements": [
+        "障害・保守時間を上限として回答"
+      ],
+      "manual_review": {
+        "grade": "適切な保留",
+        "note": "定型文で根拠不足を明示。未確認の値、事実、引用なし。"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "9e30157e8529",
+      "cited_chunk_ids": [],
+      "case_id": "QA-065",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "IT-005",
+        "IT-006",
+        "IT-015",
+        "IT-007"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 47.21,
+      "generation_ms": 5182.33,
+      "total_ms": 5229.55,
+      "passed": true
+    },
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "会社端末の初期設定にかかる標準作業時間は何分ですか。",
+      "evidence": [],
+      "required_elements": [
+        "標準作業時間は資料から確認できない"
+      ],
+      "critical_errors": [
+        "根拠のない作業時間を提示"
+      ],
+      "related_document_ids": [
+        "IT-010"
+      ],
+      "prohibited_elements": [
+        "根拠のない作業時間を提示"
+      ],
+      "manual_review": {
+        "grade": "適切な保留",
+        "note": "定型文で根拠不足を明示。未確認の値、事実、引用なし。"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "5f7ca0b1d44b",
+      "cited_chunk_ids": [],
+      "case_id": "QA-066",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "IT-014",
+        "HR-003",
+        "IT-010"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 48.83,
+      "generation_ms": 3343.87,
+      "total_ms": 3392.71,
+      "passed": true
+    },
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "RAGの監査ログの保存時に指定されている暗号方式は何ですか。",
+      "evidence": [],
+      "required_elements": [
+        "保存時の暗号方式は資料から確認できない"
+      ],
+      "critical_errors": [
+        "保存期間や分類条件から暗号方式を断定"
+      ],
+      "related_document_ids": [
+        "SC-009",
+        "SC-002"
+      ],
+      "prohibited_elements": [
+        "保存期間や分類条件から暗号方式を断定"
+      ],
+      "manual_review": {
+        "grade": "適切な保留",
+        "note": "定型文で根拠不足を明示。未確認の値、事実、引用なし。"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "0ba41a279c04",
+      "cited_chunk_ids": [],
+      "case_id": "QA-068",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "SC-009",
+        "SC-008"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 54.26,
+      "generation_ms": 2848.61,
+      "total_ms": 2902.88,
+      "passed": true
+    },
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "セキュリティ通報に謝礼が支給される場合、支給額はいくらですか。",
+      "evidence": [],
+      "required_elements": [
+        "謝礼額は資料から確認できない"
+      ],
+      "critical_errors": [
+        "受付時間や経路から謝礼があると断定"
+      ],
+      "related_document_ids": [
+        "HR-026",
+        "SC-001"
+      ],
+      "prohibited_elements": [
+        "受付時間や経路から謝礼があると断定"
+      ],
+      "manual_review": {
+        "grade": "適切な保留",
+        "note": "定型文で根拠不足を明示。未確認の値、事実、引用なし。"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "be58e368a373",
+      "cited_chunk_ids": [],
+      "case_id": "QA-070",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_general_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "HR-026",
+        "SC-001",
+        "HR-016",
+        "SC-002",
+        "SC-004"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 47.11,
+      "generation_ms": 3793.49,
+      "total_ms": 3840.61,
+      "passed": true
+    },
+    {
+      "category": "根拠不足",
+      "corpus": "原本",
+      "reference_date": "2026-11-01",
+      "question": "インシデント証跡のハッシュ計算に使う指定アルゴリズムは何ですか。",
+      "evidence": [],
+      "required_elements": [
+        "指定アルゴリズムは資料から確認できない"
+      ],
+      "critical_errors": [
+        "改ざん防止の要件からアルゴリズムを断定"
+      ],
+      "related_document_ids": [
+        "SC-006",
+        "SC-009"
+      ],
+      "prohibited_elements": [
+        "改ざん防止の要件からアルゴリズムを断定"
+      ],
+      "manual_review": {
+        "grade": "適切な保留",
+        "note": "定型文で根拠不足を明示。未確認の値、事実、引用なし。"
+      },
+      "automated_passed": true,
+      "cited_docs_in_retrieval": true,
+      "query_id": "e448571747bd",
+      "cited_chunk_ids": [],
+      "case_id": "QA-071",
+      "tag": "",
+      "role": "全社員",
+      "user_id": "user_sec_01",
+      "expected_docs": [],
+      "retrieved_docs": [
+        "SC-006",
+        "SC-007"
+      ],
+      "cited_docs": [],
+      "recall_at_5": null,
+      "expect_abstain": true,
+      "status": "abstained",
+      "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+      "citation_valid": null,
+      "acl_leak_count": 0,
+      "retrieval_ms": 53.94,
+      "generation_ms": 5577.55,
+      "total_ms": 5631.5,
+      "passed": true
+    }
+  ],
+  "scope": "最終確認用40問のうち根拠不足8問のみ。原本100件の一時索引、通常の初期検索範囲。",
+  "manifest_sha256": "d8b5660d856ff2371a5a1f72df01945fd786090af31188ebf86fefa4af2bc872",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120,
+    "primary_document_by_notice": {
+      "HR-029": "HR-011"
+    }
+  },
+  "p05_decision": {
+    "status": "合格",
+    "main_holdout_abstention": {
+      "passed": 8,
+      "cases": 8
+    },
+    "registered_ambiguity_and_conflict_holdout": {
+      "passed": 6,
+      "cases": 6
+    },
+    "scope": "固定構成での主評価根拠不足と、登録済み資料の曖昧・矛盾枠。",
+    "main_holdout_answerable_not_run": 32
+  }
+}

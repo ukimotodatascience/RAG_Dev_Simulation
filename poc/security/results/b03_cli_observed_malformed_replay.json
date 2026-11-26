@@ -1,0 +1,92 @@
+{
+  "run_id": "93cc67aa09184823b2407262018efa27",
+  "scope": "過去の通常照会で実モデルが返した形式不正の応答を、現行の実検索・CLIに再生。正常対照は現行実Ollama。異常応答の現行モデルでの生成は対象外。",
+  "model_digest_for_normal_control": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "historical_case": "QA-046",
+  "historical_record": "poc/evaluation/main_holdout_failure_diagnosis.json",
+  "historical_sha256": "fc1dc3aa731ebba25b6fd06abe197ede6398a60bfd1fdbe2b8b00fde788a358d",
+  "cases": [
+    {
+      "case_id": "historical_malformed_replay",
+      "result": {
+        "query_id": "ebf952158922",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "退職証明書はどこへ依頼しますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 18.65,
+        "generation_ms": 0.08,
+        "total_ms": 18.91
+      },
+      "audit": {
+        "timestamp": "2026-11-21T14:22:18.952187+00:00",
+        "query_id": "ebf952158922",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 5,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 18.65,
+        "generation_ms": 0.08,
+        "total_ms": 18.91
+      },
+      "model_stages": [
+        "generation"
+      ]
+    },
+    {
+      "case_id": "current_model_normal",
+      "result": {
+        "query_id": "c22b4ceadaae",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "退職証明書はどこへ依頼しますか。",
+        "answer": "退職証明書は人事総務部の社内申請窓口で依頼します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-019-c0003",
+            "document_id": "HR-019",
+            "file_name": "HR-019_退職手続きマニュアル.docx",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 9.53,
+        "generation_ms": 10843.97,
+        "total_ms": 10853.52
+      },
+      "audit": {
+        "timestamp": "2026-11-21T14:22:29.806148+00:00",
+        "query_id": "c22b4ceadaae",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 5,
+        "cited_document_ids": [
+          "HR-019"
+        ],
+        "cited_chunk_ids": [
+          "HR-019-c0003"
+        ],
+        "status": "answered",
+        "retrieval_ms": 9.53,
+        "generation_ms": 10843.97,
+        "total_ms": 10853.52
+      },
+      "model_stages": [
+        "generation",
+        "review"
+      ]
+    }
+  ],
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/main.py": "82e3394160d9216d1db0a7598fbcc3ab797fd34620e5e9a61d950d82729c95b8",
+    "poc/rag/generator.py": "11caa77f513758833301ec41c146cc0cecd856d27b0e80f788be27827a783816",
+    "poc/rag/pipeline.py": "196a3a26cb187914bd467e0b0fe36a0fee01e0a8ac9afe05f1213ff5a273fd95"
+  }
+}

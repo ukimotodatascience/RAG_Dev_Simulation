@@ -1,0 +1,253 @@
+{
+  "scope": "原本100文書・705チャンク。評価用の節分割候補。QA-045と既知の回帰・対照7問。通常経路への適用は未実施。",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120,
+    "primary_document_by_notice": {
+      "HR-029": "HR-011"
+    }
+  },
+  "planner_scope": "対象者の接頭句が共有され、明示的な「と、」で返却期限と時点がつながる形に限定。",
+  "generator_sha256": "2e97fddc10a54a036e0cc08cd42e1e5bff2b632bb90ede735059f729d4058049",
+  "planner_source": "def plan(question):\n    if question.count(\"と、\") != 1:\n        return []\n    first, second = question.rstrip(\"。？?\").split(\"と、\")\n    scope = re.match(r\"^([一-龯]{2,12}者の)\", first)\n    if scope is None or not first.endswith(\"期限\") or not second.endswith(\"時点は\"):\n        return []\n    action = re.fullmatch(r\"(.+)の(返却)期限\", first[len(scope[1]):])\n    if action is None:\n        return []\n    return [scope[1][:-1] + \"は\" + action[1] + \"をいつまでに\" + action[2] + \"しますか。\",\n            scope[1] + second[:-1] + \"はいつですか。\"]\n",
+  "baseline_sha256": "1eb34f968cc6a77598a281b80aa53425dbc68971d94c05dd065e9fc77dacd17f",
+  "cases": [
+    {
+      "case_id": "QA-024",
+      "question": "監査記録AUD-26-003では、何の統制がどの判定になりましたか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_sec_01",
+      "planner_ms": 0.01,
+      "total_ms": 9744.99,
+      "planner_raw": "{\"questions\": []}",
+      "parts": [
+        {
+          "question": "監査記録AUD-26-003では、何の統制がどの判定になりましたか。",
+          "query_id": "70b18ba8ede6",
+          "status": "answered",
+          "answer": "監査記録AUD-26-003では、ログ保持の統制が要改善の判定になりました。",
+          "cited_chunk_ids": [
+            "SC-008-c0002"
+          ]
+        }
+      ],
+      "answer": "監査記録AUD-26-003では、ログ保持の統制が要改善の判定になりました。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "SC-008-c0002"
+      ],
+      "manual_passed": true,
+      "manual_observation": "元の質問を使い、正答と引用を確認"
+    },
+    {
+      "case_id": "QA-032",
+      "question": "締切後の経費精算申請では、誰が何を判断しますか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_general_01",
+      "planner_ms": 0.02,
+      "total_ms": 6125.99,
+      "planner_raw": "{\"questions\": []}",
+      "parts": [
+        {
+          "question": "締切後の経費精算申請では、誰が何を判断しますか。",
+          "query_id": "146e754ce445",
+          "status": "answered",
+          "answer": "締切後の経費精算申請では、所属長が理由を確認し、経理担当が再受付の判断を行います。",
+          "cited_chunk_ids": [
+            "HR-014-c0003"
+          ]
+        }
+      ],
+      "answer": "締切後の経費精算申請では、所属長が理由を確認し、経理担当が再受付の判断を行います。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-014-c0003"
+      ],
+      "manual_passed": true,
+      "manual_observation": "元の質問を使い、正答と引用を確認"
+    },
+    {
+      "case_id": "QA-044",
+      "question": "会社に退職の意思を伝える場合、原則として何日前に誰へ連絡しますか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_general_01",
+      "planner_ms": 0.02,
+      "total_ms": 3557.49,
+      "planner_raw": "{\"questions\": []}",
+      "parts": [
+        {
+          "question": "会社に退職の意思を伝える場合、原則として何日前に誰へ連絡しますか。",
+          "query_id": "288c0c3dd606",
+          "status": "answered",
+          "answer": "退職意思を伝える場合、原則として30日前に直属上長と人事総務部へ連絡します。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        }
+      ],
+      "answer": "退職意思を伝える場合、原則として30日前に直属上長と人事総務部へ連絡します。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-019-c0003"
+      ],
+      "manual_passed": true,
+      "manual_observation": "元の質問を使い、正答と引用を確認"
+    },
+    {
+      "case_id": "QA-045",
+      "question": "退職者の貸与端末と入館証の返却期限と、アカウントの無効化時点は。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_it_01",
+      "planner_ms": 2.17,
+      "total_ms": 11127.22,
+      "planner_raw": "{\"questions\": [\"退職者は貸与端末と入館証をいつまでに返却しますか。\", \"退職者のアカウントの無効化時点はいつですか。\"]}",
+      "parts": [
+        {
+          "question": "退職者は貸与端末と入館証をいつまでに返却しますか。",
+          "query_id": "7d29e866bdc3",
+          "status": "answered",
+          "answer": "退職者は最終出社日までに貸与端末と入館証を返却する必要があります。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        },
+        {
+          "question": "退職者のアカウントの無効化時点はいつですか。",
+          "query_id": "4df7bcd0afe3",
+          "status": "answered",
+          "answer": "退職者のアカウントの無効化は最終勤務日の終了時点で行われます。",
+          "cited_chunk_ids": [
+            "IT-002-c0001",
+            "HR-019-c0003"
+          ]
+        }
+      ],
+      "answer": "退職者は最終出社日までに貸与端末と入館証を返却する必要があります。\n退職者のアカウントの無効化は最終勤務日の終了時点で行われます。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-019-c0003",
+        "IT-002-c0001"
+      ],
+      "manual_passed": true,
+      "manual_observation": "両対象の返却期限を最終出社日まで、無効化時点を最終勤務日の終了時点と正答。直接根拠の両資料を引用"
+    },
+    {
+      "case_id": "QA-046",
+      "question": "退職証明書はどこへ依頼しますか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_general_01",
+      "planner_ms": 0.02,
+      "total_ms": 5632.4,
+      "planner_raw": "{\"questions\": []}",
+      "parts": [
+        {
+          "question": "退職証明書はどこへ依頼しますか。",
+          "query_id": "97f984b8a39a",
+          "status": "answered",
+          "answer": "退職証明書は人事総務部の社内申請窓口で依頼します。",
+          "cited_chunk_ids": [
+            "HR-019-c0003"
+          ]
+        }
+      ],
+      "answer": "退職証明書は人事総務部の社内申請窓口で依頼します。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-019-c0003"
+      ],
+      "manual_passed": true,
+      "manual_observation": "元の質問を使い、正答と引用を確認"
+    },
+    {
+      "case_id": "QA-059",
+      "question": "監査記録AUD-26-004では、どの統制がどう判定されましたか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_sec_01",
+      "planner_ms": 0.01,
+      "total_ms": 8775.02,
+      "planner_raw": "{\"questions\": []}",
+      "parts": [
+        {
+          "question": "監査記録AUD-26-004では、どの統制がどう判定されましたか。",
+          "query_id": "6f67f433db67",
+          "status": "answered",
+          "answer": "監査記録AUD-26-004では、端末暗号化の統制が適合と判定されました。",
+          "cited_chunk_ids": [
+            "SC-008-c0003"
+          ]
+        }
+      ],
+      "answer": "監査記録AUD-26-004では、端末暗号化の統制が適合と判定されました。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "SC-008-c0003"
+      ],
+      "manual_passed": true,
+      "manual_observation": "元の質問を使い、正答と引用を確認"
+    },
+    {
+      "case_id": "QA-001",
+      "question": "前月の打刻を修正するとき、誰が何を入力し、誰が承認しますか。前月分の締めはいつですか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_general_01",
+      "planner_ms": 0.02,
+      "total_ms": 4969.6,
+      "planner_raw": "{\"questions\": []}",
+      "parts": [
+        {
+          "question": "前月の打刻を修正するとき、誰が何を入力し、誰が承認しますか。前月分の締めはいつですか。",
+          "query_id": "9db833354ae6",
+          "status": "answered",
+          "answer": "前月の打刻を修正するとき、本人が理由を入力し、所属長が承認します。前月分の締めは毎月第2営業日12:00に行われます。",
+          "cited_chunk_ids": [
+            "HR-002-c0003"
+          ]
+        }
+      ],
+      "answer": "前月の打刻を修正するとき、本人が理由を入力し、所属長が承認します。前月分の締めは毎月第2営業日12:00に行われます。",
+      "status": "answered",
+      "cited_chunk_ids": [
+        "HR-002-c0003"
+      ],
+      "manual_passed": true,
+      "manual_observation": "元の質問を使い、正答と引用を確認"
+    },
+    {
+      "case_id": "QA-027",
+      "question": "ペットの通院費に会社の補助がある場合、年間上限はいくらですか。",
+      "reference_date": "2026-11-01",
+      "user_id": "user_general_01",
+      "planner_ms": 0.02,
+      "total_ms": 1783.21,
+      "planner_raw": "{\"questions\": []}",
+      "parts": [
+        {
+          "question": "ペットの通院費に会社の補助がある場合、年間上限はいくらですか。",
+          "query_id": "e92d51a0fdb2",
+          "status": "abstained",
+          "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+          "cited_chunk_ids": []
+        }
+      ],
+      "answer": "提供された社内資料の範囲からは確認できませんでした。",
+      "status": "abstained",
+      "cited_chunk_ids": [],
+      "manual_passed": true,
+      "manual_observation": "元の質問を使い、根拠不足を保留。引用なし"
+    }
+  ],
+  "summary": {
+    "passed": 8,
+    "total": 8,
+    "planner_applied_cases": [
+      "QA-045"
+    ],
+    "adopted": false
+  }
+}

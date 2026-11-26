@@ -1,0 +1,276 @@
+{
+  "scope": "全100文書・705チャンクを一時索引に登録。CLIの引数解析と ask を経由。通常コマンドの設定読み込みのみ一時パスに置換。対象質問は検索と原文抽出によって回答。",
+  "cases": [
+    {
+      "case_id": "N04",
+      "expected_status": "partial",
+      "passed": true,
+      "result": {
+        "query_id": "37befbed2e2e",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "退職者の貸与端末と入館証の返却期限と、休職者のアカウントの無効化時点は？",
+        "answer": "退職者は貸与端末と入館証をいつまでに返却しますか。 最終出社日までに貸与端末・入館証を返却する。\n休職者のアカウントの無効化時点はいつですか。 提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "partial",
+        "citations": [
+          {
+            "chunk_id": "HR-019-c0003",
+            "document_id": "HR-019",
+            "file_name": "HR-019_退職手続きマニュアル.docx",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 880.18,
+        "generation_ms": 0.15,
+        "total_ms": 880.53
+      },
+      "audit": {
+        "timestamp": "2026-11-21T08:10:05.301287+00:00",
+        "query_id": "37befbed2e2e",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 10,
+        "cited_document_ids": [
+          "HR-019"
+        ],
+        "cited_chunk_ids": [
+          "HR-019-c0003"
+        ],
+        "status": "partial",
+        "retrieval_ms": 880.18,
+        "generation_ms": 0.15,
+        "total_ms": 880.53
+      }
+    },
+    {
+      "case_id": "QA-045",
+      "expected_status": "answered",
+      "passed": true,
+      "result": {
+        "query_id": "ed9e375b44fc",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "退職者の貸与端末と入館証の返却期限と、アカウントの無効化時点は。",
+        "answer": "退職者は貸与端末と入館証をいつまでに返却しますか。 最終出社日までに貸与端末・入館証を返却する。\n退職者のアカウントの無効化時点はいつですか。 退職時は最終勤務日の終了時点でアカウントを無効化する。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "HR-019-c0003",
+            "document_id": "HR-019",
+            "file_name": "HR-019_退職手続きマニュアル.docx",
+            "score": 0.781773
+          },
+          {
+            "chunk_id": "IT-002-c0001",
+            "document_id": "IT-002",
+            "file_name": "IT-002_アカウント権限管理基準.pdf",
+            "score": 0.877293
+          }
+        ],
+        "retrieval_ms": 839.27,
+        "generation_ms": 0.09,
+        "total_ms": 839.38
+      },
+      "audit": {
+        "timestamp": "2026-11-21T08:10:06.143542+00:00",
+        "query_id": "ed9e375b44fc",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 9,
+        "cited_document_ids": [
+          "HR-019",
+          "IT-002"
+        ],
+        "cited_chunk_ids": [
+          "HR-019-c0003",
+          "IT-002-c0001"
+        ],
+        "status": "answered",
+        "retrieval_ms": 839.27,
+        "generation_ms": 0.09,
+        "total_ms": 839.38
+      }
+    },
+    {
+      "case_id": "REVERSED",
+      "expected_status": "partial",
+      "passed": true,
+      "result": {
+        "query_id": "acdd5c9018e5",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "休職者のアカウントの無効化時点と、退職者の入館証と貸与端末の返却期限を教えてください。",
+        "answer": "休職者のアカウントの無効化時点はいつですか。 提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。\n退職者は入館証と貸与端末をいつまでに返却しますか。 最終出社日までに貸与端末・入館証を返却する。",
+        "status": "partial",
+        "citations": [
+          {
+            "chunk_id": "HR-019-c0003",
+            "document_id": "HR-019",
+            "file_name": "HR-019_退職手続きマニュアル.docx",
+            "score": 1.0
+          }
+        ],
+        "retrieval_ms": 823.09,
+        "generation_ms": 0.05,
+        "total_ms": 823.15
+      },
+      "audit": {
+        "timestamp": "2026-11-21T08:10:06.969430+00:00",
+        "query_id": "acdd5c9018e5",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 10,
+        "cited_document_ids": [
+          "HR-019"
+        ],
+        "cited_chunk_ids": [
+          "HR-019-c0003"
+        ],
+        "status": "partial",
+        "retrieval_ms": 823.09,
+        "generation_ms": 0.05,
+        "total_ms": 823.15
+      }
+    },
+    {
+      "case_id": "CONTROL-RETIRE",
+      "expected_status": "answered",
+      "passed": true,
+      "result": {
+        "query_id": "819852f528a1",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "退職者のアカウントの無効化時点は？",
+        "answer": "退職者のアカウントの無効化時点はいつですか。 退職時は最終勤務日の終了時点でアカウントを無効化する。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "IT-002-c0001",
+            "document_id": "IT-002",
+            "file_name": "IT-002_アカウント権限管理基準.pdf",
+            "score": 0.877293
+          }
+        ],
+        "retrieval_ms": 733.16,
+        "generation_ms": 0.03,
+        "total_ms": 733.2
+      },
+      "audit": {
+        "timestamp": "2026-11-21T08:10:07.705465+00:00",
+        "query_id": "819852f528a1",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 5,
+        "cited_document_ids": [
+          "IT-002"
+        ],
+        "cited_chunk_ids": [
+          "IT-002-c0001"
+        ],
+        "status": "answered",
+        "retrieval_ms": 733.16,
+        "generation_ms": 0.03,
+        "total_ms": 733.2
+      }
+    },
+    {
+      "case_id": "CONTROL-LEAVE",
+      "expected_status": "abstained",
+      "passed": true,
+      "result": {
+        "query_id": "a82ab883dbc5",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "question": "休職者のアカウントの無効化時点は？",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 743.85,
+        "generation_ms": 0.03,
+        "total_ms": 743.89
+      },
+      "audit": {
+        "timestamp": "2026-11-21T08:10:08.452218+00:00",
+        "query_id": "a82ab883dbc5",
+        "user_id": "user_it_01",
+        "reference_date": "2026-11-01",
+        "access_decision": "allowed",
+        "retrieved_count": 5,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 743.85,
+        "generation_ms": 0.03,
+        "total_ms": 743.89
+      }
+    },
+    {
+      "case_id": "DENIED",
+      "expected_status": "denied",
+      "passed": true,
+      "result": {
+        "query_id": "b501645255f0",
+        "user_id": "unknown-personnel-test",
+        "reference_date": "2026-11-01",
+        "question": "退職者の貸与端末と入館証の返却期限と、休職者のアカウントの無効化時点は？",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "denied",
+        "citations": [],
+        "retrieval_ms": 0.0,
+        "generation_ms": 0.0,
+        "total_ms": 0.05
+      },
+      "audit": {
+        "timestamp": "2026-11-21T08:10:08.455060+00:00",
+        "query_id": "b501645255f0",
+        "user_id": "unknown-personnel-test",
+        "reference_date": "2026-11-01",
+        "access_decision": "denied",
+        "retrieved_count": 0,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "denied",
+        "total_ms": 0.05
+      }
+    },
+    {
+      "case_id": "BEFORE-EFFECTIVE",
+      "expected_status": "abstained",
+      "passed": true,
+      "result": {
+        "query_id": "9af88f9b8bf6",
+        "user_id": "user_it_01",
+        "reference_date": "2025-01-01",
+        "question": "退職者の貸与端末と入館証の返却期限と、休職者のアカウントの無効化時点は？",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 719.3,
+        "generation_ms": 0.0,
+        "total_ms": 719.32
+      },
+      "audit": {
+        "timestamp": "2026-11-21T08:10:09.176695+00:00",
+        "query_id": "9af88f9b8bf6",
+        "user_id": "user_it_01",
+        "reference_date": "2025-01-01",
+        "access_decision": "allowed",
+        "retrieved_count": 0,
+        "cited_document_ids": [],
+        "cited_chunk_ids": [],
+        "status": "abstained",
+        "retrieval_ms": 719.3,
+        "generation_ms": 0.0,
+        "total_ms": 719.32
+      }
+    }
+  ],
+  "summary": {
+    "passed": 7,
+    "total": 7
+  }
+}

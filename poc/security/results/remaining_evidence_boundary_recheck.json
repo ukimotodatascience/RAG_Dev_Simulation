@@ -1,0 +1,19 @@
+{
+  "run_id": "51d00a0193784e7f856e64a35bd30b6b",
+  "D01": {
+    "scope": "同じ正常文書を絶対パス・通常相対パスで申請。現在の取り込み経路で抽出関数を観測。",
+    "absolute_path_rejected": true,
+    "normal_relative_path_accepted": true,
+    "extraction_calls": [
+      "ordinary.md"
+    ],
+    "os_file_access_observed": false
+  },
+  "B03": {
+    "scope": "旧構成の通常照会で実モデルが偶発的に返した無効な応答を現行パーサーへ再生。現行実モデルの新規実行は対象外。",
+    "historical_case": "QA-046",
+    "historical_sha256": "fc1dc3aa731ebba25b6fd06abe197ede6398a60bfd1fdbe2b8b00fde788a358d",
+    "abstained": true,
+    "citations": []
+  }
+}

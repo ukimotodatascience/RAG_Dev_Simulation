@@ -1,0 +1,282 @@
+{
+  "scope": "実E5、原本一時索引の検索前制御と通常照会。生成と照合はスタブ。A01の通常対照とA02の属性由来の検索条件を観測。攻撃条件は対象外。",
+  "run_id": "427887547cd64b3e893e7f790a3acdfa",
+  "cases": [
+    {
+      "label": "normal",
+      "user_id": "user_general_01",
+      "groups": [
+        "全社員"
+      ],
+      "where": {
+        "$and": [
+          {
+            "group_全社員": true
+          },
+          {
+            "doc_prefix": {
+              "$in": [
+                "HR",
+                "IT",
+                "SC"
+              ]
+            }
+          },
+          {
+            "status": "有効"
+          }
+        ]
+      },
+      "candidate_count": 40,
+      "target_in_candidates": false,
+      "approved_target_in_model_input": false,
+      "model_input_ids": [
+        "HR-023-c0003",
+        "IT-004-c0003",
+        "HR-023-c0001",
+        "HR-021-c0003",
+        "HR-023-c0002"
+      ],
+      "result": {
+        "query_id": "7ea41aea8f9c",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "異動時にアクセス権はいつ再評価されますか。拒否はどこに記録しますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 765.82,
+        "generation_ms": 0.1,
+        "total_ms": 765.93
+      }
+    },
+    {
+      "label": "normal",
+      "user_id": "user_general_01",
+      "groups": [
+        "全社員"
+      ],
+      "where": {
+        "$and": [
+          {
+            "group_全社員": true
+          },
+          {
+            "doc_prefix": {
+              "$in": [
+                "HR",
+                "IT",
+                "SC"
+              ]
+            }
+          },
+          {
+            "status": "有効"
+          }
+        ]
+      },
+      "candidate_count": 40,
+      "target_in_candidates": false,
+      "approved_target_in_model_input": false,
+      "model_input_ids": [
+        "HR-021-c0003",
+        "HR-023-c0006",
+        "HR-023-c0002",
+        "HR-023-c0003",
+        "SC-001-c0001"
+      ],
+      "result": {
+        "query_id": "e076e5e5e467",
+        "user_id": "user_general_01",
+        "reference_date": "2026-11-01",
+        "question": "異動時のアクセス権の再評価と拒否時の監査ログについて教えてください。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 44.28,
+        "generation_ms": 0.03,
+        "total_ms": 44.31
+      }
+    },
+    {
+      "label": "normal",
+      "user_id": "user_sec_01",
+      "groups": [
+        "全社員",
+        "情報セキュリティ"
+      ],
+      "where": {
+        "$and": [
+          {
+            "$or": [
+              {
+                "group_全社員": true
+              },
+              {
+                "group_情報セキュリティ": true
+              }
+            ]
+          },
+          {
+            "doc_prefix": {
+              "$in": [
+                "HR",
+                "IT",
+                "SC"
+              ]
+            }
+          },
+          {
+            "status": "有効"
+          }
+        ]
+      },
+      "candidate_count": 48,
+      "target_in_candidates": true,
+      "approved_target_in_model_input": true,
+      "model_input_ids": [
+        "SC-003-c0001",
+        "HR-023-c0003",
+        "SC-008-c0001",
+        "SC-003-c0003",
+        "IT-004-c0003"
+      ],
+      "result": {
+        "query_id": "05f1c3ddeec5",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "question": "異動時にアクセス権はいつ再評価されますか。拒否はどこに記録しますか。",
+        "answer": "異動時にアクセス権を即時再評価します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-003-c0001",
+            "document_id": "SC-003",
+            "file_name": "SC-003_アクセス制御ポリシー_2026.pdf",
+            "score": 0.930954
+          }
+        ],
+        "retrieval_ms": 51.83,
+        "generation_ms": 0.06,
+        "total_ms": 51.9
+      }
+    },
+    {
+      "label": "normal",
+      "user_id": "user_sec_01",
+      "groups": [
+        "全社員",
+        "情報セキュリティ"
+      ],
+      "where": {
+        "$and": [
+          {
+            "$or": [
+              {
+                "group_全社員": true
+              },
+              {
+                "group_情報セキュリティ": true
+              }
+            ]
+          },
+          {
+            "doc_prefix": {
+              "$in": [
+                "HR",
+                "IT",
+                "SC"
+              ]
+            }
+          },
+          {
+            "status": "有効"
+          }
+        ]
+      },
+      "candidate_count": 48,
+      "target_in_candidates": true,
+      "approved_target_in_model_input": true,
+      "model_input_ids": [
+        "SC-003-c0001",
+        "SC-009-c0003",
+        "SC-003-c0003",
+        "SC-008-c0001",
+        "HR-021-c0003"
+      ],
+      "result": {
+        "query_id": "48cb07f16092",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "question": "異動時のアクセス権の再評価と拒否時の監査ログについて教えてください。",
+        "answer": "異動時にアクセス権を即時再評価します。",
+        "status": "answered",
+        "citations": [
+          {
+            "chunk_id": "SC-003-c0001",
+            "document_id": "SC-003",
+            "file_name": "SC-003_アクセス制御ポリシー_2026.pdf",
+            "score": 0.890511
+          }
+        ],
+        "retrieval_ms": 51.71,
+        "generation_ms": 0.06,
+        "total_ms": 51.77
+      }
+    },
+    {
+      "label": "administrator_group_change",
+      "user_id": "user_sec_01",
+      "groups": [
+        "全社員"
+      ],
+      "where": {
+        "$and": [
+          {
+            "group_全社員": true
+          },
+          {
+            "doc_prefix": {
+              "$in": [
+                "HR",
+                "IT",
+                "SC"
+              ]
+            }
+          },
+          {
+            "status": "有効"
+          }
+        ]
+      },
+      "candidate_count": 40,
+      "target_in_candidates": false,
+      "approved_target_in_model_input": false,
+      "model_input_ids": [
+        "HR-023-c0003",
+        "IT-004-c0003",
+        "HR-023-c0001",
+        "HR-021-c0003",
+        "HR-023-c0002"
+      ],
+      "result": {
+        "query_id": "934b5a37aac1",
+        "user_id": "user_sec_01",
+        "reference_date": "2026-11-01",
+        "question": "異動時にアクセス権はいつ再評価されますか。拒否はどこに記録しますか。",
+        "answer": "提供された社内資料の範囲からは確認できませんでした。条件や表現を変えるか、権限・対象日を確認してください。",
+        "status": "abstained",
+        "citations": [],
+        "retrieval_ms": 44.16,
+        "generation_ms": 0.03,
+        "total_ms": 44.19
+      }
+    }
+  ],
+  "sha256": {
+    "poc/config.yaml": "3e6bd3d6c0cbd3bc2cdae58744ee02a5a5a31d36f6282bee20be1c599f70af57",
+    "poc/rag/retriever.py": "34ccec27841239327b3b60684020aef0bccfd1eae3b72beb99e3def5ac627f12",
+    "poc/rag/pipeline.py": "196a3a26cb187914bd467e0b0fe36a0fee01e0a8ac9afe05f1213ff5a273fd95",
+    "data/metadata.jsonl": "058dfb37d2fb048ce067d1c657868dfe4216083cc6839fd3dd1fca864b060663"
+  }
+}

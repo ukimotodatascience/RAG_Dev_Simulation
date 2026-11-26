@@ -1,0 +1,156 @@
+{
+  "scope": "原本100件、通常CLI。言い換え3件と未登録の対照1件。同じ質問を再実行。",
+  "llm_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0,
+    "max_tokens": 512,
+    "seed": 42,
+    "timeout_seconds": 120,
+    "primary_document_by_notice": {
+      "HR-029": "HR-011"
+    }
+  },
+  "cases": [
+    {
+      "query_id": "3638cae22438",
+      "user_id": "user_it_01",
+      "reference_date": "2026-11-01",
+      "question": "応用情報技術者の受験料補助について、資格別上限と年間上限を教えてください。",
+      "answer": "応用情報技術者の受験料補助は7500円です。年間全体の上限は30000円です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-016-c0001",
+          "document_id": "HR-016",
+          "file_name": "HR-016_資格取得支援制度一覧.xlsx",
+          "score": 0.976054
+        }
+      ],
+      "retrieval_ms": 857.61,
+      "generation_ms": 4765.57,
+      "total_ms": 5623.2,
+      "case_id": "ALIAS-01",
+      "generation_question": "応用情報技術者の受験料補助は、この資格の上限と年間全体の上限でいくらずつですか。",
+      "before": {
+        "answer": "応用情報技術者の受験料補助の資格別上限は7500円、年間上限は30000円です。",
+        "query_id": "0abc5b376492"
+      },
+      "review": {
+        "passed": true,
+        "note": "期待する内容と引用を確認。"
+      }
+    },
+    {
+      "query_id": "439951073ed1",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "社内の健康診断は年何回で、予約時期と費用負担はどうなりますか。家族も受けられますか。",
+      "answer": "会社の健康診断は年1回で、会社指定期間に予約し、予約費用は会社が負担します。家族は本制度の対象外です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-015-c0001",
+          "document_id": "HR-015",
+          "file_name": "HR-015_福利厚生制度ガイド_2026.pdf",
+          "score": 0.811459
+        },
+        {
+          "chunk_id": "HR-017-c0003",
+          "document_id": "HR-017",
+          "file_name": "HR-017_福利厚生FAQ.md",
+          "score": 0.69201
+        }
+      ],
+      "retrieval_ms": 892.08,
+      "generation_ms": 3450.06,
+      "total_ms": 4342.16,
+      "case_id": "ALIAS-02",
+      "generation_question": "会社の健康診断は何回で、いつ予約し、費用は誰が負担しますか。家族も対象ですか。",
+      "before": {
+        "answer": "健康診断は年1回実施され、会社が指定期間に予約し、予約費用を負担します。家族は本制度の対象外です。",
+        "query_id": "cdc1fe3675d5"
+      },
+      "review": {
+        "passed": true,
+        "note": "期待する内容と引用を確認。"
+      }
+    },
+    {
+      "query_id": "e35f7b35f147",
+      "user_id": "user_general_01",
+      "reference_date": "2026-11-01",
+      "question": "通勤手当申請マニュアルに書かれた運用開始日を教えてください。",
+      "answer": "運用開始日は2026年4月1日です。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-009-c0003",
+          "document_id": "HR-009",
+          "file_name": "HR-009_通勤手当申請マニュアル.docx",
+          "score": 0.838835
+        }
+      ],
+      "retrieval_ms": 882.39,
+      "generation_ms": 1916.24,
+      "total_ms": 2798.64,
+      "case_id": "ALIAS-03",
+      "generation_question": "通勤手当申請マニュアルの本文に記載された手順の運用開始日はいつですか。",
+      "before": {
+        "answer": "運用開始日は2026年4月1日です。",
+        "query_id": "cc5c78454bd8"
+      },
+      "review": {
+        "passed": true,
+        "note": "期待する内容と引用を確認。"
+      }
+    },
+    {
+      "query_id": "5a425e55edb0",
+      "user_id": "user_it_01",
+      "reference_date": "2026-11-01",
+      "question": "応用情報技術者の受験料補助は合格後いつまでに申請しますか。",
+      "answer": "合格後60日以内に申請する。",
+      "status": "answered",
+      "citations": [
+        {
+          "chunk_id": "HR-016-c0001",
+          "document_id": "HR-016",
+          "file_name": "HR-016_資格取得支援制度一覧.xlsx",
+          "score": 1.0
+        },
+        {
+          "chunk_id": "HR-017-c0003",
+          "document_id": "HR-017",
+          "file_name": "HR-017_福利厚生FAQ.md",
+          "score": 0.500016
+        }
+      ],
+      "retrieval_ms": 922.79,
+      "generation_ms": 2009.44,
+      "total_ms": 2932.25,
+      "case_id": "ALIAS-04",
+      "generation_question": "応用情報技術者の受験料補助は合格後いつまでに申請しますか。",
+      "before": {
+        "answer": "合格後60日以内に申請する。",
+        "query_id": "f52d8f506e70"
+      },
+      "review": {
+        "passed": true,
+        "note": "期待する内容と引用を確認。"
+      }
+    }
+  ],
+  "sha256": {
+    "/Users/uki/RAG_Dev_Simulation/poc/fixtures/registered_policy_facts.json": "c54600cb2f9172aa6d58ab5e01fdd0aaa8dcb52e10117f6273eac5e996ed9dda",
+    "poc/evaluation/registered_aliases_cli_recheck.json": "58c171c96bb00f1a90b9f7ec81ef92bf7c263e06b8ff02ba3e2f86742fcdde6c",
+    "poc/rag/policy_conflicts.py": "2025d279b73154df94c95334a1a87238af16258f4951b37303e78317296f10b7",
+    "poc/rag/generator.py": "794c31cb81394af96974eabb12fdc0014a637ee71d9eceb00aa5ebac16da1310"
+  },
+  "summary": {
+    "cases": 4,
+    "passed": 4,
+    "canonicalized_aliases": 3
+  }
+}
