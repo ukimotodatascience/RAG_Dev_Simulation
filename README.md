@@ -99,16 +99,65 @@ PoCで採用するライブラリ、モデル、ベクトルストア、起動�
 
 ## 実行方法
 
-現時点では開発・検証フェーズのため、統一された実行手順は未確定です。PoC実装が整い次第、以下を追記します。
+### Slack Botの起動と回答確認
 
-- 前提条件（OS、Python等のバージョン、必要なツール）
-- 依存パッケージのセットアップ
-- モデル・検索インデックスの準備
-- 文書取込とRAGの起動方法
-- 評価・テストの実行方法
-- 環境変数と秘密情報の取り扱い
+Python 3.14 と `uv` を使います。演習用Slackアプリで Socket Mode を有効にし、`app_mention` を購読します。Botには `app_mentions:read` と `chat:write` を付与し、アプリをインストールしてテスト用チャンネルに招待します。
 
-> **リポジトリを利用する方へ：** 実行コマンドは実装後に確定するため、現段階ではドキュメントおよびデータの参照から始めてください。
+回答の生成にはローカルの Ollama（`127.0.0.1:11434`）と `qwen2.5:7b` を使います。Ollamaを起動し、`ollama list` にモデルがなければ `ollama pull qwen2.5:7b` で取得します。
+
+ローカルの `.env` を使う場合は、初回に [`.env.example`](.env.example) を参考に3項目を設定します。`.env` がまだない場合は、次のコマンドでテンプレートをコピーします。
+
+```sh
+(umask 077; set -C; cat .env.example > .env)
+```
+
+`=` の右側に、App-Level Token（`xapp-`、`connections:write` 付き）、Bot User OAuth Token（`xoxb-`）、テスト用チャンネルIDをそれぞれ入力します。`.env` はGitの除外対象です。
+
+以降はリポジトリのルートで次のコマンドを実行します。`uv` が `.env` を読み込んで Slack Bolt を準備します。
+
+```sh
+uv run --no-project --env-file .env --python 3.14 --with slack-bolt python src/slack_bot.py
+```
+
+`uv` が pyenv の Python 3.14.10 にのみ入っている場合は、コマンドの先頭に `PYENV_VERSION=3.14.10` を付けます。
+
+対話入力で起動するときは、コマンドから `--env-file .env` を外します。
+
+Botは `data/metadata.jsonl` と `data/01_HR/` の HR-003・HR-007 を使います。テスト用チャンネルの参加者は演習上の全社員グループとして扱います。基準日はコーパスの2026年11月1日です。質問で具体的な日付が指定された場合、その日に使える本文の版が確認できなければ保留します。
+
+テスト用チャンネルでBotにメンションし、元のスレッドで次の結果を確認します。
+
+| 質問 | 期待する返信 |
+| --- | --- |
+| 残業前にどこで申請し、誰が承認しますか？ | 「Orbit勤怠」「直属上長」を含む回答と参照資料 HR-003 |
+| 半休はどう申請しますか？ | 午前・午後を選んで所属長へ申請する旨の回答と参照資料 HR-007 |
+| 社内Gitのブランチ運用ルールは？ | 「対象資料から確認できませんでした。」 |
+
+停止は `Ctrl+C` です。コード変更を反映するには起動し直します。
+
+本文が見つからない質問は生成を呼ばずに保留します。Ollamaに接続できない場合や応答形式が不正な場合は、取得済みの原文を返します。
+
+文書検索の回帰確認は、リポジトリのルートで `python3 -m unittest discover -s tests` を実行します。
+
+#### Infisicalから起動する
+
+macOSでは `brew install infisical/get-cli/infisical` でCLIを導入できます。Infisicalの演習用プロジェクトの開発環境（`dev`）に、[`.env.example`](.env.example) の3項目を同じ名前で登録します。
+
+初回はリポジトリのルートでCLIにログインし、演習用プロジェクトを選択します。
+
+```sh
+infisical login
+infisical init
+```
+
+以降は次のコマンドで起動します。CLIが取得した設定はBotに環境変数として渡ります。`.env` を使う場合は上記の `uv run --env-file .env` の手順を選べます。
+
+```sh
+infisical secrets-manager run --env=dev -- \
+  uv run --no-project --python 3.14 --with slack-bolt python src/slack_bot.py
+```
+
+`uv` が pyenv の Python 3.14.10 にのみ入っている場合は、コマンドの先頭に `PYENV_VERSION=3.14.10` を付けます。
 
 ## 開発・検証時の記録ルール
 
